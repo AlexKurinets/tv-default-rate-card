@@ -2,7 +2,7 @@
 
 Estimates what a national linear TV unit costs when an advertiser hasn't supplied their own rates. It reads a year of ad-occurrence costs from Snowflake, including the gaps and the bad rows, and produces a rate for every network, daypart and quarter with a low, a high, a letter for how much evidence is behind it, and a CPM and CPP where audience data supports them. Each month it refits, tests itself on data it hasn't seen, publishes or holds the new version, and prices the new airings.
 
-This is a reference implementation of the approach behind a default rate card I built for a client. The production build is under NDA, so this version replaces the client's cost data with a synthetic generator, and every network, advertiser and dollar in it is made up. The figures below show how the method behaves on data with planted problems. They are not TV prices, and real data will score differently.
+This is a reference implementation of the architecture behind a default rate card I built for a mid-sized independent media buying agency. The production build is under NDA, so a few integrations are abstracted behind adapters, and it runs on synthetic data: every network, advertiser and dollar in it is made up. The figures below show how the method behaves on data with planted problems. They are not TV prices, and real data will score differently.
 
 [![CI](https://github.com/AlexKurinets/tv-default-rate-card/actions/workflows/ci.yml/badge.svg)](https://github.com/AlexKurinets/tv-default-rate-card/actions/workflows/ci.yml)
 
