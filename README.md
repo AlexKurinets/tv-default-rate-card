@@ -2,7 +2,7 @@
 
 Estimates what a national linear TV unit costs when an advertiser hasn't supplied their own rates. It reads a year of ad-occurrence costs from Snowflake, including the gaps and the bad rows, and produces a rate for every network, daypart and quarter with a low, a high, a letter for how much evidence is behind it, and a CPM and CPP where audience data supports them. Each month it refits, tests itself on data it hasn't seen, publishes or holds the new version, and prices the new airings.
 
-This is a reference implementation. It runs on synthetic data, and every network, advertiser and dollar in it is made up. The figures below show how the method behaves on data with planted problems. They are not TV prices, and real data will score differently.
+This is a reference implementation of the approach behind a default rate card I built for a client. The production build is under NDA, so this version replaces the client's cost data with a synthetic generator, and every network, advertiser and dollar in it is made up. The figures below show how the method behaves on data with planted problems. They are not TV prices, and real data will score differently.
 
 [![CI](https://github.com/AlexKurinets/tv-default-rate-card/actions/workflows/ci.yml/badge.svg)](https://github.com/AlexKurinets/tv-default-rate-card/actions/workflows/ci.yml)
 
@@ -76,7 +76,7 @@ docker compose exec ratecard ratecard build --through 2026-12 --out reports/dec
 docker compose exec ratecard ratecard assign --month 2027-01
 ```
 
-Without an account, Snowflake is played by [fakesnow](https://github.com/tekumara/fakesnow), which runs Snowflake SQL on DuckDB behind the standard Python connector. With `SNOWFLAKE_ACCOUNT` set, the same code opens a real session. I have run it on the emulator only, so expect to check the view and the MERGE on a real account first.
+Without an account, Snowflake is played by [fakesnow](https://github.com/tekumara/fakesnow), which runs Snowflake SQL on DuckDB behind the standard Python connector. With `SNOWFLAKE_ACCOUNT` set, the same code opens a real session. I have run this repo on the emulator only, so expect to check the view and the MERGE on a real account first.
 
 ## Tests
 
