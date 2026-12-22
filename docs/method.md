@@ -72,3 +72,9 @@ Audience data has the same problem from another side. Nielsen moved to new unive
 [changed several measurement inputs on August 31, 2026](https://www.nielsen.com/news-center/2026/nielsen-incorporates-new-enhancements-to-improve-its-data-measurement-leading-into-the-new-fall-tv-season/).
 A CPM built on impressions from both sides of a change like that can move when no price did, so check unit cost first
 and read CPM within one measurement period.
+
+## Where it runs low
+
+A network known from only a handful of buys comes out low in total, by about 6% with audience data and 11% without on
+the synthetic year. With four prices to go on, a remnant buy among them can't be recognised as one, and it drags the
+whole network down. Look at the actual buys behind any tier B or C rate that carries real money.

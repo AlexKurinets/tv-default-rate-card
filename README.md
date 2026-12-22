@@ -31,8 +31,9 @@ flowchart LR
 |---|---|---|---|---|
 | Price the next month | 15.1% | 18.1% | 20.0% | +0.7% |
 | Fill a missing month | 15.0% | 18.1% | 19.6% | -0.1% |
-| New network, four buys known | 20.6% | 31.3% | 30.2% | -6.1% |
+| New network, audience and four buys known | 20.6% | 31.3% | 30.2% | -6.1% |
 | New network, audience known, no costs | 21.0% | 41.9% | 43.8% | +0.2% |
+| New network, four buys known, no audience | 26.0% | 31.3% | 30.2% | -10.9% |
 | New network, nothing known | 42.1% | 41.9% | 43.8% | -3.4% |
 
 Buys in the same network, daypart and month differ by enough that a perfect card would still miss the typical one by about 14.4%. The plain average overstates next-month dollars by 25.7%, because a handful of live events and keying errors sit in the mean.

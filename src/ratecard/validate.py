@@ -48,6 +48,9 @@ def _one(job: tuple) -> pd.DataFrame | None:
         train = a.assign(COST_USD=a.COST_USD.mask(held))
     else:
         train = a[~held if hide is None else hide & ~held]
+        if test.endswith("no audience"):
+            known = train.NETWORK_ID.isin(a.NETWORK_ID[held].unique())
+            train = train.assign(IMPRESSIONS_000=train.IMPRESSIONS_000.mask(known))
     return _score(test, a[held], model.fit(train, networks, cfg), model.baselines(train, networks), skip)
 
 
@@ -83,6 +86,7 @@ def _jobs(a: pd.DataFrame, buys: pd.DataFrame, rng: np.random.Generator) -> list
         few = few.sample(frac=1.0, random_state=int(rng.integers(1 << 30))).groupby("NETWORK_ID").head(4)
         kept = a.merge(few[one_buy].assign(keep=True), on=one_buy, how="left").keep.notna().to_numpy()
         jobs.append(("cold_start: four buys", inside & ~kept, "cost"))
+        jobs.append(("cold_start: four buys, no audience", inside & ~kept, None))
     jobs.append(("random_airings", rng.random(len(a)) < 0.2, None))
     return jobs
 
@@ -125,7 +129,7 @@ def summarise(v: pd.DataFrame, by: list[str]) -> pd.DataFrame:
 
 
 RANGE_TESTS = {"A": ["next_month", "missing_block"], "B": ["next_month", "missing_block", "cold_start: four buys"],
-               "C": ["cold_start: four buys"], "D": ["cold_start: audience only"], "E": ["cold_start: nothing"]}
+               "C": ["cold_start: four buys", "cold_start: four buys, no audience"], "D": ["cold_start: audience only"], "E": ["cold_start: nothing"]}
 
 
 def ranges(v: pd.DataFrame, cfg: dict) -> dict:

@@ -6,7 +6,7 @@ from ratecard import pipeline, validate
 
 def test_every_job_is_covered(results):
     assert set(results.test) == {"next_month", "missing_block", "cold_start: audience only", "cold_start: nothing",
-                                 "cold_start: four buys", "random_airings"}
+                                 "cold_start: four buys", "cold_start: four buys, no audience", "random_airings"}
 
 
 def test_next_month_never_trains_on_the_month_or_later(history):
@@ -30,7 +30,8 @@ def _buys(history):
 
 def test_the_card_beats_both_simple_cards_where_it_matters(results):
     s = validate.summarise(results, ["test"]).set_index("test")
-    for t in ["next_month", "missing_block", "cold_start: audience only", "cold_start: four buys"]:
+    for t in ["next_month", "missing_block", "cold_start: audience only", "cold_start: four buys",
+              "cold_start: four buys, no audience"]:
         assert s.card_error[t] < min(s.median_error[t], s.average_error[t]), t
 
 

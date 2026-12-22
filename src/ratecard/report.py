@@ -10,8 +10,9 @@ from . import model, pipeline, validate
 TEST_NAMES = {
     "next_month": "Price the next month",
     "missing_block": "Fill a missing month",
-    "cold_start: four buys": "New network, four buys known",
+    "cold_start: four buys": "New network, audience and four buys known",
     "cold_start: audience only": "New network, audience known, no costs",
+    "cold_start: four buys, no audience": "New network, four buys known, no audience",
     "cold_start: nothing": "New network, nothing known",
     "random_airings": "Random rows (not used for decisions)",
 }
