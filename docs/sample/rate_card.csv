@@ -1,0 +1,2049 @@
+NETWORK_ID,DAYPART,PEER_GROUP,QUARTER,UNIT_COST_30,LOW_30,HIGH_30,TIER,BASIS,BUYS,AIRINGS,QUARTER_OBSERVED,CPM,CPP
+BR01,Daytime,Broadcast,1,12621.0,9263.0,16365.0,A,own history,78,535,True,18.28,22852.99
+BR01,Daytime,Broadcast,2,12711.0,9328.0,16481.0,A,own history,78,535,True,18.41,23015.41
+BR01,Daytime,Broadcast,3,11396.0,8364.0,14776.0,A,own history,78,535,True,16.51,20634.95
+BR01,Daytime,Broadcast,4,14783.0,10849.0,19168.0,A,own history,78,535,True,21.41,26767.03
+BR01,Early Fringe,Broadcast,1,15946.0,11703.0,20677.0,A,own history,74,501,True,14.77,18457.88
+BR01,Early Fringe,Broadcast,2,16060.0,11786.0,20824.0,A,own history,74,501,True,14.87,18589.07
+BR01,Early Fringe,Broadcast,3,14399.0,10567.0,18670.0,A,own history,74,501,True,13.33,16666.42
+BR01,Early Fringe,Broadcast,4,18678.0,13708.0,24218.0,A,own history,74,501,True,17.3,21619.17
+BR01,Early Morning,Broadcast,1,11833.0,8684.0,15343.0,A,own history,51,361,True,17.67,22091.48
+BR01,Early Morning,Broadcast,2,11917.0,8746.0,15452.0,A,own history,51,361,True,17.8,22248.49
+BR01,Early Morning,Broadcast,3,10685.0,7841.0,13854.0,A,own history,51,361,True,15.96,19947.35
+BR01,Early Morning,Broadcast,4,13860.0,10172.0,17971.0,A,own history,51,361,True,20.7,25875.1
+BR01,Late Fringe,Broadcast,1,18139.0,13313.0,23520.0,A,own history,57,364,True,18.54,23176.29
+BR01,Late Fringe,Broadcast,2,18268.0,13407.0,23687.0,A,own history,57,364,True,18.67,23341.01
+BR01,Late Fringe,Broadcast,3,16379.0,12020.0,21237.0,A,own history,57,364,True,16.74,20926.87
+BR01,Late Fringe,Broadcast,4,21246.0,15593.0,27548.0,A,own history,57,364,True,21.72,27145.7
+BR01,Overnight,Broadcast,1,2406.0,1766.0,3120.0,A,own history,43,258,True,7.06,8826.64
+BR01,Overnight,Broadcast,2,2423.0,1779.0,3142.0,A,own history,43,258,True,7.11,8889.38
+BR01,Overnight,Broadcast,3,2173.0,1595.0,2817.0,A,own history,43,258,True,6.38,7969.96
+BR01,Overnight,Broadcast,4,2818.0,2068.0,3654.0,A,own history,43,258,True,8.27,10338.39
+BR01,Prime,Broadcast,1,59690.0,43807.0,77396.0,A,own history,70,460,True,32.03,40032.55
+BR01,Prime,Broadcast,2,60114.0,44118.0,77946.0,A,own history,70,460,True,32.25,40317.07
+BR01,Prime,Broadcast,3,53897.0,39555.0,69884.0,A,own history,70,460,True,28.92,36147.11
+BR01,Prime,Broadcast,4,69913.0,51309.0,90651.0,A,own history,70,460,True,37.51,46888.93
+BR01,Prime Access,Broadcast,1,15611.0,11457.0,20242.0,A,own history,37,257,True,18.62,23280.59
+BR01,Prime Access,Broadcast,2,15722.0,11538.0,20386.0,A,own history,37,257,True,18.76,23446.05
+BR01,Prime Access,Broadcast,3,14096.0,10345.0,18277.0,A,own history,37,257,True,16.82,21021.05
+BR01,Prime Access,Broadcast,4,18285.0,13419.0,23709.0,A,own history,37,257,True,21.81,27267.86
+BR01,Weekend Day,Broadcast,1,14552.0,10680.0,18869.0,A,own history,48,316,True,14.45,18067.74
+BR01,Weekend Day,Broadcast,2,14656.0,10756.0,19003.0,A,own history,48,316,True,14.56,18196.15
+BR01,Weekend Day,Broadcast,3,13140.0,9643.0,17038.0,A,own history,48,316,True,13.05,16314.14
+BR01,Weekend Day,Broadcast,4,17045.0,12509.0,22101.0,A,own history,48,316,True,16.93,21162.21
+BR02,Daytime,Broadcast,1,8510.0,6246.0,11034.0,A,own history,62,417,True,13.88,17353.98
+BR02,Daytime,Broadcast,2,8571.0,6290.0,11113.0,A,own history,62,417,True,13.98,17477.32
+BR02,Daytime,Broadcast,3,7684.0,5639.0,9964.0,A,own history,62,417,True,12.54,15669.66
+BR02,Daytime,Broadcast,4,9968.0,7315.0,12924.0,A,own history,62,417,True,16.26,20326.2
+BR02,Early Fringe,Broadcast,1,12065.0,8855.0,15644.0,A,own history,59,423,True,14.65,18312.09
+BR02,Early Fringe,Broadcast,2,12151.0,8917.0,15755.0,A,own history,59,423,True,14.75,18442.24
+BR02,Early Fringe,Broadcast,3,10894.0,7995.0,14125.0,A,own history,59,423,True,13.23,16534.78
+BR02,Early Fringe,Broadcast,4,14131.0,10371.0,18323.0,A,own history,59,423,True,17.16,21448.41
+BR02,Early Morning,Broadcast,1,8767.0,6434.0,11367.0,A,own history,39,275,True,19.02,23772.51
+BR02,Early Morning,Broadcast,2,8829.0,6480.0,11448.0,A,own history,39,275,True,19.15,23941.47
+BR02,Early Morning,Broadcast,3,7916.0,5810.0,10264.0,A,own history,39,275,True,17.17,21465.23
+BR02,Early Morning,Broadcast,4,10268.0,7536.0,13314.0,A,own history,39,275,True,22.28,27844.04
+BR02,Late Fringe,Broadcast,1,12177.0,8937.0,15790.0,A,own history,50,306,True,20.13,25159.75
+BR02,Late Fringe,Broadcast,2,12264.0,9001.0,15902.0,A,own history,50,306,True,20.27,25338.56
+BR02,Late Fringe,Broadcast,3,10996.0,8070.0,14257.0,A,own history,50,306,True,18.17,22717.82
+BR02,Late Fringe,Broadcast,4,14263.0,10468.0,18494.0,A,own history,50,306,True,23.58,29468.87
+BR02,Overnight,Broadcast,1,2104.0,1544.0,2729.0,A,own history,36,223,True,8.14,10169.2
+BR02,Overnight,Broadcast,2,2119.0,1555.0,2748.0,A,own history,36,223,True,8.19,10241.47
+BR02,Overnight,Broadcast,3,1900.0,1395.0,2464.0,A,own history,36,223,True,7.35,9182.21
+BR02,Overnight,Broadcast,4,2465.0,1809.0,3196.0,A,own history,36,223,True,9.53,11910.88
+BR02,Prime,Broadcast,1,49310.0,36188.0,63936.0,A,own history,71,446,True,29.67,37087.62
+BR02,Prime,Broadcast,2,49660.0,36446.0,64390.0,A,own history,71,446,True,29.88,37351.21
+BR02,Prime,Broadcast,3,44524.0,32676.0,57731.0,A,own history,71,446,True,26.79,33488.01
+BR02,Prime,Broadcast,4,57755.0,42386.0,74886.0,A,own history,71,446,True,34.75,43439.63
+BR02,Prime Access,Broadcast,1,20467.0,15021.0,26539.0,A,own history,37,263,True,17.07,21335.47
+BR02,Prime Access,Broadcast,2,20613.0,15128.0,26727.0,A,own history,37,263,True,17.19,21487.11
+BR02,Prime Access,Broadcast,3,18481.0,13563.0,23963.0,A,own history,37,263,True,15.41,19264.72
+BR02,Prime Access,Broadcast,4,23973.0,17594.0,31084.0,A,own history,37,263,True,19.99,24989.61
+BR02,Weekend Day,Broadcast,1,12825.0,9412.0,16629.0,A,own history,66,458,True,14.14,17677.65
+BR02,Weekend Day,Broadcast,2,12916.0,9479.0,16748.0,A,own history,66,458,True,14.24,17803.29
+BR02,Weekend Day,Broadcast,3,11580.0,8499.0,15015.0,A,own history,66,458,True,12.77,15961.92
+BR02,Weekend Day,Broadcast,4,15022.0,11025.0,19478.0,A,own history,66,458,True,16.56,20705.31
+BR03,Daytime,Broadcast,1,10369.0,7609.0,13444.0,A,own history,53,317,True,14.19,17735.17
+BR03,Daytime,Broadcast,2,10442.0,7664.0,13540.0,A,own history,53,317,True,14.29,17861.22
+BR03,Daytime,Broadcast,3,9362.0,6871.0,12139.0,A,own history,53,317,True,12.81,16013.85
+BR03,Daytime,Broadcast,4,12144.0,8913.0,15747.0,A,own history,53,317,True,16.62,20772.68
+BR03,Early Fringe,Broadcast,1,17718.0,13003.0,22973.0,A,own history,56,358,True,17.09,21362.51
+BR03,Early Fringe,Broadcast,2,17844.0,13096.0,23137.0,A,own history,56,358,True,17.21,21514.34
+BR03,Early Fringe,Broadcast,3,15998.0,11741.0,20744.0,A,own history,56,358,True,15.43,19289.13
+BR03,Early Fringe,Broadcast,4,20752.0,15230.0,26908.0,A,own history,56,358,True,20.02,25021.27
+BR03,Early Morning,Broadcast,1,7772.0,5704.0,10077.0,A,own history,62,416,True,14.19,17739.41
+BR03,Early Morning,Broadcast,2,7827.0,5744.0,10149.0,A,own history,62,416,True,14.29,17865.49
+BR03,Early Morning,Broadcast,3,7018.0,5150.0,9099.0,A,own history,62,416,True,12.81,16017.68
+BR03,Early Morning,Broadcast,4,9103.0,6681.0,11803.0,A,own history,62,416,True,16.62,20777.65
+BR03,Late Fringe,Broadcast,1,18645.0,13684.0,24176.0,A,own history,62,411,True,24.08,30104.17
+BR03,Late Fringe,Broadcast,2,18778.0,13781.0,24348.0,A,own history,62,411,True,24.25,30318.13
+BR03,Late Fringe,Broadcast,3,16836.0,12356.0,21829.0,A,own history,62,411,True,21.75,27182.36
+BR03,Late Fringe,Broadcast,4,21839.0,16027.0,28316.0,A,own history,62,411,True,28.21,35260.12
+BR03,Overnight,Broadcast,1,3921.0,2878.0,5084.0,A,own history,41,286,True,9.25,11556.82
+BR03,Overnight,Broadcast,2,3949.0,2898.0,5120.0,A,own history,41,286,True,9.31,11638.96
+BR03,Overnight,Broadcast,3,3541.0,2598.0,4591.0,A,own history,41,286,True,8.35,10435.15
+BR03,Overnight,Broadcast,4,4593.0,3371.0,5955.0,A,own history,41,286,True,10.83,13536.16
+BR03,Prime,Broadcast,1,71892.0,52762.0,93217.0,A,own history,95,703,True,31.97,39960.55
+BR03,Prime,Broadcast,2,72403.0,53137.0,93879.0,A,own history,95,703,True,32.2,40244.56
+BR03,Prime,Broadcast,3,64914.0,47641.0,84170.0,A,own history,95,703,True,28.87,36082.11
+BR03,Prime,Broadcast,4,84205.0,61798.0,109182.0,A,own history,95,703,True,37.44,46804.61
+BR03,Prime Access,Broadcast,1,35914.0,26357.0,46567.0,A,own history,45,298,True,20.91,26143.4
+BR03,Prime Access,Broadcast,2,36169.0,26545.0,46898.0,A,own history,45,298,True,21.06,26329.21
+BR03,Prime Access,Broadcast,3,32428.0,23799.0,42047.0,A,own history,45,298,True,18.88,23606.0
+BR03,Prime Access,Broadcast,4,42065.0,30872.0,54543.0,A,own history,45,298,True,24.5,30620.99
+BR03,Weekend Day,Broadcast,1,20125.0,14770.0,26094.0,A,own history,64,450,True,19.91,24890.86
+BR03,Weekend Day,Broadcast,2,20268.0,14875.0,26280.0,A,own history,64,450,True,20.05,25067.77
+BR03,Weekend Day,Broadcast,3,18172.0,13336.0,23562.0,A,own history,64,450,True,17.98,22475.03
+BR03,Weekend Day,Broadcast,4,23572.0,17299.0,30564.0,A,own history,64,450,True,23.32,29153.93
+BR04,Daytime,Broadcast,1,12524.0,9191.0,16239.0,A,own history,61,412,True,10.78,13473.52
+BR04,Daytime,Broadcast,2,12613.0,9257.0,16354.0,A,own history,61,412,True,10.86,13569.28
+BR04,Daytime,Broadcast,3,11308.0,8299.0,14663.0,A,own history,61,412,True,9.73,12165.82
+BR04,Daytime,Broadcast,4,14669.0,10765.0,19020.0,A,own history,61,412,True,12.62,15781.13
+BR04,Early Fringe,Broadcast,1,17576.0,12899.0,22790.0,A,own history,50,303,True,11.92,14899.95
+BR04,Early Fringe,Broadcast,2,17701.0,12991.0,22952.0,A,own history,50,303,True,12.0,15005.85
+BR04,Early Fringe,Broadcast,3,15870.0,11647.0,20578.0,A,own history,50,303,True,10.76,13453.81
+BR04,Early Fringe,Broadcast,4,20586.0,15108.0,26693.0,A,own history,50,303,True,13.96,17451.87
+BR04,Early Morning,Broadcast,1,13132.0,9637.0,17027.0,A,own history,38,254,True,13.98,17472.41
+BR04,Early Morning,Broadcast,2,13225.0,9706.0,17148.0,A,own history,38,254,True,14.08,17596.59
+BR04,Early Morning,Broadcast,3,11857.0,8702.0,15374.0,A,own history,38,254,True,12.62,15776.59
+BR04,Early Morning,Broadcast,4,15381.0,11288.0,19943.0,A,own history,38,254,True,16.37,20464.92
+BR04,Late Fringe,Broadcast,1,13776.0,10110.0,17862.0,A,own history,52,353,True,11.1,13873.34
+BR04,Late Fringe,Broadcast,2,13874.0,10182.0,17989.0,A,own history,52,353,True,11.18,13971.94
+BR04,Late Fringe,Broadcast,3,12439.0,9129.0,16129.0,A,own history,52,353,True,10.02,12526.84
+BR04,Late Fringe,Broadcast,4,16135.0,11842.0,20921.0,A,own history,52,353,True,13.0,16249.43
+BR04,Overnight,Broadcast,1,3045.0,2235.0,3948.0,A,own history,39,269,True,7.13,8916.68
+BR04,Overnight,Broadcast,2,3067.0,2251.0,3976.0,A,own history,39,269,True,7.18,8980.05
+BR04,Overnight,Broadcast,3,2749.0,2018.0,3565.0,A,own history,39,269,True,6.44,8051.25
+BR04,Overnight,Broadcast,4,3566.0,2617.0,4624.0,A,own history,39,269,True,8.36,10443.84
+BR04,Prime,Broadcast,1,58039.0,42595.0,75255.0,A,own history,77,550,True,20.98,26222.98
+BR04,Prime,Broadcast,2,58451.0,42898.0,75789.0,A,own history,77,550,True,21.13,26409.35
+BR04,Prime,Broadcast,3,52406.0,38461.0,67951.0,A,own history,77,550,True,18.94,23677.86
+BR04,Prime,Broadcast,4,67979.0,49890.0,88144.0,A,own history,77,550,True,24.57,30714.2
+BR04,Prime Access,Broadcast,1,36678.0,26918.0,47557.0,A,own history,42,280,True,16.66,20830.07
+BR04,Prime Access,Broadcast,2,36938.0,27109.0,47895.0,A,own history,42,280,True,16.78,20978.11
+BR04,Prime Access,Broadcast,3,33118.0,24305.0,42941.0,A,own history,42,280,True,15.05,18808.37
+BR04,Prime Access,Broadcast,4,42960.0,31528.0,55702.0,A,own history,42,280,True,19.52,24397.64
+BR04,Weekend Day,Broadcast,1,16995.0,12473.0,22036.0,A,own history,60,402,True,13.01,16260.28
+BR04,Weekend Day,Broadcast,2,17116.0,12561.0,22192.0,A,own history,60,402,True,13.1,16375.85
+BR04,Weekend Day,Broadcast,3,15345.0,11262.0,19897.0,A,own history,60,402,True,11.75,14682.11
+BR04,Weekend Day,Broadcast,4,19906.0,14609.0,25810.0,A,own history,60,402,True,15.24,19045.19
+EN01,Daytime,Entertainment,1,1788.0,1312.0,2319.0,A,own history,41,285,True,8.57,10706.75
+EN01,Daytime,Entertainment,2,1910.0,1402.0,2476.0,A,own history,41,285,True,9.15,11434.55
+EN01,Daytime,Entertainment,3,1731.0,1270.0,2245.0,A,own history,41,285,True,8.29,10364.53
+EN01,Daytime,Entertainment,4,2103.0,1543.0,2727.0,A,own history,41,285,True,10.07,12591.72
+EN01,Early Fringe,Entertainment,1,3055.0,2242.0,3961.0,A,own history,19,115,True,9.38,11720.34
+EN01,Early Fringe,Entertainment,2,3263.0,2395.0,4231.0,A,own history,19,115,True,10.01,12517.04
+EN01,Early Fringe,Entertainment,3,2957.0,2170.0,3835.0,A,own history,19,115,True,9.08,11345.73
+EN01,Early Fringe,Entertainment,4,3593.0,2637.0,4659.0,A,own history,19,115,True,11.03,13783.76
+EN01,Early Morning,Entertainment,1,2062.0,1514.0,2674.0,A,own history,29,189,True,10.31,12887.49
+EN01,Early Morning,Entertainment,2,2202.0,1616.0,2856.0,A,own history,29,189,True,11.01,13763.52
+EN01,Early Morning,Entertainment,3,1996.0,1465.0,2589.0,A,own history,29,189,True,9.98,12475.56
+EN01,Early Morning,Entertainment,4,2425.0,1780.0,3145.0,A,own history,29,189,True,12.13,15156.38
+EN01,Late Fringe,Entertainment,1,2633.0,1933.0,3414.0,A,own history,38,264,True,10.49,13107.93
+EN01,Late Fringe,Entertainment,2,2812.0,2064.0,3647.0,A,own history,38,264,True,11.2,13998.95
+EN01,Late Fringe,Entertainment,3,2549.0,1871.0,3305.0,A,own history,38,264,True,10.15,12688.96
+EN01,Late Fringe,Entertainment,4,3097.0,2273.0,4016.0,A,own history,38,264,True,12.33,15415.63
+EN01,Overnight,Entertainment,1,449.0,329.0,582.0,A,own history,19,114,True,5.43,6786.61
+EN01,Overnight,Entertainment,2,479.0,352.0,621.0,A,own history,19,114,True,5.8,7247.93
+EN01,Overnight,Entertainment,3,434.0,319.0,563.0,A,own history,19,114,True,5.26,6569.69
+EN01,Overnight,Entertainment,4,528.0,387.0,684.0,A,own history,19,114,True,6.39,7981.42
+EN01,Prime,Entertainment,1,12327.0,9047.0,15984.0,A,own history,43,251,True,17.62,22027.73
+EN01,Prime,Entertainment,2,13165.0,9662.0,17070.0,A,own history,43,251,True,18.82,23525.08
+EN01,Prime,Entertainment,3,11933.0,8758.0,15473.0,A,own history,43,251,True,17.06,21323.66
+EN01,Prime,Entertainment,4,14498.0,10640.0,18798.0,A,own history,43,251,True,20.72,25905.8
+EN01,Prime Access,Entertainment,1,4250.0,3119.0,5511.0,A,own history,18,130,True,12.02,15025.36
+EN01,Prime Access,Entertainment,2,4539.0,3331.0,5885.0,A,own history,18,130,True,12.84,16046.72
+EN01,Prime Access,Entertainment,3,4114.0,3019.0,5335.0,A,own history,18,130,True,11.64,14545.11
+EN01,Prime Access,Entertainment,4,4998.0,3668.0,6481.0,A,own history,18,130,True,14.14,17670.64
+EN01,Weekend Day,Entertainment,1,2244.0,1647.0,2909.0,A,own history,22,120,True,8.88,11105.6
+EN01,Weekend Day,Entertainment,2,2396.0,1759.0,3107.0,A,own history,22,120,True,9.49,11860.51
+EN01,Weekend Day,Entertainment,3,2172.0,1594.0,2816.0,A,own history,22,120,True,8.6,10750.64
+EN01,Weekend Day,Entertainment,4,2639.0,1937.0,3421.0,A,own history,22,120,True,10.45,13060.79
+EN02,Daytime,Entertainment,1,2206.0,1619.0,2861.0,A,own history,42,279,True,8.56,10696.73
+EN02,Daytime,Entertainment,2,2356.0,1729.0,3055.0,A,own history,42,279,True,9.14,11423.84
+EN02,Daytime,Entertainment,3,2136.0,1568.0,2770.0,A,own history,42,279,True,8.28,10354.83
+EN02,Daytime,Entertainment,4,2595.0,1904.0,3365.0,A,own history,42,279,True,10.06,12579.93
+EN02,Early Fringe,Entertainment,1,2701.0,1982.0,3502.0,A,own history,33,235,True,7.46,9319.2
+EN02,Early Fringe,Entertainment,2,2885.0,2117.0,3740.0,A,own history,33,235,True,7.96,9952.68
+EN02,Early Fringe,Entertainment,3,2615.0,1919.0,3390.0,A,own history,33,235,True,7.22,9021.33
+EN02,Early Fringe,Entertainment,4,3177.0,2331.0,4119.0,A,own history,33,235,True,8.77,10959.89
+EN02,Early Morning,Entertainment,1,2083.0,1529.0,2701.0,A,own history,27,164,True,8.95,11181.84
+EN02,Early Morning,Entertainment,2,2224.0,1632.0,2884.0,A,own history,27,164,True,9.55,11941.93
+EN02,Early Morning,Entertainment,3,2016.0,1480.0,2614.0,A,own history,27,164,True,8.66,10824.43
+EN02,Early Morning,Entertainment,4,2449.0,1798.0,3176.0,A,own history,27,164,True,10.52,13150.44
+EN02,Late Fringe,Entertainment,1,3424.0,2513.0,4439.0,A,own history,35,220,True,9.64,12043.94
+EN02,Late Fringe,Entertainment,2,3656.0,2683.0,4741.0,A,own history,35,220,True,10.29,12862.63
+EN02,Late Fringe,Entertainment,3,3314.0,2432.0,4297.0,A,own history,35,220,True,9.33,11658.98
+EN02,Late Fringe,Entertainment,4,4026.0,2955.0,5221.0,A,own history,35,220,True,11.33,14164.32
+EN02,Overnight,Entertainment,1,558.0,410.0,724.0,A,own history,20,131,True,4.71,5890.84
+EN02,Overnight,Entertainment,2,596.0,437.0,773.0,A,own history,20,131,True,5.03,6291.27
+EN02,Overnight,Entertainment,3,540.0,396.0,700.0,A,own history,20,131,True,4.56,5702.55
+EN02,Overnight,Entertainment,4,656.0,482.0,851.0,A,own history,20,131,True,5.54,6927.95
+EN02,Prime,Entertainment,1,10628.0,7800.0,13780.0,A,own history,32,192,True,15.88,19851.6
+EN02,Prime,Entertainment,2,11350.0,8330.0,14717.0,A,own history,32,192,True,16.96,21201.03
+EN02,Prime,Entertainment,3,10288.0,7550.0,13340.0,A,own history,32,192,True,15.37,19217.09
+EN02,Prime,Entertainment,4,12499.0,9173.0,16206.0,A,own history,32,192,True,18.68,23346.56
+EN02,Prime Access,Entertainment,1,5031.0,3692.0,6523.0,A,own history,31,187,True,8.45,10560.49
+EN02,Prime Access,Entertainment,2,5373.0,3943.0,6967.0,A,own history,31,187,True,9.02,11278.34
+EN02,Prime Access,Entertainment,3,4870.0,3574.0,6315.0,A,own history,31,187,True,8.18,10222.94
+EN02,Prime Access,Entertainment,4,5917.0,4342.0,7672.0,A,own history,31,187,True,9.94,12419.7
+EN02,Weekend Day,Entertainment,1,3738.0,2744.0,4847.0,A,own history,35,245,True,10.39,12983.67
+EN02,Weekend Day,Entertainment,2,3993.0,2930.0,5177.0,A,own history,35,245,True,11.09,13866.25
+EN02,Weekend Day,Entertainment,3,3619.0,2656.0,4692.0,A,own history,35,245,True,10.05,12568.68
+EN02,Weekend Day,Entertainment,4,4397.0,3227.0,5701.0,A,own history,35,245,True,12.22,15269.5
+EN03,Daytime,Entertainment,1,2870.0,2106.0,3722.0,A,own history,46,302,True,7.07,8836.86
+EN03,Daytime,Entertainment,2,3065.0,2250.0,3975.0,A,own history,46,302,True,7.55,9437.55
+EN03,Daytime,Entertainment,3,2779.0,2039.0,3603.0,A,own history,46,302,True,6.84,8554.41
+EN03,Daytime,Entertainment,4,3376.0,2477.0,4377.0,A,own history,46,302,True,8.31,10392.63
+EN03,Early Fringe,Entertainment,1,5091.0,3737.0,6602.0,A,own history,31,201,True,9.34,11674.81
+EN03,Early Fringe,Entertainment,2,5437.0,3991.0,7050.0,A,own history,31,201,True,9.97,12468.41
+EN03,Early Fringe,Entertainment,3,4929.0,3617.0,6391.0,A,own history,31,201,True,9.04,11301.65
+EN03,Early Fringe,Entertainment,4,5988.0,4394.0,7764.0,A,own history,31,201,True,10.98,13730.2
+EN03,Early Morning,Entertainment,1,2148.0,1576.0,2785.0,A,own history,28,181,True,7.01,8762.51
+EN03,Early Morning,Entertainment,2,2294.0,1684.0,2975.0,A,own history,28,181,True,7.49,9358.14
+EN03,Early Morning,Entertainment,3,2079.0,1526.0,2696.0,A,own history,28,181,True,6.79,8482.43
+EN03,Early Morning,Entertainment,4,2526.0,1854.0,3276.0,A,own history,28,181,True,8.24,10305.18
+EN03,Late Fringe,Entertainment,1,4391.0,3223.0,5694.0,A,own history,33,228,True,9.41,11768.27
+EN03,Late Fringe,Entertainment,2,4690.0,3442.0,6081.0,A,own history,33,228,True,10.05,12568.23
+EN03,Late Fringe,Entertainment,3,4251.0,3120.0,5512.0,A,own history,33,228,True,9.11,11392.13
+EN03,Late Fringe,Entertainment,4,5164.0,3790.0,6696.0,A,own history,33,228,True,11.07,13840.13
+EN03,Overnight,Entertainment,1,634.0,465.0,822.0,A,own history,23,172,True,3.95,4942.02
+EN03,Overnight,Entertainment,2,677.0,497.0,877.0,A,own history,23,172,True,4.22,5277.95
+EN03,Overnight,Entertainment,3,613.0,450.0,795.0,A,own history,23,172,True,3.83,4784.05
+EN03,Overnight,Entertainment,4,745.0,547.0,966.0,A,own history,23,172,True,4.65,5812.08
+EN03,Prime,Entertainment,1,10063.0,7386.0,13048.0,A,own history,46,300,True,13.81,17260.32
+EN03,Prime,Entertainment,2,10747.0,7888.0,13935.0,A,own history,46,300,True,14.75,18433.6
+EN03,Prime,Entertainment,3,9742.0,7150.0,12631.0,A,own history,46,300,True,13.37,16708.63
+EN03,Prime,Entertainment,4,11835.0,8686.0,15346.0,A,own history,46,300,True,16.24,20299.07
+EN03,Prime Access,Entertainment,1,5062.0,3715.0,6563.0,A,own history,29,198,True,8.34,10423.16
+EN03,Prime Access,Entertainment,2,5406.0,3967.0,7009.0,A,own history,29,198,True,8.91,11131.68
+EN03,Prime Access,Entertainment,3,4900.0,3596.0,6353.0,A,own history,29,198,True,8.07,10090.01
+EN03,Prime Access,Entertainment,4,5953.0,4369.0,7718.0,A,own history,29,198,True,9.81,12258.2
+EN03,Weekend Day,Entertainment,1,4032.0,2959.0,5227.0,A,own history,37,251,True,10.49,13110.09
+EN03,Weekend Day,Entertainment,2,4306.0,3160.0,5583.0,A,own history,37,251,True,11.2,14001.25
+EN03,Weekend Day,Entertainment,3,3903.0,2864.0,5060.0,A,own history,37,251,True,10.15,12691.05
+EN03,Weekend Day,Entertainment,4,4741.0,3480.0,6148.0,A,own history,37,251,True,12.33,15418.17
+EN04,Daytime,Entertainment,1,1668.0,1224.0,2163.0,A,own history,45,283,True,6.76,8456.2
+EN04,Daytime,Entertainment,2,1782.0,1307.0,2310.0,A,own history,45,283,True,7.22,9031.02
+EN04,Daytime,Entertainment,3,1615.0,1185.0,2094.0,A,own history,45,283,True,6.55,8185.92
+EN04,Daytime,Entertainment,4,1962.0,1440.0,2544.0,A,own history,45,283,True,7.96,9944.95
+EN04,Early Fringe,Entertainment,1,2035.0,1493.0,2638.0,A,own history,32,221,True,7.11,8890.28
+EN04,Early Fringe,Entertainment,2,2173.0,1595.0,2818.0,A,own history,32,221,True,7.6,9494.6
+EN04,Early Fringe,Entertainment,3,1970.0,1446.0,2554.0,A,own history,32,221,True,6.88,8606.12
+EN04,Early Fringe,Entertainment,4,2393.0,1756.0,3103.0,A,own history,32,221,True,8.36,10455.45
+EN04,Early Morning,Entertainment,1,1643.0,1206.0,2130.0,A,own history,26,190,True,9.03,11284.14
+EN04,Early Morning,Entertainment,2,1754.0,1288.0,2275.0,A,own history,26,190,True,9.64,12051.18
+EN04,Early Morning,Entertainment,3,1590.0,1167.0,2062.0,A,own history,26,190,True,8.74,10923.46
+EN04,Early Morning,Entertainment,4,1932.0,1418.0,2505.0,A,own history,26,190,True,10.62,13270.75
+EN04,Late Fringe,Entertainment,1,2423.0,1778.0,3142.0,A,own history,36,265,True,9.56,11948.62
+EN04,Late Fringe,Entertainment,2,2588.0,1899.0,3356.0,A,own history,36,265,True,10.21,12760.83
+EN04,Late Fringe,Entertainment,3,2346.0,1722.0,3042.0,A,own history,36,265,True,9.25,11566.71
+EN04,Late Fringe,Entertainment,4,2850.0,2091.0,3695.0,A,own history,36,265,True,11.24,14052.22
+EN04,Overnight,Entertainment,1,556.0,408.0,721.0,A,own history,38,244,True,5.67,7088.56
+EN04,Overnight,Entertainment,2,594.0,436.0,770.0,A,own history,38,244,True,6.06,7570.41
+EN04,Overnight,Entertainment,3,538.0,395.0,698.0,A,own history,38,244,True,5.49,6861.99
+EN04,Overnight,Entertainment,4,654.0,480.0,848.0,A,own history,38,244,True,6.67,8336.53
+EN04,Prime,Entertainment,1,11888.0,8724.0,15414.0,A,own history,46,305,True,18.53,23165.58
+EN04,Prime,Entertainment,2,12696.0,9317.0,16461.0,A,own history,46,305,True,19.79,24740.27
+EN04,Prime,Entertainment,3,11508.0,8445.0,14921.0,A,own history,46,305,True,17.94,22425.14
+EN04,Prime,Entertainment,4,13980.0,10260.0,18127.0,A,own history,46,305,True,21.8,27243.98
+EN04,Prime Access,Entertainment,1,4563.0,3349.0,5916.0,A,own history,19,131,True,11.8,14751.57
+EN04,Prime Access,Entertainment,2,4873.0,3576.0,6318.0,A,own history,19,131,True,12.6,15754.32
+EN04,Prime Access,Entertainment,3,4417.0,3242.0,5727.0,A,own history,19,131,True,11.42,14280.07
+EN04,Prime Access,Entertainment,4,5366.0,3938.0,6958.0,A,own history,19,131,True,13.88,17348.64
+EN04,Weekend Day,Entertainment,1,2253.0,1654.0,2922.0,A,own history,32,242,True,7.45,9316.16
+EN04,Weekend Day,Entertainment,2,2407.0,1766.0,3120.0,A,own history,32,242,True,7.96,9949.43
+EN04,Weekend Day,Entertainment,3,2181.0,1601.0,2828.0,A,own history,32,242,True,7.21,9018.39
+EN04,Weekend Day,Entertainment,4,2650.0,1945.0,3436.0,A,own history,32,242,True,8.77,10956.31
+EN05,Daytime,Entertainment,1,2039.0,1497.0,2644.0,A,own history,41,295,True,7.55,9437.49
+EN05,Daytime,Entertainment,2,2178.0,1598.0,2824.0,A,own history,41,295,True,8.06,10079.01
+EN05,Daytime,Entertainment,3,1974.0,1449.0,2559.0,A,own history,41,295,True,7.31,9135.84
+EN05,Daytime,Entertainment,4,2398.0,1760.0,3109.0,A,own history,41,295,True,8.88,11099.0
+EN05,Early Fringe,Entertainment,1,2906.0,2133.0,3769.0,A,own history,38,243,True,7.15,8935.97
+EN05,Early Fringe,Entertainment,2,3104.0,2278.0,4025.0,A,own history,38,243,True,7.63,9543.39
+EN05,Early Fringe,Entertainment,3,2814.0,2065.0,3648.0,A,own history,38,243,True,6.92,8650.35
+EN05,Early Fringe,Entertainment,4,3418.0,2509.0,4432.0,A,own history,38,243,True,8.41,10509.18
+EN05,Early Morning,Entertainment,1,1961.0,1439.0,2543.0,A,own history,15,99,True,7.71,9641.44
+EN05,Early Morning,Entertainment,2,2095.0,1537.0,2716.0,A,own history,15,99,True,8.24,10296.82
+EN05,Early Morning,Entertainment,3,1899.0,1393.0,2462.0,A,own history,15,99,True,7.47,9333.27
+EN05,Early Morning,Entertainment,4,2307.0,1693.0,2991.0,A,own history,15,99,True,9.07,11338.86
+EN05,Late Fringe,Entertainment,1,3729.0,2737.0,4835.0,A,own history,37,232,True,10.9,13625.9
+EN05,Late Fringe,Entertainment,2,3982.0,2923.0,5164.0,A,own history,37,232,True,11.64,14552.12
+EN05,Late Fringe,Entertainment,3,3610.0,2649.0,4680.0,A,own history,37,232,True,10.55,13190.37
+EN05,Late Fringe,Entertainment,4,4385.0,3218.0,5686.0,A,own history,37,232,True,12.82,16024.79
+EN05,Overnight,Entertainment,1,543.0,398.0,704.0,A,own history,21,141,True,3.93,4918.05
+EN05,Overnight,Entertainment,2,579.0,425.0,751.0,A,own history,21,141,True,4.2,5252.36
+EN05,Overnight,Entertainment,3,525.0,385.0,681.0,A,own history,21,141,True,3.81,4760.85
+EN05,Overnight,Entertainment,4,638.0,468.0,827.0,A,own history,21,141,True,4.63,5783.89
+EN05,Prime,Entertainment,1,11674.0,8568.0,15137.0,A,own history,44,295,True,13.36,16704.59
+EN05,Prime,Entertainment,2,12468.0,9150.0,16166.0,A,own history,44,295,True,14.27,17840.09
+EN05,Prime,Entertainment,3,11301.0,8294.0,14653.0,A,own history,44,295,True,12.94,16170.66
+EN05,Prime,Entertainment,4,13730.0,10076.0,17802.0,A,own history,44,295,True,15.72,19645.5
+EN05,Prime Access,Entertainment,1,6183.0,4538.0,8017.0,A,own history,22,168,True,12.29,15357.58
+EN05,Prime Access,Entertainment,2,6604.0,4846.0,8562.0,A,own history,22,168,True,13.12,16401.52
+EN05,Prime Access,Entertainment,3,5986.0,4393.0,7761.0,A,own history,22,168,True,11.89,14866.71
+EN05,Prime Access,Entertainment,4,7272.0,5337.0,9429.0,A,own history,22,168,True,14.45,18061.35
+EN05,Weekend Day,Entertainment,1,4025.0,2954.0,5219.0,A,own history,36,222,True,10.44,13046.39
+EN05,Weekend Day,Entertainment,2,4299.0,3155.0,5574.0,A,own history,36,222,True,11.15,13933.23
+EN05,Weekend Day,Entertainment,3,3897.0,2860.0,5053.0,A,own history,36,222,True,10.1,12629.39
+EN05,Weekend Day,Entertainment,4,4734.0,3474.0,6138.0,A,own history,36,222,True,12.27,15343.26
+EN06,Daytime,Entertainment,1,1490.0,1093.0,1932.0,A,own history,28,170,True,6.24,7799.46
+EN06,Daytime,Entertainment,2,1591.0,1168.0,2063.0,A,own history,28,170,True,6.66,8329.64
+EN06,Daytime,Entertainment,3,1442.0,1058.0,1870.0,A,own history,28,170,True,6.04,7550.17
+EN06,Daytime,Entertainment,4,1752.0,1286.0,2272.0,A,own history,28,170,True,7.34,9172.59
+EN06,Early Fringe,Entertainment,1,3375.0,2477.0,4376.0,A,own history,25,192,True,8.85,11065.03
+EN06,Early Fringe,Entertainment,2,3604.0,2645.0,4673.0,A,own history,25,192,True,9.45,11817.19
+EN06,Early Fringe,Entertainment,3,3267.0,2397.0,4236.0,A,own history,25,192,True,8.57,10711.36
+EN06,Early Fringe,Entertainment,4,3969.0,2913.0,5146.0,A,own history,25,192,True,10.41,13013.08
+EN06,Early Morning,Entertainment,1,1463.0,1074.0,1897.0,A,own history,20,131,True,6.53,8157.39
+EN06,Early Morning,Entertainment,2,1563.0,1147.0,2026.0,A,own history,20,131,True,6.97,8711.89
+EN06,Early Morning,Entertainment,3,1417.0,1040.0,1837.0,A,own history,20,131,True,6.32,7896.65
+EN06,Early Morning,Entertainment,4,1721.0,1263.0,2231.0,A,own history,20,131,True,7.67,9593.53
+EN06,Late Fringe,Entertainment,1,2741.0,2011.0,3554.0,A,own history,31,210,True,9.28,11598.2
+EN06,Late Fringe,Entertainment,2,2927.0,2148.0,3795.0,A,own history,31,210,True,9.91,12386.6
+EN06,Late Fringe,Entertainment,3,2653.0,1947.0,3440.0,A,own history,31,210,True,8.98,11227.49
+EN06,Late Fringe,Entertainment,4,3223.0,2366.0,4179.0,A,own history,31,210,True,10.91,13640.11
+EN06,Overnight,Entertainment,1,610.0,448.0,791.0,A,own history,23,141,True,5.78,7224.84
+EN06,Overnight,Entertainment,2,651.0,478.0,845.0,A,own history,23,141,True,6.17,7715.95
+EN06,Overnight,Entertainment,3,590.0,433.0,766.0,A,own history,23,141,True,5.6,6993.91
+EN06,Overnight,Entertainment,4,717.0,526.0,930.0,A,own history,23,141,True,6.8,8496.8
+EN06,Prime,Entertainment,1,10336.0,7586.0,13402.0,A,own history,32,211,True,17.1,21375.85
+EN06,Prime,Entertainment,2,11039.0,8102.0,14314.0,A,own history,32,211,True,18.26,22828.89
+EN06,Prime,Entertainment,3,10006.0,7343.0,12974.0,A,own history,32,211,True,16.55,20692.62
+EN06,Prime,Entertainment,4,12156.0,8921.0,15762.0,A,own history,32,211,True,20.11,25139.16
+EN06,Prime Access,Entertainment,1,3808.0,2795.0,4938.0,A,own history,19,129,True,6.84,8553.87
+EN06,Prime Access,Entertainment,2,4067.0,2985.0,5273.0,A,own history,19,129,True,7.31,9135.33
+EN06,Prime Access,Entertainment,3,3686.0,2705.0,4780.0,A,own history,19,129,True,6.62,8280.47
+EN06,Prime Access,Entertainment,4,4478.0,3287.0,5807.0,A,own history,19,129,True,8.05,10059.82
+EN06,Weekend Day,Entertainment,1,3243.0,2380.0,4205.0,A,own history,30,199,True,8.43,10541.66
+EN06,Weekend Day,Entertainment,2,3463.0,2542.0,4490.0,A,own history,30,199,True,9.01,11258.23
+EN06,Weekend Day,Entertainment,3,3139.0,2304.0,4070.0,A,own history,30,199,True,8.16,10204.71
+EN06,Weekend Day,Entertainment,4,3814.0,2799.0,4945.0,A,own history,30,199,True,9.92,12397.56
+EN07,Daytime,Entertainment,1,678.0,446.0,987.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Daytime,Entertainment,2,724.0,476.0,1054.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Daytime,Entertainment,3,656.0,432.0,955.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Daytime,Entertainment,4,797.0,524.0,1161.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Fringe,Entertainment,1,1070.0,704.0,1558.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Fringe,Entertainment,2,1143.0,752.0,1664.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Fringe,Entertainment,3,1036.0,682.0,1508.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Fringe,Entertainment,4,1258.0,828.0,1832.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Morning,Entertainment,1,552.0,363.0,803.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Morning,Entertainment,2,589.0,388.0,858.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Morning,Entertainment,3,534.0,351.0,777.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Early Morning,Entertainment,4,649.0,427.0,944.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Late Fringe,Entertainment,1,1000.0,658.0,1456.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Late Fringe,Entertainment,2,1068.0,703.0,1555.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Late Fringe,Entertainment,3,968.0,637.0,1409.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Late Fringe,Entertainment,4,1176.0,774.0,1712.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Overnight,Entertainment,1,198.0,130.0,288.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Overnight,Entertainment,2,211.0,139.0,307.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Overnight,Entertainment,3,191.0,126.0,279.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Overnight,Entertainment,4,233.0,153.0,339.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime,Entertainment,1,4017.0,2643.0,5849.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime,Entertainment,2,4291.0,2823.0,6247.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime,Entertainment,3,3889.0,2559.0,5662.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime,Entertainment,4,4725.0,3109.0,6879.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime Access,Entertainment,1,1665.0,1096.0,2425.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime Access,Entertainment,2,1778.0,1170.0,2590.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime Access,Entertainment,3,1612.0,1061.0,2347.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Prime Access,Entertainment,4,1958.0,1289.0,2852.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Weekend Day,Entertainment,1,944.0,621.0,1374.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Weekend Day,Entertainment,2,1008.0,663.0,1468.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Weekend Day,Entertainment,3,914.0,601.0,1330.0,D,peer CPM times the network's audience,0,0,False,,
+EN07,Weekend Day,Entertainment,4,1110.0,730.0,1616.0,D,peer CPM times the network's audience,0,0,False,,
+EN08,Daytime,Entertainment,1,1438.0,1055.0,1864.0,A,own history,38,261,True,7.6,9495.88
+EN08,Daytime,Entertainment,2,1536.0,1127.0,1991.0,A,own history,38,261,True,8.11,10141.37
+EN08,Daytime,Entertainment,3,1392.0,1022.0,1805.0,A,own history,38,261,True,7.35,9192.37
+EN08,Daytime,Entertainment,4,1691.0,1241.0,2193.0,A,own history,38,261,True,8.93,11167.67
+EN08,Early Fringe,Entertainment,1,1374.0,1008.0,1781.0,A,own history,26,168,True,6.42,8026.67
+EN08,Early Fringe,Entertainment,2,1467.0,1077.0,1903.0,A,own history,26,168,True,6.86,8572.29
+EN08,Early Fringe,Entertainment,3,1330.0,976.0,1724.0,A,own history,26,168,True,6.22,7770.12
+EN08,Early Fringe,Entertainment,4,1616.0,1186.0,2095.0,A,own history,26,168,True,7.55,9439.8
+EN08,Early Morning,Entertainment,1,1042.0,765.0,1351.0,A,own history,30,193,True,5.54,6919.71
+EN08,Early Morning,Entertainment,2,1113.0,817.0,1443.0,A,own history,30,193,True,5.91,7390.08
+EN08,Early Morning,Entertainment,3,1009.0,740.0,1308.0,A,own history,30,193,True,5.36,6698.53
+EN08,Early Morning,Entertainment,4,1226.0,900.0,1589.0,A,own history,30,193,True,6.51,8137.95
+EN08,Late Fringe,Entertainment,1,2511.0,1843.0,3256.0,A,own history,27,198,True,9.02,11278.75
+EN08,Late Fringe,Entertainment,2,2682.0,1968.0,3477.0,A,own history,27,198,True,9.64,12045.43
+EN08,Late Fringe,Entertainment,3,2431.0,1784.0,3152.0,A,own history,27,198,True,8.73,10918.25
+EN08,Late Fringe,Entertainment,4,2953.0,2167.0,3829.0,A,own history,27,198,True,10.61,13264.42
+EN08,Overnight,Entertainment,1,390.0,286.0,506.0,A,own history,27,191,True,5.15,6436.78
+EN08,Overnight,Entertainment,2,416.0,306.0,540.0,A,own history,27,191,True,5.5,6874.32
+EN08,Overnight,Entertainment,3,377.0,277.0,489.0,A,own history,27,191,True,4.98,6231.04
+EN08,Overnight,Entertainment,4,459.0,337.0,595.0,A,own history,27,191,True,6.06,7570.0
+EN08,Prime,Entertainment,1,9179.0,6736.0,11901.0,A,own history,63,441,True,14.27,17835.04
+EN08,Prime,Entertainment,2,9803.0,7194.0,12710.0,A,own history,63,441,True,15.24,19047.38
+EN08,Prime,Entertainment,3,8885.0,6521.0,11521.0,A,own history,63,441,True,13.81,17264.98
+EN08,Prime,Entertainment,4,10795.0,7922.0,13997.0,A,own history,63,441,True,16.78,20974.97
+EN08,Prime Access,Entertainment,1,4322.0,3172.0,5604.0,A,own history,26,156,True,11.2,13998.27
+EN08,Prime Access,Entertainment,2,4616.0,3388.0,5985.0,A,own history,26,156,True,11.96,14949.81
+EN08,Prime Access,Entertainment,3,4184.0,3071.0,5425.0,A,own history,26,156,True,10.84,13550.84
+EN08,Prime Access,Entertainment,4,5083.0,3731.0,6591.0,A,own history,26,156,True,13.17,16462.72
+EN08,Weekend Day,Entertainment,1,1791.0,1314.0,2322.0,A,own history,43,274,True,7.78,9720.15
+EN08,Weekend Day,Entertainment,2,1913.0,1404.0,2480.0,A,own history,43,274,True,8.3,10380.88
+EN08,Weekend Day,Entertainment,3,1734.0,1272.0,2248.0,A,own history,43,274,True,7.53,9409.47
+EN08,Weekend Day,Entertainment,4,2106.0,1546.0,2731.0,A,own history,43,274,True,9.15,11431.42
+EN09,Daytime,Entertainment,1,1332.0,541.0,2722.0,E,peer median for the daypart,0,0,False,,
+EN09,Daytime,Entertainment,2,1423.0,578.0,2907.0,E,peer median for the daypart,0,0,False,,
+EN09,Daytime,Entertainment,3,1289.0,523.0,2635.0,E,peer median for the daypart,0,0,False,,
+EN09,Daytime,Entertainment,4,1567.0,636.0,3202.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Fringe,Entertainment,1,2059.0,836.0,4208.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Fringe,Entertainment,2,2199.0,893.0,4494.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Fringe,Entertainment,3,1993.0,809.0,4074.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Fringe,Entertainment,4,2421.0,983.0,4949.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Morning,Entertainment,1,1204.0,489.0,2461.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Morning,Entertainment,2,1286.0,522.0,2628.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Morning,Entertainment,3,1166.0,473.0,2382.0,E,peer median for the daypart,0,0,False,,
+EN09,Early Morning,Entertainment,4,1416.0,575.0,2894.0,E,peer median for the daypart,0,0,False,,
+EN09,Late Fringe,Entertainment,1,2099.0,852.0,4291.0,E,peer median for the daypart,0,0,False,,
+EN09,Late Fringe,Entertainment,2,2242.0,910.0,4583.0,E,peer median for the daypart,0,0,False,,
+EN09,Late Fringe,Entertainment,3,2032.0,825.0,4154.0,E,peer median for the daypart,0,0,False,,
+EN09,Late Fringe,Entertainment,4,2469.0,1002.0,5046.0,E,peer median for the daypart,0,0,False,,
+EN09,Overnight,Entertainment,1,389.0,158.0,796.0,E,peer median for the daypart,0,0,False,,
+EN09,Overnight,Entertainment,2,416.0,169.0,850.0,E,peer median for the daypart,0,0,False,,
+EN09,Overnight,Entertainment,3,377.0,153.0,770.0,E,peer median for the daypart,0,0,False,,
+EN09,Overnight,Entertainment,4,458.0,186.0,936.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime,Entertainment,1,7730.0,3138.0,15799.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime,Entertainment,2,8255.0,3351.0,16873.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime,Entertainment,3,7483.0,3038.0,15294.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime,Entertainment,4,9091.0,3691.0,18580.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime Access,Entertainment,1,3290.0,1336.0,6725.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime Access,Entertainment,2,3514.0,1427.0,7182.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime Access,Entertainment,3,3185.0,1293.0,6510.0,E,peer median for the daypart,0,0,False,,
+EN09,Prime Access,Entertainment,4,3870.0,1571.0,7909.0,E,peer median for the daypart,0,0,False,,
+EN09,Weekend Day,Entertainment,1,2090.0,848.0,4271.0,E,peer median for the daypart,0,0,False,,
+EN09,Weekend Day,Entertainment,2,2232.0,906.0,4561.0,E,peer median for the daypart,0,0,False,,
+EN09,Weekend Day,Entertainment,3,2023.0,821.0,4134.0,E,peer median for the daypart,0,0,False,,
+EN09,Weekend Day,Entertainment,4,2458.0,998.0,5023.0,E,peer median for the daypart,0,0,False,,
+EN10,Daytime,Entertainment,1,898.0,659.0,1164.0,A,own history,45,287,True,6.55,8182.99
+EN10,Daytime,Entertainment,2,959.0,704.0,1243.0,A,own history,45,287,True,6.99,8739.24
+EN10,Daytime,Entertainment,3,869.0,638.0,1127.0,A,own history,45,287,True,6.34,7921.44
+EN10,Daytime,Entertainment,4,1056.0,775.0,1369.0,A,own history,45,287,True,7.7,9623.64
+EN10,Early Fringe,Entertainment,1,1587.0,1165.0,2058.0,A,own history,19,118,True,9.36,11694.47
+EN10,Early Fringe,Entertainment,2,1695.0,1244.0,2198.0,A,own history,19,118,True,9.99,12489.41
+EN10,Early Fringe,Entertainment,3,1536.0,1127.0,1992.0,A,own history,19,118,True,9.06,11320.68
+EN10,Early Fringe,Entertainment,4,1866.0,1370.0,2420.0,A,own history,19,118,True,11.0,13753.33
+EN10,Early Morning,Entertainment,1,510.0,375.0,662.0,A,own history,19,134,True,6.25,7807.52
+EN10,Early Morning,Entertainment,2,545.0,400.0,707.0,A,own history,19,134,True,6.67,8338.24
+EN10,Early Morning,Entertainment,3,494.0,363.0,641.0,A,own history,19,134,True,6.05,7557.97
+EN10,Early Morning,Entertainment,4,600.0,441.0,778.0,A,own history,19,134,True,7.35,9182.07
+EN10,Late Fringe,Entertainment,1,700.0,514.0,908.0,A,own history,31,195,True,6.94,8678.82
+EN10,Late Fringe,Entertainment,2,748.0,549.0,970.0,A,own history,31,195,True,7.42,9268.76
+EN10,Late Fringe,Entertainment,3,678.0,498.0,879.0,A,own history,31,195,True,6.72,8401.42
+EN10,Late Fringe,Entertainment,4,824.0,605.0,1068.0,A,own history,31,195,True,8.17,10206.76
+EN10,Overnight,Entertainment,1,189.0,139.0,246.0,A,own history,27,165,True,4.4,5502.95
+EN10,Overnight,Entertainment,2,202.0,148.0,262.0,A,own history,27,165,True,4.7,5877.02
+EN10,Overnight,Entertainment,3,183.0,135.0,238.0,A,own history,27,165,True,4.26,5327.06
+EN10,Overnight,Entertainment,4,223.0,163.0,289.0,A,own history,27,165,True,5.18,6471.77
+EN10,Prime,Entertainment,1,4103.0,3012.0,5321.0,A,own history,36,241,True,10.86,13574.14
+EN10,Prime,Entertainment,2,4382.0,3216.0,5682.0,A,own history,36,241,True,11.6,14496.85
+EN10,Prime,Entertainment,3,3972.0,2915.0,5151.0,A,own history,36,241,True,10.51,13140.27
+EN10,Prime,Entertainment,4,4826.0,3542.0,6257.0,A,own history,36,241,True,12.77,15963.92
+EN10,Prime Access,Entertainment,1,2019.0,1481.0,2617.0,A,own history,25,163,True,8.9,11125.68
+EN10,Prime Access,Entertainment,2,2156.0,1582.0,2795.0,A,own history,25,163,True,9.51,11881.95
+EN10,Prime Access,Entertainment,3,1954.0,1434.0,2534.0,A,own history,25,163,True,8.62,10770.07
+EN10,Prime Access,Entertainment,4,2374.0,1742.0,3078.0,A,own history,25,163,True,10.47,13084.4
+EN10,Weekend Day,Entertainment,1,989.0,726.0,1282.0,A,own history,23,159,True,8.37,10467.94
+EN10,Weekend Day,Entertainment,2,1056.0,775.0,1369.0,A,own history,23,159,True,8.94,11179.5
+EN10,Weekend Day,Entertainment,3,957.0,702.0,1241.0,A,own history,23,159,True,8.11,10133.35
+EN10,Weekend Day,Entertainment,4,1163.0,853.0,1508.0,A,own history,23,159,True,9.85,12310.86
+EN11,Daytime,Entertainment,1,1018.0,702.0,1448.0,B,own history blended with the network's level,4,24,True,,
+EN11,Daytime,Entertainment,2,1087.0,750.0,1546.0,B,own history blended with the network's level,4,24,True,,
+EN11,Daytime,Entertainment,3,985.0,680.0,1402.0,B,own history blended with the network's level,4,24,False,,
+EN11,Daytime,Entertainment,4,1197.0,826.0,1703.0,B,own history blended with the network's level,4,24,False,,
+EN11,Early Fringe,Entertainment,1,1567.0,1081.0,2228.0,B,own history blended with the network's level,3,20,False,,
+EN11,Early Fringe,Entertainment,2,1673.0,1154.0,2380.0,B,own history blended with the network's level,3,20,True,,
+EN11,Early Fringe,Entertainment,3,1517.0,1046.0,2157.0,B,own history blended with the network's level,3,20,True,,
+EN11,Early Fringe,Entertainment,4,1843.0,1271.0,2621.0,B,own history blended with the network's level,3,20,False,,
+EN11,Early Morning,Entertainment,1,1068.0,655.0,1722.0,C,network's other dayparts,0,0,False,,
+EN11,Early Morning,Entertainment,2,1141.0,700.0,1839.0,C,network's other dayparts,0,0,False,,
+EN11,Early Morning,Entertainment,3,1034.0,634.0,1667.0,C,network's other dayparts,0,0,False,,
+EN11,Early Morning,Entertainment,4,1256.0,770.0,2025.0,C,network's other dayparts,0,0,False,,
+EN11,Late Fringe,Entertainment,1,1638.0,1130.0,2329.0,B,own history blended with the network's level,5,26,True,6.4,7996.02
+EN11,Late Fringe,Entertainment,2,1749.0,1207.0,2488.0,B,own history blended with the network's level,5,26,True,6.83,8539.56
+EN11,Late Fringe,Entertainment,3,1585.0,1094.0,2255.0,B,own history blended with the network's level,5,26,True,6.19,7740.45
+EN11,Late Fringe,Entertainment,4,1926.0,1329.0,2739.0,B,own history blended with the network's level,5,26,False,7.52,9403.75
+EN11,Overnight,Entertainment,1,399.0,275.0,567.0,B,own history blended with the network's level,5,33,True,4.17,5217.17
+EN11,Overnight,Entertainment,2,426.0,294.0,605.0,B,own history blended with the network's level,5,33,True,4.46,5571.81
+EN11,Overnight,Entertainment,3,386.0,266.0,549.0,B,own history blended with the network's level,5,33,True,4.04,5050.42
+EN11,Overnight,Entertainment,4,469.0,323.0,667.0,B,own history blended with the network's level,5,33,False,4.91,6135.68
+EN11,Prime,Entertainment,1,7303.0,5038.0,10387.0,B,own history blended with the network's level,2,20,False,,
+EN11,Prime,Entertainment,2,7799.0,5380.0,11093.0,B,own history blended with the network's level,2,20,True,,
+EN11,Prime,Entertainment,3,7069.0,4877.0,10055.0,B,own history blended with the network's level,2,20,True,,
+EN11,Prime,Entertainment,4,8589.0,5925.0,12216.0,B,own history blended with the network's level,2,20,False,,
+EN11,Prime Access,Entertainment,1,3214.0,2217.0,4572.0,B,own history blended with the network's level,1,11,False,,
+EN11,Prime Access,Entertainment,2,3433.0,2368.0,4883.0,B,own history blended with the network's level,1,11,False,,
+EN11,Prime Access,Entertainment,3,3112.0,2147.0,4426.0,B,own history blended with the network's level,1,11,True,,
+EN11,Prime Access,Entertainment,4,3780.0,2608.0,5377.0,B,own history blended with the network's level,1,11,False,,
+EN11,Weekend Day,Entertainment,1,1853.0,1278.0,2635.0,B,own history blended with the network's level,5,41,True,6.36,7948.5
+EN11,Weekend Day,Entertainment,2,1978.0,1365.0,2814.0,B,own history blended with the network's level,5,41,True,6.79,8488.81
+EN11,Weekend Day,Entertainment,3,1793.0,1237.0,2551.0,B,own history blended with the network's level,5,41,False,6.16,7694.44
+EN11,Weekend Day,Entertainment,4,2179.0,1503.0,3099.0,B,own history blended with the network's level,5,41,True,7.48,9347.87
+EN12,Daytime,Entertainment,1,688.0,505.0,892.0,A,own history,35,231,True,6.33,7913.53
+EN12,Daytime,Entertainment,2,735.0,539.0,952.0,A,own history,35,231,True,6.76,8451.46
+EN12,Daytime,Entertainment,3,666.0,489.0,863.0,A,own history,35,231,True,6.13,7660.59
+EN12,Daytime,Entertainment,4,809.0,594.0,1049.0,A,own history,35,231,True,7.45,9306.74
+EN12,Early Fringe,Entertainment,1,1521.0,1116.0,1972.0,A,own history,30,203,True,9.64,12049.39
+EN12,Early Fringe,Entertainment,2,1625.0,1192.0,2106.0,A,own history,30,203,True,10.29,12868.45
+EN12,Early Fringe,Entertainment,3,1473.0,1081.0,1909.0,A,own history,30,203,True,9.33,11664.26
+EN12,Early Fringe,Entertainment,4,1789.0,1313.0,2320.0,A,own history,30,203,True,11.34,14170.73
+EN12,Early Morning,Entertainment,1,759.0,557.0,984.0,A,own history,38,240,True,7.63,9534.13
+EN12,Early Morning,Entertainment,2,810.0,595.0,1050.0,A,own history,38,240,True,8.15,10182.21
+EN12,Early Morning,Entertainment,3,734.0,539.0,952.0,A,own history,38,240,True,7.38,9229.39
+EN12,Early Morning,Entertainment,4,892.0,655.0,1157.0,A,own history,38,240,True,8.97,11212.65
+EN12,Late Fringe,Entertainment,1,1600.0,1174.0,2074.0,A,own history,41,246,True,11.09,13862.24
+EN12,Late Fringe,Entertainment,2,1708.0,1254.0,2215.0,A,own history,41,246,True,11.84,14804.53
+EN12,Late Fringe,Entertainment,3,1548.0,1136.0,2008.0,A,own history,41,246,True,10.74,13419.16
+EN12,Late Fringe,Entertainment,4,1881.0,1381.0,2439.0,A,own history,41,246,True,13.04,16302.74
+EN12,Overnight,Entertainment,1,261.0,192.0,339.0,A,own history,24,184,True,4.76,5943.77
+EN12,Overnight,Entertainment,2,279.0,205.0,362.0,A,own history,24,184,True,5.08,6347.8
+EN12,Overnight,Entertainment,3,253.0,186.0,328.0,A,own history,24,184,True,4.6,5753.79
+EN12,Overnight,Entertainment,4,308.0,226.0,399.0,A,own history,24,184,True,5.59,6990.2
+EN12,Prime,Entertainment,1,5172.0,3796.0,6706.0,A,own history,45,339,True,16.6,20754.14
+EN12,Prime,Entertainment,2,5524.0,4054.0,7162.0,A,own history,45,339,True,17.73,22164.91
+EN12,Prime,Entertainment,3,5007.0,3674.0,6492.0,A,own history,45,339,True,16.07,20090.77
+EN12,Prime,Entertainment,4,6083.0,4464.0,7887.0,A,own history,45,339,True,19.53,24407.99
+EN12,Prime Access,Entertainment,1,1715.0,1258.0,2223.0,A,own history,18,122,True,10.32,12901.31
+EN12,Prime Access,Entertainment,2,1831.0,1344.0,2374.0,A,own history,18,122,True,11.02,13778.29
+EN12,Prime Access,Entertainment,3,1660.0,1218.0,2152.0,A,own history,18,122,True,9.99,12488.95
+EN12,Prime Access,Entertainment,4,2017.0,1480.0,2615.0,A,own history,18,122,False,12.14,15172.64
+EN12,Weekend Day,Entertainment,1,1347.0,988.0,1746.0,A,own history,34,233,True,9.62,12029.29
+EN12,Weekend Day,Entertainment,2,1438.0,1056.0,1865.0,A,own history,34,233,True,10.28,12846.99
+EN12,Weekend Day,Entertainment,3,1304.0,957.0,1690.0,A,own history,34,233,True,9.32,11644.8
+EN12,Weekend Day,Entertainment,4,1584.0,1162.0,2054.0,A,own history,34,233,True,11.32,14147.1
+EN13,Daytime,Entertainment,1,891.0,615.0,1268.0,B,own history blended with the network's level,2,13,False,,
+EN13,Daytime,Entertainment,2,952.0,657.0,1354.0,B,own history blended with the network's level,2,13,False,,
+EN13,Daytime,Entertainment,3,863.0,595.0,1227.0,B,own history blended with the network's level,2,13,True,,
+EN13,Daytime,Entertainment,4,1048.0,723.0,1491.0,B,own history blended with the network's level,2,13,True,,
+EN13,Early Fringe,Entertainment,1,1423.0,982.0,2024.0,B,own history blended with the network's level,1,6,False,,
+EN13,Early Fringe,Entertainment,2,1520.0,1048.0,2161.0,B,own history blended with the network's level,1,6,False,,
+EN13,Early Fringe,Entertainment,3,1377.0,950.0,1959.0,B,own history blended with the network's level,1,6,True,,
+EN13,Early Fringe,Entertainment,4,1673.0,1154.0,2380.0,B,own history blended with the network's level,1,6,False,,
+EN13,Early Morning,Entertainment,1,650.0,449.0,925.0,B,own history blended with the network's level,1,3,False,,
+EN13,Early Morning,Entertainment,2,695.0,479.0,988.0,B,own history blended with the network's level,1,3,False,,
+EN13,Early Morning,Entertainment,3,630.0,434.0,895.0,B,own history blended with the network's level,1,3,False,,
+EN13,Early Morning,Entertainment,4,765.0,528.0,1088.0,B,own history blended with the network's level,1,3,True,,
+EN13,Late Fringe,Entertainment,1,1265.0,776.0,2039.0,C,network's other dayparts,0,0,False,,
+EN13,Late Fringe,Entertainment,2,1351.0,829.0,2178.0,C,network's other dayparts,0,0,True,,
+EN13,Late Fringe,Entertainment,3,1225.0,751.0,1974.0,C,network's other dayparts,0,0,False,,
+EN13,Late Fringe,Entertainment,4,1488.0,912.0,2398.0,C,network's other dayparts,0,0,False,,
+EN13,Overnight,Entertainment,1,201.0,138.0,286.0,B,own history blended with the network's level,1,6,False,,
+EN13,Overnight,Entertainment,2,214.0,148.0,305.0,B,own history blended with the network's level,1,6,True,,
+EN13,Overnight,Entertainment,3,194.0,134.0,276.0,B,own history blended with the network's level,1,6,False,,
+EN13,Overnight,Entertainment,4,236.0,163.0,336.0,B,own history blended with the network's level,1,6,False,,
+EN13,Prime,Entertainment,1,4165.0,2873.0,5924.0,B,own history blended with the network's level,1,8,False,,
+EN13,Prime,Entertainment,2,4448.0,3069.0,6327.0,B,own history blended with the network's level,1,8,True,,
+EN13,Prime,Entertainment,3,4032.0,2781.0,5735.0,B,own history blended with the network's level,1,8,False,,
+EN13,Prime,Entertainment,4,4898.0,3379.0,6967.0,B,own history blended with the network's level,1,8,False,,
+EN13,Prime Access,Entertainment,1,1934.0,1334.0,2750.0,B,own history blended with the network's level,4,32,False,,
+EN13,Prime Access,Entertainment,2,2065.0,1425.0,2937.0,B,own history blended with the network's level,4,32,True,,
+EN13,Prime Access,Entertainment,3,1872.0,1291.0,2662.0,B,own history blended with the network's level,4,32,True,,
+EN13,Prime Access,Entertainment,4,2274.0,1569.0,3235.0,B,own history blended with the network's level,4,32,True,,
+EN13,Weekend Day,Entertainment,1,1259.0,772.0,2030.0,C,network's other dayparts,0,0,False,,
+EN13,Weekend Day,Entertainment,2,1345.0,825.0,2168.0,C,network's other dayparts,0,0,False,,
+EN13,Weekend Day,Entertainment,3,1219.0,748.0,1965.0,C,network's other dayparts,0,0,False,,
+EN13,Weekend Day,Entertainment,4,1481.0,908.0,2387.0,C,network's other dayparts,0,0,False,,
+EN14,Daytime,Entertainment,1,981.0,720.0,1272.0,A,own history,56,366,True,6.97,8707.68
+EN14,Daytime,Entertainment,2,1048.0,769.0,1358.0,A,own history,56,366,True,7.44,9299.58
+EN14,Daytime,Entertainment,3,950.0,697.0,1231.0,A,own history,56,366,True,6.74,8429.35
+EN14,Daytime,Entertainment,4,1154.0,847.0,1496.0,A,own history,56,366,True,8.19,10240.7
+EN14,Early Fringe,Entertainment,1,1458.0,1070.0,1890.0,A,own history,36,214,True,7.48,9349.89
+EN14,Early Fringe,Entertainment,2,1557.0,1143.0,2019.0,A,own history,36,214,True,7.99,9985.46
+EN14,Early Fringe,Entertainment,3,1411.0,1036.0,1830.0,A,own history,36,214,True,7.24,9051.04
+EN14,Early Fringe,Entertainment,4,1715.0,1258.0,2223.0,A,own history,36,214,True,8.8,10995.98
+EN14,Early Morning,Entertainment,1,1055.0,774.0,1367.0,A,own history,25,173,True,8.19,10238.08
+EN14,Early Morning,Entertainment,2,1126.0,827.0,1460.0,A,own history,25,173,True,8.75,10934.01
+EN14,Early Morning,Entertainment,3,1021.0,749.0,1324.0,A,own history,25,173,True,7.93,9910.84
+EN14,Early Morning,Entertainment,4,1240.0,910.0,1608.0,A,own history,25,173,True,9.63,12040.53
+EN14,Late Fringe,Entertainment,1,1642.0,1205.0,2129.0,A,own history,39,258,True,8.09,10106.89
+EN14,Late Fringe,Entertainment,2,1753.0,1287.0,2274.0,A,own history,39,258,True,8.64,10793.92
+EN14,Late Fringe,Entertainment,3,1589.0,1166.0,2061.0,A,own history,39,258,True,7.83,9783.85
+EN14,Late Fringe,Entertainment,4,1931.0,1417.0,2504.0,A,own history,39,258,True,9.51,11886.25
+EN14,Overnight,Entertainment,1,339.0,249.0,440.0,A,own history,28,197,True,5.19,6485.08
+EN14,Overnight,Entertainment,2,362.0,266.0,470.0,A,own history,28,197,True,5.54,6925.91
+EN14,Overnight,Entertainment,3,328.0,241.0,426.0,A,own history,28,197,True,5.02,6277.8
+EN14,Overnight,Entertainment,4,399.0,293.0,517.0,A,own history,28,197,True,6.1,7626.81
+EN14,Prime,Entertainment,1,6011.0,4412.0,7794.0,A,own history,42,287,True,12.96,16205.53
+EN14,Prime,Entertainment,2,6420.0,4712.0,8324.0,A,own history,42,287,True,13.85,17307.11
+EN14,Prime,Entertainment,3,5819.0,4271.0,7545.0,A,own history,42,287,True,12.55,15687.55
+EN14,Prime,Entertainment,4,7070.0,5188.0,9167.0,A,own history,42,287,True,15.25,19058.58
+EN14,Prime Access,Entertainment,1,2188.0,1606.0,2837.0,A,own history,17,120,True,10.34,12926.89
+EN14,Prime Access,Entertainment,2,2337.0,1715.0,3030.0,A,own history,17,120,True,11.04,13805.61
+EN14,Prime Access,Entertainment,3,2118.0,1555.0,2747.0,A,own history,17,120,True,10.01,12513.71
+EN14,Prime Access,Entertainment,4,2574.0,1889.0,3337.0,A,own history,17,120,True,12.16,15202.73
+EN14,Weekend Day,Entertainment,1,1621.0,1190.0,2102.0,A,own history,41,282,True,7.41,9267.62
+EN14,Weekend Day,Entertainment,2,1732.0,1271.0,2245.0,A,own history,41,282,True,7.92,9897.59
+EN14,Weekend Day,Entertainment,3,1570.0,1152.0,2035.0,A,own history,41,282,True,7.18,8971.4
+EN14,Weekend Day,Entertainment,4,1907.0,1400.0,2473.0,A,own history,41,282,True,8.72,10899.22
+EN15,Daytime,Entertainment,1,512.0,353.0,728.0,B,own history blended with the network's level,3,17,True,,
+EN15,Daytime,Entertainment,2,547.0,377.0,777.0,B,own history blended with the network's level,3,17,False,,
+EN15,Daytime,Entertainment,3,495.0,342.0,705.0,B,own history blended with the network's level,3,17,True,,
+EN15,Daytime,Entertainment,4,602.0,415.0,856.0,B,own history blended with the network's level,3,17,True,,
+EN15,Early Fringe,Entertainment,1,761.0,525.0,1083.0,B,own history blended with the network's level,4,25,False,,
+EN15,Early Fringe,Entertainment,2,813.0,561.0,1156.0,B,own history blended with the network's level,4,25,True,,
+EN15,Early Fringe,Entertainment,3,737.0,508.0,1048.0,B,own history blended with the network's level,4,25,True,,
+EN15,Early Fringe,Entertainment,4,895.0,617.0,1273.0,B,own history blended with the network's level,4,25,False,,
+EN15,Early Morning,Entertainment,1,496.0,304.0,800.0,C,network's other dayparts,0,0,False,,
+EN15,Early Morning,Entertainment,2,530.0,325.0,854.0,C,network's other dayparts,0,0,False,,
+EN15,Early Morning,Entertainment,3,480.0,295.0,774.0,C,network's other dayparts,0,0,False,,
+EN15,Early Morning,Entertainment,4,584.0,358.0,941.0,C,network's other dayparts,0,0,False,,
+EN15,Late Fringe,Entertainment,1,950.0,655.0,1351.0,B,own history blended with the network's level,3,19,False,,
+EN15,Late Fringe,Entertainment,2,1014.0,700.0,1443.0,B,own history blended with the network's level,3,19,True,,
+EN15,Late Fringe,Entertainment,3,919.0,634.0,1308.0,B,own history blended with the network's level,3,19,True,,
+EN15,Late Fringe,Entertainment,4,1117.0,771.0,1589.0,B,own history blended with the network's level,3,19,False,,
+EN15,Overnight,Entertainment,1,171.0,118.0,243.0,B,own history blended with the network's level,6,38,True,5.09,6368.59
+EN15,Overnight,Entertainment,2,182.0,126.0,259.0,B,own history blended with the network's level,6,38,True,5.44,6801.5
+EN15,Overnight,Entertainment,3,165.0,114.0,235.0,B,own history blended with the network's level,6,38,False,4.93,6165.03
+EN15,Overnight,Entertainment,4,201.0,139.0,286.0,B,own history blended with the network's level,6,38,True,5.99,7489.8
+EN15,Prime,Entertainment,1,2897.0,1999.0,4121.0,B,own history blended with the network's level,2,9,False,,
+EN15,Prime,Entertainment,2,3094.0,2135.0,4401.0,B,own history blended with the network's level,2,9,False,,
+EN15,Prime,Entertainment,3,2805.0,1935.0,3990.0,B,own history blended with the network's level,2,9,False,,
+EN15,Prime,Entertainment,4,3408.0,2351.0,4847.0,B,own history blended with the network's level,2,9,True,,
+EN15,Prime Access,Entertainment,1,1275.0,880.0,1814.0,B,own history blended with the network's level,1,5,False,,
+EN15,Prime Access,Entertainment,2,1362.0,940.0,1937.0,B,own history blended with the network's level,1,5,True,,
+EN15,Prime Access,Entertainment,3,1235.0,852.0,1756.0,B,own history blended with the network's level,1,5,False,,
+EN15,Prime Access,Entertainment,4,1500.0,1035.0,2134.0,B,own history blended with the network's level,1,5,False,,
+EN15,Weekend Day,Entertainment,1,944.0,651.0,1343.0,B,own history blended with the network's level,3,12,True,,
+EN15,Weekend Day,Entertainment,2,1009.0,696.0,1435.0,B,own history blended with the network's level,3,12,False,,
+EN15,Weekend Day,Entertainment,3,914.0,631.0,1300.0,B,own history blended with the network's level,3,12,True,,
+EN15,Weekend Day,Entertainment,4,1111.0,766.0,1580.0,B,own history blended with the network's level,3,12,True,,
+KaFI01,Daytime,Kids and Family,1,788.0,578.0,1021.0,A,own history,40,255,True,4.36,5450.63
+KaFI01,Daytime,Kids and Family,2,899.0,660.0,1165.0,A,own history,40,255,True,4.97,6217.56
+KaFI01,Daytime,Kids and Family,3,865.0,635.0,1122.0,A,own history,40,255,True,4.79,5986.34
+KaFI01,Daytime,Kids and Family,4,1125.0,825.0,1458.0,A,own history,40,255,True,6.22,7780.68
+KaFI01,Early Fringe,Kids and Family,1,1131.0,830.0,1467.0,A,own history,31,213,True,5.27,6590.93
+KaFI01,Early Fringe,Kids and Family,2,1290.0,947.0,1673.0,A,own history,31,213,True,6.01,7518.31
+KaFI01,Early Fringe,Kids and Family,3,1242.0,912.0,1611.0,A,own history,31,213,True,5.79,7238.72
+KaFI01,Early Fringe,Kids and Family,4,1615.0,1185.0,2093.0,A,own history,31,213,True,7.53,9408.44
+KaFI01,Early Morning,Kids and Family,1,713.0,524.0,925.0,A,own history,25,147,True,5.75,7182.87
+KaFI01,Early Morning,Kids and Family,2,814.0,597.0,1055.0,A,own history,25,147,True,6.55,8193.54
+KaFI01,Early Morning,Kids and Family,3,784.0,575.0,1016.0,A,own history,25,147,True,6.31,7888.83
+KaFI01,Early Morning,Kids and Family,4,1018.0,747.0,1320.0,A,own history,25,147,True,8.2,10253.43
+KaFI01,Late Fringe,Kids and Family,1,967.0,709.0,1253.0,A,own history,27,182,True,4.79,5983.32
+KaFI01,Late Fringe,Kids and Family,2,1103.0,809.0,1430.0,A,own history,27,182,True,5.46,6825.2
+KaFI01,Late Fringe,Kids and Family,3,1062.0,779.0,1376.0,A,own history,27,182,True,5.26,6571.38
+KaFI01,Late Fringe,Kids and Family,4,1380.0,1013.0,1789.0,A,own history,27,182,True,6.83,8541.08
+KaFI01,Overnight,Kids and Family,1,174.0,127.0,225.0,A,own history,23,161,True,2.91,3643.21
+KaFI01,Overnight,Kids and Family,2,198.0,145.0,257.0,A,own history,23,161,True,3.32,4155.82
+KaFI01,Overnight,Kids and Family,3,191.0,140.0,247.0,A,own history,23,161,True,3.2,4001.27
+KaFI01,Overnight,Kids and Family,4,248.0,182.0,321.0,A,own history,23,161,True,4.16,5200.61
+KaFI01,Prime,Kids and Family,1,3683.0,2703.0,4775.0,A,own history,42,280,True,8.29,10358.63
+KaFI01,Prime,Kids and Family,2,4201.0,3083.0,5447.0,A,own history,42,280,True,9.45,11816.14
+KaFI01,Prime,Kids and Family,3,4044.0,2968.0,5244.0,A,own history,42,280,True,9.1,11376.71
+KaFI01,Prime,Kids and Family,4,5257.0,3858.0,6816.0,A,own history,42,280,True,11.83,14786.76
+KaFI01,Prime Access,Kids and Family,1,1975.0,1450.0,2561.0,A,own history,36,285,True,6.6,8244.57
+KaFI01,Prime Access,Kids and Family,2,2253.0,1654.0,2922.0,A,own history,36,285,True,7.52,9404.62
+KaFI01,Prime Access,Kids and Family,3,2169.0,1592.0,2813.0,A,own history,36,285,True,7.24,9054.88
+KaFI01,Prime Access,Kids and Family,4,2820.0,2069.0,3656.0,A,own history,36,285,True,9.42,11768.98
+KaFI01,Weekend Day,Kids and Family,1,1313.0,964.0,1703.0,A,own history,30,183,True,4.72,5901.3
+KaFI01,Weekend Day,Kids and Family,2,1498.0,1100.0,1943.0,A,own history,30,183,True,5.39,6731.64
+KaFI01,Weekend Day,Kids and Family,3,1442.0,1059.0,1870.0,A,own history,30,183,True,5.19,6481.3
+KaFI01,Weekend Day,Kids and Family,4,1875.0,1376.0,2431.0,A,own history,30,183,True,6.74,8424.0
+KaFI02,Daytime,Kids and Family,1,556.0,408.0,720.0,A,own history,36,264,True,2.58,3227.78
+KaFI02,Daytime,Kids and Family,2,634.0,465.0,822.0,A,own history,36,264,True,2.95,3681.95
+KaFI02,Daytime,Kids and Family,3,610.0,448.0,791.0,A,own history,36,264,True,2.84,3545.02
+KaFI02,Daytime,Kids and Family,4,793.0,582.0,1028.0,A,own history,36,264,True,3.69,4607.6
+KaFI02,Early Fringe,Kids and Family,1,1600.0,1174.0,2074.0,A,own history,42,307,True,5.44,6799.9
+KaFI02,Early Fringe,Kids and Family,2,1825.0,1339.0,2366.0,A,own history,42,307,True,6.21,7756.68
+KaFI02,Early Fringe,Kids and Family,3,1757.0,1289.0,2278.0,A,own history,42,307,True,5.97,7468.22
+KaFI02,Early Fringe,Kids and Family,4,2283.0,1676.0,2961.0,A,own history,42,307,True,7.77,9706.74
+KaFI02,Early Morning,Kids and Family,1,700.0,514.0,907.0,A,own history,28,179,True,4.2,5245.57
+KaFI02,Early Morning,Kids and Family,2,798.0,586.0,1035.0,A,own history,28,179,True,4.79,5983.64
+KaFI02,Early Morning,Kids and Family,3,769.0,564.0,997.0,A,own history,28,179,True,4.61,5761.12
+KaFI02,Early Morning,Kids and Family,4,999.0,733.0,1295.0,A,own history,28,179,True,5.99,7487.95
+KaFI02,Late Fringe,Kids and Family,1,1512.0,1110.0,1961.0,A,own history,37,252,True,5.41,6758.13
+KaFI02,Late Fringe,Kids and Family,2,1725.0,1266.0,2236.0,A,own history,37,252,True,6.17,7709.03
+KaFI02,Late Fringe,Kids and Family,3,1661.0,1219.0,2153.0,A,own history,37,252,True,5.94,7422.34
+KaFI02,Late Fringe,Kids and Family,4,2158.0,1584.0,2799.0,A,own history,37,252,True,7.72,9647.11
+KaFI02,Overnight,Kids and Family,1,228.0,167.0,295.0,A,own history,23,128,True,2.07,2585.38
+KaFI02,Overnight,Kids and Family,2,260.0,191.0,337.0,A,own history,23,128,True,2.36,2949.15
+KaFI02,Overnight,Kids and Family,3,250.0,183.0,324.0,A,own history,23,128,True,2.27,2839.48
+KaFI02,Overnight,Kids and Family,4,325.0,238.0,421.0,A,own history,23,128,True,2.95,3690.58
+KaFI02,Prime,Kids and Family,1,5349.0,3926.0,6936.0,A,own history,48,315,True,8.38,10470.78
+KaFI02,Prime,Kids and Family,2,6102.0,4478.0,7912.0,A,own history,48,315,True,9.56,11944.07
+KaFI02,Prime,Kids and Family,3,5875.0,4312.0,7618.0,A,own history,48,315,True,9.2,11499.89
+KaFI02,Prime,Kids and Family,4,7636.0,5604.0,9901.0,A,own history,48,315,True,11.96,14946.85
+KaFI02,Prime Access,Kids and Family,1,1998.0,1466.0,2590.0,A,own history,23,151,True,4.68,5854.82
+KaFI02,Prime Access,Kids and Family,2,2279.0,1672.0,2955.0,A,own history,23,151,True,5.34,6678.62
+KaFI02,Prime Access,Kids and Family,3,2194.0,1610.0,2845.0,A,own history,23,151,True,5.14,6430.25
+KaFI02,Prime Access,Kids and Family,4,2852.0,2093.0,3698.0,A,own history,23,151,True,6.69,8357.65
+KaFI02,Weekend Day,Kids and Family,1,848.0,622.0,1099.0,A,own history,35,234,True,3.33,4161.01
+KaFI02,Weekend Day,Kids and Family,2,967.0,710.0,1254.0,A,own history,35,234,True,3.8,4746.48
+KaFI02,Weekend Day,Kids and Family,3,931.0,683.0,1207.0,A,own history,35,234,True,3.66,4569.97
+KaFI02,Weekend Day,Kids and Family,4,1210.0,888.0,1569.0,A,own history,35,234,True,4.75,5939.77
+KaFI03,Daytime,Kids and Family,1,321.0,236.0,416.0,A,own history,47,301,True,3.92,4897.46
+KaFI03,Daytime,Kids and Family,2,366.0,269.0,475.0,A,own history,47,301,True,4.47,5586.56
+KaFI03,Daytime,Kids and Family,3,353.0,259.0,457.0,A,own history,47,301,True,4.3,5378.8
+KaFI03,Daytime,Kids and Family,4,459.0,337.0,595.0,A,own history,47,301,True,5.59,6991.04
+KaFI03,Early Fringe,Kids and Family,1,528.0,388.0,685.0,A,own history,38,238,True,3.96,4947.96
+KaFI03,Early Fringe,Kids and Family,2,603.0,442.0,782.0,A,own history,38,238,True,4.52,5644.16
+KaFI03,Early Fringe,Kids and Family,3,580.0,426.0,753.0,A,own history,38,238,True,4.35,5434.26
+KaFI03,Early Fringe,Kids and Family,4,754.0,554.0,978.0,A,own history,38,238,True,5.65,7063.12
+KaFI03,Early Morning,Kids and Family,1,411.0,302.0,533.0,A,own history,28,188,True,6.01,7506.78
+KaFI03,Early Morning,Kids and Family,2,469.0,344.0,608.0,A,own history,28,188,True,6.85,8563.02
+KaFI03,Early Morning,Kids and Family,3,452.0,332.0,586.0,A,own history,28,188,True,6.6,8244.58
+KaFI03,Early Morning,Kids and Family,4,587.0,431.0,761.0,A,own history,28,188,True,8.57,10715.8
+KaFI03,Late Fringe,Kids and Family,1,533.0,391.0,691.0,A,own history,32,224,True,5.27,6582.7
+KaFI03,Late Fringe,Kids and Family,2,608.0,446.0,788.0,A,own history,32,224,True,6.01,7508.92
+KaFI03,Late Fringe,Kids and Family,3,585.0,430.0,759.0,A,own history,32,224,True,5.78,7229.67
+KaFI03,Late Fringe,Kids and Family,4,761.0,558.0,987.0,A,own history,32,224,True,7.52,9396.68
+KaFI03,Overnight,Kids and Family,1,107.0,78.0,138.0,A,own history,24,174,True,2.96,3694.16
+KaFI03,Overnight,Kids and Family,2,122.0,89.0,158.0,A,own history,24,174,True,3.37,4213.94
+KaFI03,Overnight,Kids and Family,3,117.0,86.0,152.0,A,own history,24,174,True,3.25,4057.23
+KaFI03,Overnight,Kids and Family,4,152.0,112.0,197.0,A,own history,24,174,True,4.22,5273.35
+KaFI03,Prime,Kids and Family,1,1590.0,1167.0,2062.0,A,own history,45,319,True,6.55,8188.58
+KaFI03,Prime,Kids and Family,2,1814.0,1331.0,2352.0,A,own history,45,319,True,7.47,9340.75
+KaFI03,Prime,Kids and Family,3,1746.0,1282.0,2264.0,A,own history,45,319,True,7.19,8993.38
+KaFI03,Prime,Kids and Family,4,2270.0,1666.0,2943.0,A,own history,45,319,True,9.35,11689.05
+KaFI03,Prime Access,Kids and Family,1,856.0,628.0,1109.0,A,own history,23,153,True,6.67,8340.56
+KaFI03,Prime Access,Kids and Family,2,976.0,716.0,1265.0,A,own history,23,153,True,7.61,9514.12
+KaFI03,Prime Access,Kids and Family,3,940.0,690.0,1218.0,A,own history,23,153,True,7.33,9160.3
+KaFI03,Prime Access,Kids and Family,4,1221.0,896.0,1584.0,A,own history,23,153,True,9.52,11906.0
+KaFI03,Weekend Day,Kids and Family,1,466.0,342.0,604.0,A,own history,37,260,True,5.33,6661.58
+KaFI03,Weekend Day,Kids and Family,2,532.0,390.0,690.0,A,own history,37,260,True,6.08,7598.89
+KaFI03,Weekend Day,Kids and Family,3,512.0,376.0,664.0,A,own history,37,260,True,5.85,7316.3
+KaFI03,Weekend Day,Kids and Family,4,665.0,488.0,863.0,A,own history,37,260,True,7.61,9509.29
+KaFI04,Daytime,Kids and Family,1,1058.0,776.0,1372.0,A,own history,51,354,True,3.88,4844.88
+KaFI04,Daytime,Kids and Family,2,1207.0,886.0,1565.0,A,own history,51,354,True,4.42,5526.57
+KaFI04,Daytime,Kids and Family,3,1162.0,853.0,1506.0,A,own history,51,354,True,4.26,5321.05
+KaFI04,Daytime,Kids and Family,4,1510.0,1108.0,1958.0,A,own history,51,354,True,5.53,6915.97
+KaFI04,Early Fringe,Kids and Family,1,2176.0,1597.0,2821.0,A,own history,26,142,True,5.74,7174.39
+KaFI04,Early Fringe,Kids and Family,2,2482.0,1822.0,3218.0,A,own history,26,142,True,6.55,8183.86
+KaFI04,Early Fringe,Kids and Family,3,2390.0,1754.0,3099.0,A,own history,26,142,True,6.3,7879.51
+KaFI04,Early Fringe,Kids and Family,4,3106.0,2280.0,4027.0,A,own history,26,142,True,8.19,10241.31
+KaFI04,Early Morning,Kids and Family,1,1018.0,747.0,1320.0,A,own history,22,144,True,4.82,6028.2
+KaFI04,Early Morning,Kids and Family,2,1161.0,852.0,1506.0,A,own history,22,144,True,5.5,6876.4
+KaFI04,Early Morning,Kids and Family,3,1118.0,821.0,1450.0,A,own history,22,144,True,5.3,6620.68
+KaFI04,Early Morning,Kids and Family,4,1453.0,1067.0,1885.0,A,own history,22,144,True,6.88,8605.15
+KaFI04,Late Fringe,Kids and Family,1,1882.0,1381.0,2441.0,A,own history,37,244,True,5.0,6246.99
+KaFI04,Late Fringe,Kids and Family,2,2147.0,1576.0,2784.0,A,own history,37,244,True,5.7,7125.97
+KaFI04,Late Fringe,Kids and Family,3,2067.0,1517.0,2681.0,A,own history,37,244,True,5.49,6860.96
+KaFI04,Late Fringe,Kids and Family,4,2687.0,1972.0,3484.0,A,own history,37,244,True,7.13,8917.46
+KaFI04,Overnight,Kids and Family,1,334.0,245.0,433.0,A,own history,26,180,True,2.15,2691.9
+KaFI04,Overnight,Kids and Family,2,381.0,279.0,494.0,A,own history,26,180,True,2.46,3070.66
+KaFI04,Overnight,Kids and Family,3,366.0,269.0,475.0,A,own history,26,180,True,2.37,2956.47
+KaFI04,Overnight,Kids and Family,4,476.0,350.0,618.0,A,own history,26,180,True,3.07,3842.64
+KaFI04,Prime,Kids and Family,1,4599.0,3375.0,5963.0,A,own history,45,310,True,8.31,10385.82
+KaFI04,Prime,Kids and Family,2,5246.0,3850.0,6802.0,A,own history,45,310,True,9.48,11847.15
+KaFI04,Prime,Kids and Family,3,5051.0,3707.0,6549.0,A,own history,45,310,True,9.13,11406.58
+KaFI04,Prime,Kids and Family,4,6565.0,4818.0,8512.0,A,own history,45,310,True,11.86,14825.57
+KaFI04,Prime Access,Kids and Family,1,2570.0,1886.0,3332.0,A,own history,24,131,True,5.89,7361.1
+KaFI04,Prime Access,Kids and Family,2,2932.0,2152.0,3801.0,A,own history,24,131,True,6.72,8396.84
+KaFI04,Prime Access,Kids and Family,3,2823.0,2072.0,3660.0,A,own history,24,131,True,6.47,8084.57
+KaFI04,Prime Access,Kids and Family,4,3669.0,2693.0,4757.0,A,own history,24,131,True,8.41,10507.84
+KaFI04,Weekend Day,Kids and Family,1,1348.0,989.0,1748.0,A,own history,30,205,True,4.32,5398.92
+KaFI04,Weekend Day,Kids and Family,2,1538.0,1129.0,1994.0,A,own history,30,205,True,4.93,6158.57
+KaFI04,Weekend Day,Kids and Family,3,1481.0,1087.0,1920.0,A,own history,30,205,True,4.74,5929.54
+KaFI04,Weekend Day,Kids and Family,4,1924.0,1412.0,2495.0,A,own history,30,205,True,6.17,7706.86
+KaFI05,Daytime,Kids and Family,1,750.0,550.0,972.0,A,own history,40,271,True,4.54,5671.65
+KaFI05,Daytime,Kids and Family,2,855.0,628.0,1109.0,A,own history,40,271,True,5.18,6469.68
+KaFI05,Daytime,Kids and Family,3,823.0,604.0,1068.0,A,own history,40,271,True,4.98,6229.08
+KaFI05,Daytime,Kids and Family,4,1070.0,785.0,1388.0,A,own history,40,271,True,6.48,8096.18
+KaFI05,Early Fringe,Kids and Family,1,1478.0,1085.0,1917.0,A,own history,44,295,True,6.91,8639.17
+KaFI05,Early Fringe,Kids and Family,2,1686.0,1238.0,2187.0,A,own history,44,295,True,7.88,9854.74
+KaFI05,Early Fringe,Kids and Family,3,1624.0,1192.0,2105.0,A,own history,44,295,True,7.59,9488.26
+KaFI05,Early Fringe,Kids and Family,4,2110.0,1549.0,2736.0,A,own history,44,295,True,9.87,12332.26
+KaFI05,Early Morning,Kids and Family,1,866.0,636.0,1123.0,A,own history,33,244,True,6.29,7857.15
+KaFI05,Early Morning,Kids and Family,2,988.0,725.0,1281.0,A,own history,33,244,True,7.17,8962.68
+KaFI05,Early Morning,Kids and Family,3,952.0,698.0,1234.0,A,own history,33,244,True,6.9,8629.38
+KaFI05,Early Morning,Kids and Family,4,1237.0,908.0,1604.0,A,own history,33,244,True,8.97,11215.94
+KaFI05,Late Fringe,Kids and Family,1,1250.0,917.0,1620.0,A,own history,28,172,True,5.67,7085.05
+KaFI05,Late Fringe,Kids and Family,2,1425.0,1046.0,1848.0,A,own history,28,172,True,6.47,8081.95
+KaFI05,Late Fringe,Kids and Family,3,1372.0,1007.0,1780.0,A,own history,28,172,True,6.23,7781.39
+KaFI05,Late Fringe,Kids and Family,4,1784.0,1309.0,2313.0,A,own history,28,172,True,8.09,10113.78
+KaFI05,Overnight,Kids and Family,1,208.0,153.0,270.0,A,own history,31,197,True,2.56,3204.71
+KaFI05,Overnight,Kids and Family,2,237.0,174.0,308.0,A,own history,31,197,True,2.92,3655.63
+KaFI05,Overnight,Kids and Family,3,228.0,168.0,296.0,A,own history,31,197,True,2.82,3519.68
+KaFI05,Overnight,Kids and Family,4,297.0,218.0,385.0,A,own history,31,197,True,3.66,4574.66
+KaFI05,Prime,Kids and Family,1,4168.0,3059.0,5404.0,A,own history,46,335,True,8.89,11106.96
+KaFI05,Prime,Kids and Family,2,4755.0,3489.0,6165.0,A,own history,46,335,True,10.14,12669.76
+KaFI05,Prime,Kids and Family,3,4578.0,3360.0,5936.0,A,own history,46,335,True,9.76,12198.59
+KaFI05,Prime,Kids and Family,4,5950.0,4367.0,7715.0,A,own history,46,335,True,12.68,15854.99
+KaFI05,Prime Access,Kids and Family,1,1907.0,1399.0,2472.0,A,own history,23,148,True,6.25,7809.44
+KaFI05,Prime Access,Kids and Family,2,2175.0,1596.0,2820.0,A,own history,23,148,True,7.13,8908.27
+KaFI05,Prime Access,Kids and Family,3,2094.0,1537.0,2715.0,A,own history,23,148,True,6.86,8576.98
+KaFI05,Prime Access,Kids and Family,4,2722.0,1998.0,3529.0,A,own history,23,148,True,8.92,11147.84
+KaFI05,Weekend Day,Kids and Family,1,1156.0,848.0,1498.0,A,own history,35,242,True,6.49,8118.19
+KaFI05,Weekend Day,Kids and Family,2,1318.0,967.0,1709.0,A,own history,35,242,True,7.41,9260.46
+KaFI05,Weekend Day,Kids and Family,3,1269.0,932.0,1646.0,A,own history,35,242,True,7.13,8916.08
+KaFI05,Weekend Day,Kids and Family,4,1650.0,1211.0,2139.0,A,own history,35,242,True,9.27,11588.57
+KaFI06,Daytime,Kids and Family,1,310.0,228.0,403.0,A,own history,35,223,True,3.76,4693.82
+KaFI06,Daytime,Kids and Family,2,354.0,260.0,459.0,A,own history,35,223,True,4.28,5354.26
+KaFI06,Daytime,Kids and Family,3,341.0,250.0,442.0,A,own history,35,223,True,4.12,5155.14
+KaFI06,Daytime,Kids and Family,4,443.0,325.0,575.0,A,own history,35,223,True,5.36,6700.34
+KaFI06,Early Fringe,Kids and Family,1,472.0,346.0,612.0,A,own history,41,254,True,4.81,6013.56
+KaFI06,Early Fringe,Kids and Family,2,538.0,395.0,698.0,A,own history,41,254,True,5.49,6859.7
+KaFI06,Early Fringe,Kids and Family,3,518.0,380.0,672.0,A,own history,41,254,True,5.28,6604.6
+KaFI06,Early Fringe,Kids and Family,4,673.0,494.0,873.0,A,own history,41,254,True,6.87,8584.25
+KaFI06,Early Morning,Kids and Family,1,296.0,218.0,384.0,A,own history,25,166,True,4.5,5620.34
+KaFI06,Early Morning,Kids and Family,2,338.0,248.0,438.0,A,own history,25,166,True,5.13,6411.14
+KaFI06,Early Morning,Kids and Family,3,326.0,239.0,422.0,A,own history,25,166,True,4.94,6172.72
+KaFI06,Early Morning,Kids and Family,4,423.0,310.0,549.0,A,own history,25,166,True,6.42,8022.93
+KaFI06,Late Fringe,Kids and Family,1,420.0,308.0,544.0,A,own history,37,262,True,5.53,6910.39
+KaFI06,Late Fringe,Kids and Family,2,479.0,351.0,621.0,A,own history,37,262,True,6.31,7882.71
+KaFI06,Late Fringe,Kids and Family,3,461.0,338.0,597.0,A,own history,37,262,True,6.07,7589.56
+KaFI06,Late Fringe,Kids and Family,4,599.0,440.0,777.0,A,own history,37,262,True,7.89,9864.45
+KaFI06,Overnight,Kids and Family,1,85.0,62.0,110.0,A,own history,29,179,True,2.39,2986.9
+KaFI06,Overnight,Kids and Family,2,97.0,71.0,125.0,A,own history,29,179,True,2.73,3407.17
+KaFI06,Overnight,Kids and Family,3,93.0,68.0,121.0,A,own history,29,179,True,2.62,3280.46
+KaFI06,Overnight,Kids and Family,4,121.0,89.0,157.0,A,own history,29,179,True,3.41,4263.75
+KaFI06,Prime,Kids and Family,1,1998.0,1466.0,2590.0,A,own history,53,346,True,9.35,11686.98
+KaFI06,Prime,Kids and Family,2,2279.0,1672.0,2955.0,A,own history,53,346,True,10.67,13331.4
+KaFI06,Prime,Kids and Family,3,2194.0,1610.0,2845.0,A,own history,53,346,True,10.27,12835.62
+KaFI06,Prime,Kids and Family,4,2852.0,2093.0,3697.0,A,own history,53,346,True,13.35,16682.96
+KaFI06,Prime Access,Kids and Family,1,506.0,371.0,656.0,A,own history,24,174,True,4.39,5483.28
+KaFI06,Prime Access,Kids and Family,2,577.0,423.0,748.0,A,own history,24,174,True,5.0,6254.8
+KaFI06,Prime Access,Kids and Family,3,555.0,408.0,720.0,A,own history,24,174,True,4.82,6022.19
+KaFI06,Prime Access,Kids and Family,4,722.0,530.0,936.0,A,own history,24,174,True,6.26,7827.28
+KaFI06,Weekend Day,Kids and Family,1,473.0,347.0,613.0,A,own history,39,271,True,4.8,6005.75
+KaFI06,Weekend Day,Kids and Family,2,540.0,396.0,700.0,A,own history,39,271,True,5.48,6850.78
+KaFI06,Weekend Day,Kids and Family,3,519.0,381.0,674.0,A,own history,39,271,True,5.28,6596.01
+KaFI06,Weekend Day,Kids and Family,4,675.0,495.0,875.0,A,own history,39,271,True,6.86,8573.09
+KaFI07,Daytime,Kids and Family,1,547.0,402.0,710.0,A,own history,46,302,True,5.77,7212.41
+KaFI07,Daytime,Kids and Family,2,624.0,458.0,810.0,A,own history,46,302,True,6.58,8227.24
+KaFI07,Daytime,Kids and Family,3,601.0,441.0,780.0,A,own history,46,302,True,6.34,7921.28
+KaFI07,Daytime,Kids and Family,4,781.0,574.0,1013.0,A,own history,46,302,True,8.24,10295.59
+KaFI07,Early Fringe,Kids and Family,1,644.0,473.0,835.0,A,own history,39,259,True,5.45,6808.78
+KaFI07,Early Fringe,Kids and Family,2,735.0,539.0,953.0,A,own history,39,259,True,6.21,7766.81
+KaFI07,Early Fringe,Kids and Family,3,708.0,519.0,917.0,A,own history,39,259,True,5.98,7477.97
+KaFI07,Early Fringe,Kids and Family,4,920.0,675.0,1192.0,A,own history,39,259,True,7.78,9719.41
+KaFI07,Early Morning,Kids and Family,1,492.0,361.0,638.0,A,own history,25,156,True,6.27,7839.71
+KaFI07,Early Morning,Kids and Family,2,561.0,412.0,728.0,A,own history,25,156,True,7.15,8942.79
+KaFI07,Early Morning,Kids and Family,3,540.0,397.0,701.0,A,own history,25,156,True,6.89,8610.22
+KaFI07,Early Morning,Kids and Family,4,702.0,515.0,911.0,A,own history,25,156,True,8.95,11191.04
+KaFI07,Late Fringe,Kids and Family,1,741.0,544.0,961.0,A,own history,39,261,True,6.33,7911.39
+KaFI07,Late Fringe,Kids and Family,2,845.0,620.0,1096.0,A,own history,39,261,True,7.22,9024.56
+KaFI07,Late Fringe,Kids and Family,3,814.0,597.0,1055.0,A,own history,39,261,True,6.95,8688.95
+KaFI07,Late Fringe,Kids and Family,4,1057.0,776.0,1371.0,A,own history,39,261,True,9.03,11293.36
+KaFI07,Overnight,Kids and Family,1,109.0,80.0,141.0,A,own history,26,165,True,3.53,4418.13
+KaFI07,Overnight,Kids and Family,2,124.0,91.0,161.0,A,own history,26,165,True,4.03,5039.78
+KaFI07,Overnight,Kids and Family,3,119.0,88.0,155.0,A,own history,26,165,True,3.88,4852.36
+KaFI07,Overnight,Kids and Family,4,155.0,114.0,201.0,A,own history,26,165,True,5.05,6306.8
+KaFI07,Prime,Kids and Family,1,1973.0,1448.0,2558.0,A,own history,52,343,True,9.53,11918.17
+KaFI07,Prime,Kids and Family,2,2251.0,1652.0,2918.0,A,own history,52,343,True,10.88,13595.12
+KaFI07,Prime,Kids and Family,3,2167.0,1590.0,2810.0,A,own history,52,343,True,10.47,13089.54
+KaFI07,Prime,Kids and Family,4,2816.0,2067.0,3652.0,A,own history,52,343,True,13.61,17012.98
+KaFI07,Prime Access,Kids and Family,1,1011.0,742.0,1311.0,A,own history,23,160,True,6.6,8253.58
+KaFI07,Prime Access,Kids and Family,2,1154.0,847.0,1496.0,A,own history,23,160,True,7.53,9414.9
+KaFI07,Prime Access,Kids and Family,3,1111.0,815.0,1440.0,A,own history,23,160,True,7.25,9064.78
+KaFI07,Prime Access,Kids and Family,4,1444.0,1060.0,1872.0,A,own history,23,160,True,9.43,11781.84
+KaFI07,Weekend Day,Kids and Family,1,532.0,391.0,690.0,A,own history,35,252,True,5.74,7175.66
+KaFI07,Weekend Day,Kids and Family,2,607.0,446.0,787.0,A,own history,35,252,True,6.55,8185.31
+KaFI07,Weekend Day,Kids and Family,3,584.0,429.0,758.0,A,own history,35,252,True,6.3,7880.91
+KaFI07,Weekend Day,Kids and Family,4,760.0,558.0,985.0,A,own history,35,252,True,8.19,10243.13
+LI01,Daytime,Lifestyle,1,984.0,722.0,1276.0,A,own history,52,333,True,7.72,9644.43
+LI01,Daytime,Lifestyle,2,1069.0,785.0,1387.0,A,own history,52,333,True,8.38,10480.27
+LI01,Daytime,Lifestyle,3,937.0,687.0,1214.0,A,own history,52,333,True,7.34,9178.64
+LI01,Daytime,Lifestyle,4,1061.0,779.0,1376.0,A,own history,52,333,True,8.32,10399.31
+LI01,Early Fringe,Lifestyle,1,2314.0,1698.0,3000.0,A,own history,24,159,True,11.77,14715.17
+LI01,Early Fringe,Lifestyle,2,2514.0,1845.0,3260.0,A,own history,24,159,True,12.79,15990.47
+LI01,Early Fringe,Lifestyle,3,2202.0,1616.0,2855.0,A,own history,24,159,True,11.2,14004.5
+LI01,Early Fringe,Lifestyle,4,2495.0,1831.0,3235.0,A,own history,24,159,True,12.69,15866.96
+LI01,Early Morning,Lifestyle,1,772.0,566.0,1001.0,A,own history,24,160,True,7.22,9023.55
+LI01,Early Morning,Lifestyle,2,839.0,615.0,1087.0,A,own history,24,160,True,7.84,9805.58
+LI01,Early Morning,Lifestyle,3,734.0,539.0,952.0,A,own history,24,160,True,6.87,8587.75
+LI01,Early Morning,Lifestyle,4,832.0,611.0,1079.0,A,own history,24,160,True,7.78,9729.84
+LI01,Late Fringe,Lifestyle,1,1809.0,1328.0,2346.0,A,own history,32,221,True,11.33,14159.93
+LI01,Late Fringe,Lifestyle,2,1966.0,1443.0,2549.0,A,own history,32,221,True,12.31,15387.11
+LI01,Late Fringe,Lifestyle,3,1722.0,1264.0,2233.0,A,own history,32,221,True,10.78,13476.07
+LI01,Late Fringe,Lifestyle,4,1951.0,1432.0,2530.0,A,own history,32,221,True,12.21,15268.26
+LI01,Overnight,Lifestyle,1,282.0,207.0,366.0,A,own history,29,179,True,4.15,5189.53
+LI01,Overnight,Lifestyle,2,306.0,225.0,397.0,A,own history,29,179,True,4.51,5639.28
+LI01,Overnight,Lifestyle,3,268.0,197.0,348.0,A,own history,29,179,True,3.95,4938.9
+LI01,Overnight,Lifestyle,4,304.0,223.0,394.0,A,own history,29,179,True,4.48,5595.72
+LI01,Prime,Lifestyle,1,7340.0,5387.0,9518.0,A,own history,24,143,True,17.21,21515.16
+LI01,Prime,Lifestyle,2,7977.0,5854.0,10343.0,A,own history,24,143,True,18.7,23379.78
+LI01,Prime,Lifestyle,3,6986.0,5127.0,9058.0,A,own history,24,143,True,16.38,20476.08
+LI01,Prime,Lifestyle,4,7915.0,5809.0,10263.0,A,own history,24,143,True,18.56,23199.19
+LI01,Prime Access,Lifestyle,1,3573.0,2622.0,4632.0,A,own history,27,163,True,13.88,17354.86
+LI01,Prime Access,Lifestyle,2,3882.0,2849.0,5034.0,A,own history,27,163,True,15.09,18858.93
+LI01,Prime Access,Lifestyle,3,3400.0,2495.0,4409.0,A,own history,27,163,True,13.21,16516.7
+LI01,Prime Access,Lifestyle,4,3852.0,2827.0,4995.0,A,own history,27,163,True,14.97,18713.26
+LI01,Weekend Day,Lifestyle,1,1391.0,1021.0,1804.0,A,own history,44,292,True,9.22,11519.41
+LI01,Weekend Day,Lifestyle,2,1512.0,1110.0,1961.0,A,own history,44,292,True,10.01,12517.74
+LI01,Weekend Day,Lifestyle,3,1324.0,972.0,1717.0,A,own history,44,292,True,8.77,10963.07
+LI01,Weekend Day,Lifestyle,4,1500.0,1101.0,1945.0,A,own history,44,292,True,9.94,12421.05
+LI02,Daytime,Lifestyle,1,953.0,658.0,1356.0,B,own history blended with the network's level,3,21,True,,
+LI02,Daytime,Lifestyle,2,1036.0,714.0,1473.0,B,own history blended with the network's level,3,21,True,,
+LI02,Daytime,Lifestyle,3,907.0,626.0,1290.0,B,own history blended with the network's level,3,21,True,,
+LI02,Daytime,Lifestyle,4,1028.0,709.0,1462.0,B,own history blended with the network's level,3,21,False,,
+LI02,Early Fringe,Lifestyle,1,1599.0,1103.0,2275.0,B,own history blended with the network's level,3,27,True,,
+LI02,Early Fringe,Lifestyle,2,1738.0,1199.0,2472.0,B,own history blended with the network's level,3,27,True,,
+LI02,Early Fringe,Lifestyle,3,1522.0,1050.0,2165.0,B,own history blended with the network's level,3,27,True,,
+LI02,Early Fringe,Lifestyle,4,1724.0,1190.0,2453.0,B,own history blended with the network's level,3,27,False,,
+LI02,Early Morning,Lifestyle,1,964.0,665.0,1371.0,B,own history blended with the network's level,2,10,True,,
+LI02,Early Morning,Lifestyle,2,1048.0,723.0,1490.0,B,own history blended with the network's level,2,10,True,,
+LI02,Early Morning,Lifestyle,3,918.0,633.0,1305.0,B,own history blended with the network's level,2,10,False,,
+LI02,Early Morning,Lifestyle,4,1040.0,717.0,1479.0,B,own history blended with the network's level,2,10,False,,
+LI02,Late Fringe,Lifestyle,1,1496.0,1032.0,2127.0,B,own history blended with the network's level,3,24,True,,
+LI02,Late Fringe,Lifestyle,2,1625.0,1121.0,2312.0,B,own history blended with the network's level,3,24,True,,
+LI02,Late Fringe,Lifestyle,3,1423.0,982.0,2025.0,B,own history blended with the network's level,3,24,False,,
+LI02,Late Fringe,Lifestyle,4,1613.0,1113.0,2294.0,B,own history blended with the network's level,3,24,False,,
+LI02,Overnight,Lifestyle,1,287.0,176.0,462.0,C,network's other dayparts,0,0,False,,
+LI02,Overnight,Lifestyle,2,312.0,191.0,502.0,C,network's other dayparts,0,0,False,,
+LI02,Overnight,Lifestyle,3,273.0,167.0,440.0,C,network's other dayparts,0,0,False,,
+LI02,Overnight,Lifestyle,4,309.0,190.0,499.0,C,network's other dayparts,0,0,False,,
+LI02,Prime,Lifestyle,1,6502.0,4485.0,9248.0,B,own history blended with the network's level,2,17,False,,
+LI02,Prime,Lifestyle,2,7066.0,4874.0,10050.0,B,own history blended with the network's level,2,17,False,,
+LI02,Prime,Lifestyle,3,6188.0,4269.0,8802.0,B,own history blended with the network's level,2,17,True,,
+LI02,Prime,Lifestyle,4,7011.0,4837.0,9972.0,B,own history blended with the network's level,2,17,True,,
+LI02,Prime Access,Lifestyle,1,2481.0,1711.0,3528.0,B,own history blended with the network's level,1,13,False,,
+LI02,Prime Access,Lifestyle,2,2695.0,1859.0,3834.0,B,own history blended with the network's level,1,13,True,,
+LI02,Prime Access,Lifestyle,3,2361.0,1629.0,3358.0,B,own history blended with the network's level,1,13,False,,
+LI02,Prime Access,Lifestyle,4,2675.0,1845.0,3804.0,B,own history blended with the network's level,1,13,False,,
+LI02,Weekend Day,Lifestyle,1,1259.0,868.0,1791.0,B,own history blended with the network's level,2,13,True,,
+LI02,Weekend Day,Lifestyle,2,1368.0,944.0,1946.0,B,own history blended with the network's level,2,13,True,,
+LI02,Weekend Day,Lifestyle,3,1198.0,826.0,1704.0,B,own history blended with the network's level,2,13,False,,
+LI02,Weekend Day,Lifestyle,4,1357.0,936.0,1931.0,B,own history blended with the network's level,2,13,False,,
+LI03,Daytime,Lifestyle,1,1688.0,1164.0,2401.0,B,own history blended with the network's level,5,34,True,5.75,7185.5
+LI03,Daytime,Lifestyle,2,1834.0,1265.0,2609.0,B,own history blended with the network's level,5,34,True,6.25,7808.24
+LI03,Daytime,Lifestyle,3,1606.0,1108.0,2285.0,B,own history blended with the network's level,5,34,True,5.47,6838.47
+LI03,Daytime,Lifestyle,4,1820.0,1255.0,2589.0,B,own history blended with the network's level,5,34,False,6.2,7747.92
+LI03,Early Fringe,Lifestyle,1,2101.0,1450.0,2989.0,B,own history blended with the network's level,2,16,False,,
+LI03,Early Fringe,Lifestyle,2,2283.0,1575.0,3248.0,B,own history blended with the network's level,2,16,True,,
+LI03,Early Fringe,Lifestyle,3,2000.0,1380.0,2844.0,B,own history blended with the network's level,2,16,False,,
+LI03,Early Fringe,Lifestyle,4,2266.0,1563.0,3223.0,B,own history blended with the network's level,2,16,True,,
+LI03,Early Morning,Lifestyle,1,1287.0,888.0,1831.0,B,own history blended with the network's level,3,23,True,,
+LI03,Early Morning,Lifestyle,2,1399.0,965.0,1989.0,B,own history blended with the network's level,3,23,False,,
+LI03,Early Morning,Lifestyle,3,1225.0,845.0,1742.0,B,own history blended with the network's level,3,23,False,,
+LI03,Early Morning,Lifestyle,4,1388.0,957.0,1974.0,B,own history blended with the network's level,3,23,True,,
+LI03,Late Fringe,Lifestyle,1,2984.0,2058.0,4244.0,B,own history blended with the network's level,2,13,True,,
+LI03,Late Fringe,Lifestyle,2,3242.0,2237.0,4612.0,B,own history blended with the network's level,2,13,False,,
+LI03,Late Fringe,Lifestyle,3,2840.0,1959.0,4039.0,B,own history blended with the network's level,2,13,False,,
+LI03,Late Fringe,Lifestyle,4,3217.0,2220.0,4576.0,B,own history blended with the network's level,2,13,True,,
+LI03,Overnight,Lifestyle,1,421.0,291.0,599.0,B,own history blended with the network's level,1,13,True,,
+LI03,Overnight,Lifestyle,2,458.0,316.0,651.0,B,own history blended with the network's level,1,13,False,,
+LI03,Overnight,Lifestyle,3,401.0,277.0,570.0,B,own history blended with the network's level,1,13,False,,
+LI03,Overnight,Lifestyle,4,454.0,313.0,646.0,B,own history blended with the network's level,1,13,False,,
+LI03,Prime,Lifestyle,1,7222.0,4982.0,10273.0,B,own history blended with the network's level,2,13,True,,
+LI03,Prime,Lifestyle,2,7848.0,5414.0,11163.0,B,own history blended with the network's level,2,13,False,,
+LI03,Prime,Lifestyle,3,6874.0,4742.0,9777.0,B,own history blended with the network's level,2,13,True,,
+LI03,Prime,Lifestyle,4,7788.0,5372.0,11077.0,B,own history blended with the network's level,2,13,False,,
+LI03,Prime Access,Lifestyle,1,4693.0,3237.0,6675.0,B,own history blended with the network's level,1,4,False,,
+LI03,Prime Access,Lifestyle,2,5099.0,3518.0,7253.0,B,own history blended with the network's level,1,4,True,,
+LI03,Prime Access,Lifestyle,3,4466.0,3081.0,6352.0,B,own history blended with the network's level,1,4,False,,
+LI03,Prime Access,Lifestyle,4,5060.0,3491.0,7197.0,B,own history blended with the network's level,1,4,False,,
+LI03,Weekend Day,Lifestyle,1,2178.0,1502.0,3097.0,B,own history blended with the network's level,2,13,False,,
+LI03,Weekend Day,Lifestyle,2,2366.0,1632.0,3366.0,B,own history blended with the network's level,2,13,True,,
+LI03,Weekend Day,Lifestyle,3,2072.0,1430.0,2948.0,B,own history blended with the network's level,2,13,False,,
+LI03,Weekend Day,Lifestyle,4,2348.0,1620.0,3340.0,B,own history blended with the network's level,2,13,True,,
+LI04,Daytime,Lifestyle,1,541.0,397.0,701.0,A,own history,33,236,True,7.55,9433.64
+LI04,Daytime,Lifestyle,2,588.0,431.0,762.0,A,own history,33,236,True,8.2,10251.21
+LI04,Daytime,Lifestyle,3,515.0,378.0,668.0,A,own history,33,236,True,7.18,8978.04
+LI04,Daytime,Lifestyle,4,583.0,428.0,756.0,A,own history,33,236,True,8.14,10172.03
+LI04,Early Fringe,Lifestyle,1,747.0,548.0,969.0,A,own history,26,177,True,8.73,10908.25
+LI04,Early Fringe,Lifestyle,2,812.0,596.0,1053.0,A,own history,26,177,True,9.48,11853.62
+LI04,Early Fringe,Lifestyle,3,711.0,522.0,922.0,A,own history,26,177,True,8.31,10381.44
+LI04,Early Fringe,Lifestyle,4,806.0,591.0,1045.0,A,own history,26,177,True,9.41,11762.06
+LI04,Early Morning,Lifestyle,1,524.0,384.0,679.0,A,own history,28,165,True,8.69,10857.51
+LI04,Early Morning,Lifestyle,2,569.0,418.0,738.0,A,own history,28,165,True,9.44,11798.48
+LI04,Early Morning,Lifestyle,3,498.0,366.0,646.0,A,own history,28,165,True,8.27,10333.14
+LI04,Early Morning,Lifestyle,4,565.0,414.0,732.0,A,own history,28,165,True,9.37,11707.34
+LI04,Late Fringe,Lifestyle,1,750.0,550.0,972.0,A,own history,26,164,True,8.28,10349.57
+LI04,Late Fringe,Lifestyle,2,815.0,598.0,1056.0,A,own history,26,164,True,9.0,11246.52
+LI04,Late Fringe,Lifestyle,3,713.0,524.0,925.0,A,own history,26,164,True,7.88,9849.73
+LI04,Late Fringe,Lifestyle,4,808.0,593.0,1048.0,A,own history,26,164,True,8.93,11159.65
+LI04,Overnight,Lifestyle,1,225.0,165.0,291.0,A,own history,25,176,True,6.9,8624.78
+LI04,Overnight,Lifestyle,2,244.0,179.0,317.0,A,own history,25,176,True,7.5,9372.25
+LI04,Overnight,Lifestyle,3,214.0,157.0,277.0,A,own history,25,176,True,6.57,8208.24
+LI04,Overnight,Lifestyle,4,242.0,178.0,314.0,A,own history,25,176,True,7.44,9299.85
+LI04,Prime,Lifestyle,1,2828.0,2076.0,3667.0,A,own history,36,240,True,14.18,17728.33
+LI04,Prime,Lifestyle,2,3073.0,2256.0,3985.0,A,own history,36,240,True,15.41,19264.76
+LI04,Prime,Lifestyle,3,2692.0,1975.0,3490.0,A,own history,36,240,True,13.5,16872.13
+LI04,Prime,Lifestyle,4,3050.0,2238.0,3954.0,A,own history,36,240,True,15.29,19115.96
+LI04,Prime Access,Lifestyle,1,1288.0,945.0,1670.0,A,own history,25,172,True,10.37,12958.89
+LI04,Prime Access,Lifestyle,2,1400.0,1027.0,1815.0,A,own history,25,172,True,11.27,14081.98
+LI04,Prime Access,Lifestyle,3,1226.0,900.0,1589.0,A,own history,25,172,True,9.87,12333.04
+LI04,Prime Access,Lifestyle,4,1389.0,1019.0,1801.0,A,own history,25,172,True,11.18,13973.21
+LI04,Weekend Day,Lifestyle,1,577.0,423.0,748.0,A,own history,40,269,True,7.2,8994.49
+LI04,Weekend Day,Lifestyle,2,627.0,460.0,813.0,A,own history,40,269,True,7.82,9774.0
+LI04,Weekend Day,Lifestyle,3,549.0,403.0,712.0,A,own history,40,269,True,6.85,8560.1
+LI04,Weekend Day,Lifestyle,4,622.0,456.0,806.0,A,own history,40,269,True,7.76,9698.51
+LI05,Daytime,Lifestyle,1,1119.0,772.0,1591.0,B,own history blended with the network's level,2,13,False,,
+LI05,Daytime,Lifestyle,2,1216.0,839.0,1729.0,B,own history blended with the network's level,2,13,False,,
+LI05,Daytime,Lifestyle,3,1065.0,735.0,1515.0,B,own history blended with the network's level,2,13,False,,
+LI05,Daytime,Lifestyle,4,1206.0,832.0,1716.0,B,own history blended with the network's level,2,13,True,,
+LI05,Early Fringe,Lifestyle,1,1810.0,1248.0,2574.0,B,own history blended with the network's level,1,5,False,,
+LI05,Early Fringe,Lifestyle,2,1967.0,1357.0,2797.0,B,own history blended with the network's level,1,5,True,,
+LI05,Early Fringe,Lifestyle,3,1722.0,1188.0,2450.0,B,own history blended with the network's level,1,5,False,,
+LI05,Early Fringe,Lifestyle,4,1951.0,1346.0,2776.0,B,own history blended with the network's level,1,5,False,,
+LI05,Early Morning,Lifestyle,1,1450.0,1000.0,2062.0,B,own history blended with the network's level,3,29,False,,
+LI05,Early Morning,Lifestyle,2,1575.0,1087.0,2241.0,B,own history blended with the network's level,3,29,True,,
+LI05,Early Morning,Lifestyle,3,1380.0,952.0,1962.0,B,own history blended with the network's level,3,29,True,,
+LI05,Early Morning,Lifestyle,4,1563.0,1078.0,2223.0,B,own history blended with the network's level,3,29,False,,
+LI05,Late Fringe,Lifestyle,1,1801.0,1243.0,2562.0,B,own history blended with the network's level,3,23,False,,
+LI05,Late Fringe,Lifestyle,2,1958.0,1350.0,2784.0,B,own history blended with the network's level,3,23,True,,
+LI05,Late Fringe,Lifestyle,3,1714.0,1183.0,2439.0,B,own history blended with the network's level,3,23,True,,
+LI05,Late Fringe,Lifestyle,4,1942.0,1340.0,2763.0,B,own history blended with the network's level,3,23,False,,
+LI05,Overnight,Lifestyle,1,329.0,202.0,530.0,C,network's other dayparts,0,0,False,,
+LI05,Overnight,Lifestyle,2,357.0,219.0,576.0,C,network's other dayparts,0,0,False,,
+LI05,Overnight,Lifestyle,3,313.0,192.0,504.0,C,network's other dayparts,0,0,False,,
+LI05,Overnight,Lifestyle,4,355.0,217.0,572.0,C,network's other dayparts,0,0,False,,
+LI05,Prime,Lifestyle,1,5999.0,4139.0,8533.0,B,own history blended with the network's level,4,35,False,,
+LI05,Prime,Lifestyle,2,6519.0,4497.0,9273.0,B,own history blended with the network's level,4,35,True,,
+LI05,Prime,Lifestyle,3,5710.0,3939.0,8121.0,B,own history blended with the network's level,4,35,True,,
+LI05,Prime,Lifestyle,4,6469.0,4463.0,9201.0,B,own history blended with the network's level,4,35,False,,
+LI05,Prime Access,Lifestyle,1,2989.0,2062.0,4252.0,B,own history blended with the network's level,1,12,False,,
+LI05,Prime Access,Lifestyle,2,3249.0,2241.0,4621.0,B,own history blended with the network's level,1,12,True,,
+LI05,Prime Access,Lifestyle,3,2845.0,1963.0,4047.0,B,own history blended with the network's level,1,12,False,,
+LI05,Prime Access,Lifestyle,4,3223.0,2224.0,4585.0,B,own history blended with the network's level,1,12,False,,
+LI05,Weekend Day,Lifestyle,1,1566.0,960.0,2524.0,C,network's other dayparts,0,0,False,,
+LI05,Weekend Day,Lifestyle,2,1702.0,1044.0,2743.0,C,network's other dayparts,0,0,True,,
+LI05,Weekend Day,Lifestyle,3,1490.0,914.0,2402.0,C,network's other dayparts,0,0,False,,
+LI05,Weekend Day,Lifestyle,4,1689.0,1036.0,2721.0,C,network's other dayparts,0,0,False,,
+LI06,Daytime,Lifestyle,1,3424.0,2513.0,4440.0,A,own history,26,194,True,10.77,13463.14
+LI06,Daytime,Lifestyle,2,3721.0,2731.0,4825.0,A,own history,26,194,True,11.7,14629.93
+LI06,Daytime,Lifestyle,3,3259.0,2392.0,4226.0,A,own history,26,194,True,10.25,12812.93
+LI06,Daytime,Lifestyle,4,3692.0,2710.0,4788.0,A,own history,26,194,True,11.61,14516.92
+LI06,Early Fringe,Lifestyle,1,4795.0,3519.0,6218.0,A,own history,24,137,True,11.47,14337.02
+LI06,Early Fringe,Lifestyle,2,5211.0,3824.0,6757.0,A,own history,24,137,True,12.46,15579.54
+LI06,Early Fringe,Lifestyle,3,4564.0,3349.0,5918.0,A,own history,24,137,True,10.92,13644.61
+LI06,Early Fringe,Lifestyle,4,5171.0,3795.0,6704.0,A,own history,24,137,True,12.37,15459.2
+LI06,Early Morning,Lifestyle,1,2444.0,1794.0,3169.0,A,own history,29,193,True,9.89,12358.98
+LI06,Early Morning,Lifestyle,2,2656.0,1949.0,3444.0,A,own history,29,193,True,10.74,13430.08
+LI06,Early Morning,Lifestyle,3,2326.0,1707.0,3016.0,A,own history,29,193,True,9.41,11762.1
+LI06,Early Morning,Lifestyle,4,2635.0,1934.0,3417.0,A,own history,29,193,True,10.66,13326.34
+LI06,Late Fringe,Lifestyle,1,4892.0,3590.0,6343.0,A,own history,17,101,True,10.15,12684.13
+LI06,Late Fringe,Lifestyle,2,5316.0,3902.0,6893.0,A,own history,17,101,True,11.03,13783.41
+LI06,Late Fringe,Lifestyle,3,4656.0,3417.0,6037.0,A,own history,17,101,True,9.66,12071.55
+LI06,Late Fringe,Lifestyle,4,5275.0,3871.0,6840.0,A,own history,17,101,True,10.94,13676.94
+LI06,Overnight,Lifestyle,1,1104.0,810.0,1431.0,A,own history,21,150,True,6.08,7601.5
+LI06,Overnight,Lifestyle,2,1199.0,880.0,1555.0,A,own history,21,150,True,6.61,8260.29
+LI06,Overnight,Lifestyle,3,1050.0,771.0,1362.0,A,own history,21,150,True,5.79,7234.38
+LI06,Overnight,Lifestyle,4,1190.0,873.0,1543.0,A,own history,21,150,True,6.56,8196.48
+LI06,Prime,Lifestyle,1,19231.0,14114.0,24936.0,A,own history,53,368,True,21.69,27114.47
+LI06,Prime,Lifestyle,2,20898.0,15337.0,27097.0,A,own history,53,368,True,23.57,29464.36
+LI06,Prime,Lifestyle,3,18303.0,13432.0,23732.0,A,own history,53,368,True,20.64,25804.97
+LI06,Prime,Lifestyle,4,20737.0,15219.0,26888.0,A,own history,53,368,True,23.39,29236.77
+LI06,Prime Access,Lifestyle,1,6497.0,4768.0,8424.0,A,own history,14,104,True,12.79,15981.62
+LI06,Prime Access,Lifestyle,2,7060.0,5181.0,9154.0,A,own history,14,104,True,13.89,17366.68
+LI06,Prime Access,Lifestyle,3,6183.0,4538.0,8017.0,A,own history,14,104,True,12.17,15209.78
+LI06,Prime Access,Lifestyle,4,7005.0,5141.0,9083.0,A,own history,14,104,True,13.79,17232.53
+LI06,Weekend Day,Lifestyle,1,4642.0,3406.0,6018.0,A,own history,31,237,False,12.43,15538.59
+LI06,Weekend Day,Lifestyle,2,5044.0,3702.0,6540.0,A,own history,31,237,True,13.51,16885.25
+LI06,Weekend Day,Lifestyle,3,4417.0,3242.0,5728.0,A,own history,31,237,True,11.83,14788.15
+LI06,Weekend Day,Lifestyle,4,5005.0,3673.0,6489.0,A,own history,31,237,True,13.4,16754.83
+LI07,Daytime,Lifestyle,1,1307.0,960.0,1695.0,A,own history,48,294,True,8.17,10211.34
+LI07,Daytime,Lifestyle,2,1421.0,1043.0,1842.0,A,own history,48,294,True,8.88,11096.31
+LI07,Daytime,Lifestyle,3,1244.0,913.0,1613.0,A,own history,48,294,True,7.77,9718.18
+LI07,Daytime,Lifestyle,4,1410.0,1035.0,1828.0,A,own history,48,294,True,8.81,11010.6
+LI07,Early Fringe,Lifestyle,1,2662.0,1954.0,3452.0,A,own history,30,191,True,10.96,13697.65
+LI07,Early Fringe,Lifestyle,2,2893.0,2123.0,3751.0,A,own history,30,191,True,11.91,14884.77
+LI07,Early Fringe,Lifestyle,3,2533.0,1859.0,3285.0,A,own history,30,191,True,10.43,13036.12
+LI07,Early Fringe,Lifestyle,4,2870.0,2107.0,3722.0,A,own history,30,191,True,11.82,14769.79
+LI07,Early Morning,Lifestyle,1,1366.0,1003.0,1772.0,A,own history,26,173,True,7.59,9491.59
+LI07,Early Morning,Lifestyle,2,1485.0,1090.0,1925.0,A,own history,26,173,True,8.25,10314.19
+LI07,Early Morning,Lifestyle,3,1300.0,954.0,1686.0,A,own history,26,173,True,7.23,9033.19
+LI07,Early Morning,Lifestyle,4,1473.0,1081.0,1910.0,A,own history,26,173,True,8.19,10234.52
+LI07,Late Fringe,Lifestyle,1,2427.0,1781.0,3147.0,A,own history,27,165,True,11.6,14495.73
+LI07,Late Fringe,Lifestyle,2,2637.0,1936.0,3420.0,A,own history,27,165,True,12.6,15752.01
+LI07,Late Fringe,Lifestyle,3,2310.0,1695.0,2995.0,A,own history,27,165,True,11.04,13795.65
+LI07,Late Fringe,Lifestyle,4,2617.0,1921.0,3393.0,A,own history,27,165,True,12.5,15630.33
+LI07,Overnight,Lifestyle,1,306.0,224.0,396.0,A,own history,26,165,True,4.4,5498.07
+LI07,Overnight,Lifestyle,2,332.0,244.0,431.0,A,own history,26,165,True,4.78,5974.56
+LI07,Overnight,Lifestyle,3,291.0,213.0,377.0,A,own history,26,165,True,4.19,5232.54
+LI07,Overnight,Lifestyle,4,329.0,242.0,427.0,A,own history,26,165,True,4.74,5928.41
+LI07,Prime,Lifestyle,1,10221.0,7501.0,13253.0,A,own history,45,278,True,19.18,23970.7
+LI07,Prime,Lifestyle,2,11107.0,8151.0,14401.0,A,own history,45,278,True,20.84,26048.13
+LI07,Prime,Lifestyle,3,9727.0,7139.0,12613.0,A,own history,45,278,True,18.25,22813.02
+LI07,Prime,Lifestyle,4,11021.0,8088.0,14290.0,A,own history,45,278,True,20.68,25846.93
+LI07,Prime Access,Lifestyle,1,5241.0,3846.0,6795.0,A,own history,16,108,True,16.01,20014.63
+LI07,Prime Access,Lifestyle,2,5695.0,4180.0,7384.0,A,own history,16,108,True,17.4,21749.2
+LI07,Prime Access,Lifestyle,3,4988.0,3660.0,6467.0,A,own history,16,108,True,15.24,19048.01
+LI07,Prime Access,Lifestyle,4,5651.0,4147.0,7327.0,A,own history,16,108,True,17.26,21581.21
+LI07,Weekend Day,Lifestyle,1,2547.0,1869.0,3302.0,A,own history,32,198,True,9.98,12468.88
+LI07,Weekend Day,Lifestyle,2,2767.0,2031.0,3588.0,A,own history,32,198,True,10.84,13549.51
+LI07,Weekend Day,Lifestyle,3,2424.0,1779.0,3142.0,A,own history,32,198,True,9.49,11866.69
+LI07,Weekend Day,Lifestyle,4,2746.0,2015.0,3560.0,A,own history,32,198,True,10.76,13444.85
+LI08,Daytime,Lifestyle,1,724.0,477.0,1055.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Daytime,Lifestyle,2,787.0,518.0,1146.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Daytime,Lifestyle,3,689.0,454.0,1004.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Daytime,Lifestyle,4,781.0,514.0,1137.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Fringe,Lifestyle,1,1144.0,753.0,1666.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Fringe,Lifestyle,2,1244.0,818.0,1811.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Fringe,Lifestyle,3,1089.0,717.0,1586.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Fringe,Lifestyle,4,1234.0,812.0,1797.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Morning,Lifestyle,1,613.0,403.0,893.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Morning,Lifestyle,2,666.0,438.0,970.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Morning,Lifestyle,3,584.0,384.0,850.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Early Morning,Lifestyle,4,661.0,435.0,963.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Late Fringe,Lifestyle,1,932.0,613.0,1357.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Late Fringe,Lifestyle,2,1013.0,667.0,1475.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Late Fringe,Lifestyle,3,887.0,584.0,1292.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Late Fringe,Lifestyle,4,1005.0,661.0,1464.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Overnight,Lifestyle,1,154.0,102.0,225.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Overnight,Lifestyle,2,168.0,110.0,244.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Overnight,Lifestyle,3,147.0,97.0,214.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Overnight,Lifestyle,4,166.0,109.0,242.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime,Lifestyle,1,4593.0,3022.0,6687.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime,Lifestyle,2,4991.0,3284.0,7266.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime,Lifestyle,3,4371.0,2876.0,6364.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime,Lifestyle,4,4952.0,3258.0,7210.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime Access,Lifestyle,1,1570.0,1033.0,2285.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime Access,Lifestyle,2,1706.0,1122.0,2483.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime Access,Lifestyle,3,1494.0,983.0,2175.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Prime Access,Lifestyle,4,1692.0,1114.0,2464.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Weekend Day,Lifestyle,1,983.0,647.0,1432.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Weekend Day,Lifestyle,2,1069.0,703.0,1556.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Weekend Day,Lifestyle,3,936.0,616.0,1363.0,D,peer CPM times the network's audience,0,0,False,,
+LI08,Weekend Day,Lifestyle,4,1060.0,698.0,1544.0,D,peer CPM times the network's audience,0,0,False,,
+LI09,Daytime,Lifestyle,1,681.0,470.0,969.0,B,own history blended with the network's level,3,18,True,,
+LI09,Daytime,Lifestyle,2,740.0,510.0,1053.0,B,own history blended with the network's level,3,18,True,,
+LI09,Daytime,Lifestyle,3,648.0,447.0,922.0,B,own history blended with the network's level,3,18,True,,
+LI09,Daytime,Lifestyle,4,734.0,507.0,1044.0,B,own history blended with the network's level,3,18,False,,
+LI09,Early Fringe,Lifestyle,1,1075.0,742.0,1530.0,B,own history blended with the network's level,1,4,True,,
+LI09,Early Fringe,Lifestyle,2,1169.0,806.0,1662.0,B,own history blended with the network's level,1,4,False,,
+LI09,Early Fringe,Lifestyle,3,1024.0,706.0,1456.0,B,own history blended with the network's level,1,4,False,,
+LI09,Early Fringe,Lifestyle,4,1160.0,800.0,1649.0,B,own history blended with the network's level,1,4,False,,
+LI09,Early Morning,Lifestyle,1,631.0,436.0,898.0,B,own history blended with the network's level,3,22,False,,
+LI09,Early Morning,Lifestyle,2,686.0,473.0,976.0,B,own history blended with the network's level,3,22,True,,
+LI09,Early Morning,Lifestyle,3,601.0,415.0,855.0,B,own history blended with the network's level,3,22,True,,
+LI09,Early Morning,Lifestyle,4,681.0,470.0,968.0,B,own history blended with the network's level,3,22,True,,
+LI09,Late Fringe,Lifestyle,1,1120.0,687.0,1804.0,C,network's other dayparts,0,0,False,,
+LI09,Late Fringe,Lifestyle,2,1217.0,746.0,1961.0,C,network's other dayparts,0,0,False,,
+LI09,Late Fringe,Lifestyle,3,1066.0,653.0,1717.0,C,network's other dayparts,0,0,False,,
+LI09,Late Fringe,Lifestyle,4,1207.0,740.0,1946.0,C,network's other dayparts,0,0,False,,
+LI09,Overnight,Lifestyle,1,176.0,121.0,250.0,B,own history blended with the network's level,1,5,False,,
+LI09,Overnight,Lifestyle,2,191.0,132.0,272.0,B,own history blended with the network's level,1,5,True,,
+LI09,Overnight,Lifestyle,3,167.0,115.0,238.0,B,own history blended with the network's level,1,5,False,,
+LI09,Overnight,Lifestyle,4,190.0,131.0,270.0,B,own history blended with the network's level,1,5,False,,
+LI09,Prime,Lifestyle,1,4487.0,3095.0,6381.0,B,own history blended with the network's level,1,10,False,,
+LI09,Prime,Lifestyle,2,4875.0,3363.0,6934.0,B,own history blended with the network's level,1,10,False,,
+LI09,Prime,Lifestyle,3,4270.0,2946.0,6073.0,B,own history blended with the network's level,1,10,False,,
+LI09,Prime,Lifestyle,4,4838.0,3337.0,6881.0,B,own history blended with the network's level,1,10,True,,
+LI09,Prime Access,Lifestyle,1,1886.0,1301.0,2682.0,B,own history blended with the network's level,2,6,False,,
+LI09,Prime Access,Lifestyle,2,2049.0,1413.0,2914.0,B,own history blended with the network's level,2,6,False,,
+LI09,Prime Access,Lifestyle,3,1794.0,1238.0,2552.0,B,own history blended with the network's level,2,6,True,,
+LI09,Prime Access,Lifestyle,4,2033.0,1403.0,2892.0,B,own history blended with the network's level,2,6,True,,
+LI09,Weekend Day,Lifestyle,1,772.0,533.0,1098.0,B,own history blended with the network's level,1,5,False,,
+LI09,Weekend Day,Lifestyle,2,839.0,579.0,1193.0,B,own history blended with the network's level,1,5,False,,
+LI09,Weekend Day,Lifestyle,3,735.0,507.0,1045.0,B,own history blended with the network's level,1,5,False,,
+LI09,Weekend Day,Lifestyle,4,833.0,574.0,1184.0,B,own history blended with the network's level,1,5,True,,
+LI10,Daytime,Lifestyle,1,1504.0,1104.0,1950.0,A,own history,23,154,True,7.23,9038.31
+LI10,Daytime,Lifestyle,2,1634.0,1199.0,2119.0,A,own history,23,154,True,7.86,9821.62
+LI10,Daytime,Lifestyle,3,1431.0,1050.0,1856.0,A,own history,23,154,True,6.88,8601.8
+LI10,Daytime,Lifestyle,4,1621.0,1190.0,2102.0,A,own history,23,154,True,7.8,9745.75
+LI10,Early Fringe,Lifestyle,1,2182.0,1601.0,2829.0,A,own history,30,187,True,9.1,11374.74
+LI10,Early Fringe,Lifestyle,2,2371.0,1740.0,3074.0,A,own history,30,187,True,9.89,12360.53
+LI10,Early Fringe,Lifestyle,3,2077.0,1524.0,2693.0,A,own history,30,187,True,8.66,10825.39
+LI10,Early Fringe,Lifestyle,4,2353.0,1727.0,3051.0,A,own history,30,187,True,9.81,12265.06
+LI10,Early Morning,Lifestyle,1,1215.0,891.0,1575.0,A,own history,25,165,True,7.85,9816.1
+LI10,Early Morning,Lifestyle,2,1320.0,969.0,1712.0,A,own history,25,165,True,8.53,10666.82
+LI10,Early Morning,Lifestyle,3,1156.0,848.0,1499.0,A,own history,25,165,True,7.47,9342.03
+LI10,Early Morning,Lifestyle,4,1310.0,961.0,1698.0,A,own history,25,165,True,8.47,10584.43
+LI10,Late Fringe,Lifestyle,1,2997.0,2200.0,3886.0,A,own history,41,253,True,9.34,11675.49
+LI10,Late Fringe,Lifestyle,2,3257.0,2390.0,4223.0,A,own history,41,253,True,10.15,12687.36
+LI10,Late Fringe,Lifestyle,3,2853.0,2094.0,3699.0,A,own history,41,253,True,8.89,11111.62
+LI10,Late Fringe,Lifestyle,4,3232.0,2372.0,4191.0,A,own history,41,253,True,10.07,12589.36
+LI10,Overnight,Lifestyle,1,398.0,292.0,516.0,A,own history,25,171,True,3.35,4187.03
+LI10,Overnight,Lifestyle,2,432.0,317.0,560.0,A,own history,25,171,True,3.64,4549.9
+LI10,Overnight,Lifestyle,3,378.0,278.0,491.0,A,own history,25,171,True,3.19,3984.81
+LI10,Overnight,Lifestyle,4,429.0,315.0,556.0,A,own history,25,171,True,3.61,4514.75
+LI10,Prime,Lifestyle,1,10194.0,7481.0,13218.0,A,own history,43,302,True,17.57,21967.49
+LI10,Prime,Lifestyle,2,11078.0,8130.0,14363.0,A,own history,43,302,True,19.1,23871.31
+LI10,Prime,Lifestyle,3,9702.0,7120.0,12580.0,A,own history,43,302,True,16.73,20906.56
+LI10,Prime,Lifestyle,4,10992.0,8067.0,14253.0,A,own history,43,302,True,18.95,23686.93
+LI10,Prime Access,Lifestyle,1,5943.0,4361.0,7706.0,A,own history,26,171,True,15.42,19271.21
+LI10,Prime Access,Lifestyle,2,6458.0,4739.0,8373.0,A,own history,26,171,True,16.75,20941.36
+LI10,Prime Access,Lifestyle,3,5656.0,4151.0,7333.0,A,own history,26,171,True,14.67,18340.49
+LI10,Prime Access,Lifestyle,4,6408.0,4703.0,8309.0,A,own history,26,171,True,16.62,20779.6
+LI10,Weekend Day,Lifestyle,1,2244.0,1647.0,2909.0,A,own history,31,190,True,10.55,13188.08
+LI10,Weekend Day,Lifestyle,2,2438.0,1790.0,3162.0,A,own history,31,190,True,11.46,14331.03
+LI10,Weekend Day,Lifestyle,3,2136.0,1567.0,2769.0,A,own history,31,190,True,10.04,12551.16
+LI10,Weekend Day,Lifestyle,4,2420.0,1776.0,3137.0,A,own history,31,190,True,11.38,14220.34
+MO01,Daytime,Movies,1,1245.0,859.0,1771.0,B,own history blended with the network's level,2,15,False,,
+MO01,Daytime,Movies,2,1322.0,912.0,1880.0,B,own history blended with the network's level,2,15,False,,
+MO01,Daytime,Movies,3,1267.0,874.0,1802.0,B,own history blended with the network's level,2,15,True,,
+MO01,Daytime,Movies,4,1447.0,998.0,2059.0,B,own history blended with the network's level,2,15,False,,
+MO01,Early Fringe,Movies,1,2836.0,1739.0,4570.0,C,network's other dayparts,0,0,False,,
+MO01,Early Fringe,Movies,2,3011.0,1846.0,4852.0,C,network's other dayparts,0,0,False,,
+MO01,Early Fringe,Movies,3,2887.0,1770.0,4652.0,C,network's other dayparts,0,0,False,,
+MO01,Early Fringe,Movies,4,3297.0,2022.0,5313.0,C,network's other dayparts,0,0,False,,
+MO01,Early Morning,Movies,1,1114.0,769.0,1585.0,B,own history blended with the network's level,2,16,True,,
+MO01,Early Morning,Movies,2,1183.0,816.0,1682.0,B,own history blended with the network's level,2,16,False,,
+MO01,Early Morning,Movies,3,1134.0,782.0,1613.0,B,own history blended with the network's level,2,16,True,,
+MO01,Early Morning,Movies,4,1295.0,894.0,1842.0,B,own history blended with the network's level,2,16,False,,
+MO01,Late Fringe,Movies,1,1986.0,1370.0,2824.0,B,own history blended with the network's level,2,9,True,,
+MO01,Late Fringe,Movies,2,2108.0,1454.0,2999.0,B,own history blended with the network's level,2,9,False,,
+MO01,Late Fringe,Movies,3,2021.0,1394.0,2875.0,B,own history blended with the network's level,2,9,False,,
+MO01,Late Fringe,Movies,4,2309.0,1593.0,3284.0,B,own history blended with the network's level,2,9,True,,
+MO01,Overnight,Movies,1,317.0,219.0,451.0,B,own history blended with the network's level,1,5,False,,
+MO01,Overnight,Movies,2,336.0,232.0,478.0,B,own history blended with the network's level,1,5,True,,
+MO01,Overnight,Movies,3,322.0,222.0,459.0,B,own history blended with the network's level,1,5,False,,
+MO01,Overnight,Movies,4,368.0,254.0,524.0,B,own history blended with the network's level,1,5,False,,
+MO01,Prime,Movies,1,8719.0,6015.0,12402.0,B,own history blended with the network's level,5,27,True,15.11,18892.39
+MO01,Prime,Movies,2,9258.0,6386.0,13167.0,B,own history blended with the network's level,5,27,False,16.05,20058.93
+MO01,Prime,Movies,3,8876.0,6123.0,12624.0,B,own history blended with the network's level,5,27,True,15.39,19231.37
+MO01,Prime,Movies,4,10137.0,6993.0,14419.0,B,own history blended with the network's level,5,27,True,17.57,21965.33
+MO01,Prime Access,Movies,1,2830.0,1952.0,4025.0,B,own history blended with the network's level,2,12,False,,
+MO01,Prime Access,Movies,2,3004.0,2073.0,4273.0,B,own history blended with the network's level,2,12,True,,
+MO01,Prime Access,Movies,3,2881.0,1987.0,4097.0,B,own history blended with the network's level,2,12,False,,
+MO01,Prime Access,Movies,4,3290.0,2270.0,4680.0,B,own history blended with the network's level,2,12,True,,
+MO01,Weekend Day,Movies,1,1992.0,1374.0,2833.0,B,own history blended with the network's level,4,29,False,,
+MO01,Weekend Day,Movies,2,2115.0,1459.0,3008.0,B,own history blended with the network's level,4,29,True,,
+MO01,Weekend Day,Movies,3,2027.0,1399.0,2884.0,B,own history blended with the network's level,4,29,True,,
+MO01,Weekend Day,Movies,4,2316.0,1597.0,3293.0,B,own history blended with the network's level,4,29,False,,
+MO02,Daytime,Movies,1,1164.0,855.0,1510.0,A,own history,33,237,True,4.62,5781.24
+MO02,Daytime,Movies,2,1236.0,907.0,1603.0,A,own history,33,237,True,4.91,6138.21
+MO02,Daytime,Movies,3,1185.0,870.0,1537.0,A,own history,33,237,True,4.71,5884.97
+MO02,Daytime,Movies,4,1354.0,994.0,1755.0,A,own history,33,237,True,5.38,6721.59
+MO02,Early Fringe,Movies,1,2404.0,1764.0,3116.0,A,own history,27,194,True,8.34,10425.49
+MO02,Early Fringe,Movies,2,2552.0,1873.0,3309.0,A,own history,27,194,True,8.86,11069.23
+MO02,Early Fringe,Movies,3,2447.0,1796.0,3172.0,A,own history,27,194,True,8.49,10612.55
+MO02,Early Fringe,Movies,4,2794.0,2051.0,3623.0,A,own history,27,194,True,9.7,12121.25
+MO02,Early Morning,Movies,1,1211.0,889.0,1570.0,A,own history,28,179,True,5.58,6975.25
+MO02,Early Morning,Movies,2,1286.0,943.0,1667.0,A,own history,28,179,True,5.92,7405.94
+MO02,Early Morning,Movies,3,1233.0,905.0,1598.0,A,own history,28,179,True,5.68,7100.4
+MO02,Early Morning,Movies,4,1408.0,1033.0,1825.0,A,own history,28,179,True,6.49,8109.8
+MO02,Late Fringe,Movies,1,2290.0,1681.0,2969.0,A,own history,22,149,True,7.74,9671.86
+MO02,Late Fringe,Movies,2,2431.0,1784.0,3153.0,A,own history,22,149,True,8.22,10269.06
+MO02,Late Fringe,Movies,3,2331.0,1711.0,3023.0,A,own history,22,149,True,7.88,9845.4
+MO02,Late Fringe,Movies,4,2663.0,1954.0,3452.0,A,own history,22,149,True,9.0,11245.03
+MO02,Overnight,Movies,1,311.0,229.0,404.0,A,own history,28,198,True,2.56,3199.73
+MO02,Overnight,Movies,2,331.0,243.0,429.0,A,own history,28,198,True,2.72,3397.3
+MO02,Overnight,Movies,3,317.0,233.0,411.0,A,own history,28,198,True,2.61,3257.14
+MO02,Overnight,Movies,4,362.0,266.0,470.0,A,own history,28,198,True,2.98,3720.18
+MO02,Prime,Movies,1,8162.0,5990.0,10583.0,A,own history,35,241,True,10.78,13480.93
+MO02,Prime,Movies,2,8666.0,6360.0,11236.0,A,own history,35,241,True,11.45,14313.33
+MO02,Prime,Movies,3,8308.0,6097.0,10773.0,A,own history,35,241,True,10.98,13722.81
+MO02,Prime,Movies,4,9489.0,6964.0,12304.0,A,own history,35,241,True,12.54,15673.67
+MO02,Prime Access,Movies,1,3019.0,2216.0,3915.0,A,own history,21,150,True,6.68,8353.73
+MO02,Prime Access,Movies,2,3206.0,2353.0,4157.0,A,own history,21,150,True,7.1,8869.54
+MO02,Prime Access,Movies,3,3074.0,2256.0,3985.0,A,own history,21,150,True,6.8,8503.62
+MO02,Prime Access,Movies,4,3510.0,2576.0,4552.0,A,own history,21,150,True,7.77,9712.5
+MO02,Weekend Day,Movies,1,1551.0,1138.0,2011.0,A,own history,36,227,True,5.8,7250.04
+MO02,Weekend Day,Movies,2,1646.0,1208.0,2135.0,A,own history,36,227,True,6.16,7697.7
+MO02,Weekend Day,Movies,3,1578.0,1158.0,2047.0,A,own history,36,227,True,5.9,7380.12
+MO02,Weekend Day,Movies,4,1803.0,1323.0,2338.0,A,own history,36,227,True,6.74,8429.29
+MO03,Daytime,Movies,1,1040.0,763.0,1348.0,A,own history,42,263,True,5.42,6770.93
+MO03,Daytime,Movies,2,1104.0,810.0,1431.0,A,own history,42,263,True,5.75,7189.01
+MO03,Daytime,Movies,3,1058.0,777.0,1372.0,A,own history,42,263,True,5.51,6892.42
+MO03,Daytime,Movies,4,1209.0,887.0,1567.0,A,own history,42,263,True,6.3,7872.26
+MO03,Early Fringe,Movies,1,1885.0,1384.0,2445.0,A,own history,37,251,True,8.98,11220.82
+MO03,Early Fringe,Movies,2,2002.0,1469.0,2595.0,A,own history,37,251,True,9.53,11913.66
+MO03,Early Fringe,Movies,3,1919.0,1408.0,2488.0,A,own history,37,251,True,9.14,11422.15
+MO03,Early Fringe,Movies,4,2192.0,1609.0,2842.0,A,own history,37,251,True,10.44,13045.93
+MO03,Early Morning,Movies,1,609.0,447.0,790.0,A,own history,40,259,True,5.53,6909.71
+MO03,Early Morning,Movies,2,647.0,474.0,838.0,A,own history,40,259,True,5.87,7336.36
+MO03,Early Morning,Movies,3,620.0,455.0,804.0,A,own history,40,259,True,5.63,7033.68
+MO03,Early Morning,Movies,4,708.0,520.0,918.0,A,own history,40,259,True,6.43,8033.6
+MO03,Late Fringe,Movies,1,1627.0,1194.0,2109.0,A,own history,34,245,True,9.12,11402.31
+MO03,Late Fringe,Movies,2,1727.0,1267.0,2239.0,A,own history,34,245,True,9.69,12106.36
+MO03,Late Fringe,Movies,3,1656.0,1215.0,2147.0,A,own history,34,245,True,9.29,11606.9
+MO03,Late Fringe,Movies,4,1891.0,1388.0,2452.0,A,own history,34,245,True,10.61,13256.95
+MO03,Overnight,Movies,1,229.0,168.0,297.0,A,own history,28,200,True,3.1,3881.2
+MO03,Overnight,Movies,2,243.0,179.0,315.0,A,own history,28,200,True,3.3,4120.85
+MO03,Overnight,Movies,3,233.0,171.0,302.0,A,own history,28,200,True,3.16,3950.83
+MO03,Overnight,Movies,4,266.0,196.0,345.0,A,own history,28,200,True,3.61,4512.49
+MO03,Prime,Movies,1,4082.0,2995.0,5292.0,A,own history,51,319,True,10.33,12914.82
+MO03,Prime,Movies,2,4334.0,3180.0,5619.0,A,own history,51,319,True,10.97,13712.26
+MO03,Prime,Movies,3,4155.0,3049.0,5387.0,A,own history,51,319,True,10.52,13146.54
+MO03,Prime,Movies,4,4745.0,3483.0,6153.0,A,own history,51,319,True,12.01,15015.47
+MO03,Prime Access,Movies,1,1914.0,1405.0,2482.0,A,own history,23,154,True,8.03,10032.37
+MO03,Prime Access,Movies,2,2033.0,1492.0,2635.0,A,own history,23,154,True,8.52,10651.83
+MO03,Prime Access,Movies,3,1949.0,1430.0,2527.0,A,own history,23,154,True,8.17,10212.38
+MO03,Prime Access,Movies,4,2226.0,1633.0,2886.0,A,own history,23,154,True,9.33,11664.18
+MO03,Weekend Day,Movies,1,1776.0,1303.0,2303.0,A,own history,26,164,True,8.21,10257.4
+MO03,Weekend Day,Movies,2,1886.0,1384.0,2445.0,A,own history,26,164,True,8.71,10890.75
+MO03,Weekend Day,Movies,3,1808.0,1327.0,2344.0,A,own history,26,164,True,8.35,10441.44
+MO03,Weekend Day,Movies,4,2065.0,1515.0,2677.0,A,own history,26,164,True,9.54,11925.81
+MO04,Daytime,Movies,1,1672.0,1227.0,2168.0,A,own history,47,332,True,4.13,5160.77
+MO04,Daytime,Movies,2,1775.0,1303.0,2302.0,A,own history,47,332,True,4.38,5479.43
+MO04,Daytime,Movies,3,1702.0,1249.0,2207.0,A,own history,47,332,True,4.2,5253.37
+MO04,Daytime,Movies,4,1944.0,1427.0,2521.0,A,own history,47,332,True,4.8,6000.2
+MO04,Early Fringe,Movies,1,5046.0,3703.0,6543.0,A,own history,28,215,True,8.79,10990.51
+MO04,Early Fringe,Movies,2,5358.0,3932.0,6947.0,A,own history,28,215,True,9.34,11669.14
+MO04,Early Fringe,Movies,3,5137.0,3770.0,6660.0,A,own history,28,215,True,8.95,11187.71
+MO04,Early Fringe,Movies,4,5867.0,4306.0,7607.0,A,own history,28,215,True,10.22,12778.17
+MO04,Early Morning,Movies,1,1757.0,1289.0,2278.0,A,own history,31,190,True,5.05,6313.13
+MO04,Early Morning,Movies,2,1865.0,1369.0,2419.0,A,own history,31,190,True,5.36,6702.94
+MO04,Early Morning,Movies,3,1788.0,1312.0,2319.0,A,own history,31,190,True,5.14,6426.4
+MO04,Early Morning,Movies,4,2043.0,1499.0,2648.0,A,own history,31,190,True,5.87,7339.98
+MO04,Late Fringe,Movies,1,2618.0,1922.0,3395.0,A,own history,41,254,True,6.5,8122.35
+MO04,Late Fringe,Movies,2,2780.0,2040.0,3605.0,A,own history,41,254,True,6.9,8623.87
+MO04,Late Fringe,Movies,3,2665.0,1956.0,3456.0,A,own history,41,254,True,6.61,8268.08
+MO04,Late Fringe,Movies,4,3044.0,2234.0,3947.0,A,own history,41,254,True,7.55,9443.49
+MO04,Overnight,Movies,1,494.0,363.0,641.0,A,own history,28,193,True,2.51,3133.45
+MO04,Overnight,Movies,2,525.0,385.0,680.0,A,own history,28,193,True,2.66,3326.93
+MO04,Overnight,Movies,3,503.0,369.0,652.0,A,own history,28,193,True,2.55,3189.68
+MO04,Overnight,Movies,4,574.0,422.0,745.0,A,own history,28,193,True,2.91,3643.13
+MO04,Prime,Movies,1,8186.0,6008.0,10614.0,A,own history,54,375,True,8.61,10763.28
+MO04,Prime,Movies,2,8692.0,6379.0,11270.0,A,own history,54,375,True,9.14,11427.87
+MO04,Prime,Movies,3,8333.0,6116.0,10805.0,A,own history,54,375,True,8.77,10956.4
+MO04,Prime,Movies,4,9518.0,6985.0,12341.0,A,own history,54,375,True,10.01,12513.98
+MO04,Prime Access,Movies,1,4866.0,3571.0,6310.0,A,own history,28,193,True,6.41,8006.6
+MO04,Prime Access,Movies,2,5167.0,3792.0,6699.0,A,own history,28,193,True,6.8,8500.98
+MO04,Prime Access,Movies,3,4954.0,3635.0,6423.0,A,own history,28,193,True,6.52,8150.26
+MO04,Prime Access,Movies,4,5658.0,4152.0,7336.0,A,own history,28,193,True,7.45,9308.91
+MO04,Weekend Day,Movies,1,2401.0,1762.0,3113.0,A,own history,24,152,True,5.12,6398.89
+MO04,Weekend Day,Movies,2,2549.0,1871.0,3305.0,A,own history,24,152,True,5.44,6794.0
+MO04,Weekend Day,Movies,3,2444.0,1794.0,3169.0,A,own history,24,152,True,5.21,6513.7
+MO04,Weekend Day,Movies,4,2791.0,2049.0,3619.0,A,own history,24,152,False,5.95,7439.7
+MO05,Daytime,Movies,1,1316.0,908.0,1872.0,B,own history blended with the network's level,5,34,True,6.1,7624.82
+MO05,Daytime,Movies,2,1397.0,964.0,1987.0,B,own history blended with the network's level,5,34,True,6.48,8095.62
+MO05,Daytime,Movies,3,1339.0,924.0,1905.0,B,own history blended with the network's level,5,34,True,6.21,7761.62
+MO05,Daytime,Movies,4,1530.0,1055.0,2176.0,B,own history blended with the network's level,5,34,True,7.09,8865.03
+MO05,Early Fringe,Movies,1,2524.0,1741.0,3590.0,B,own history blended with the network's level,3,19,True,,
+MO05,Early Fringe,Movies,2,2680.0,1849.0,3811.0,B,own history blended with the network's level,3,19,True,,
+MO05,Early Fringe,Movies,3,2569.0,1772.0,3654.0,B,own history blended with the network's level,3,19,True,,
+MO05,Early Fringe,Movies,4,2934.0,2024.0,4174.0,B,own history blended with the network's level,3,19,False,,
+MO05,Early Morning,Movies,1,864.0,596.0,1228.0,B,own history blended with the network's level,2,14,True,,
+MO05,Early Morning,Movies,2,917.0,633.0,1304.0,B,own history blended with the network's level,2,14,False,,
+MO05,Early Morning,Movies,3,879.0,606.0,1250.0,B,own history blended with the network's level,2,14,True,,
+MO05,Early Morning,Movies,4,1004.0,693.0,1428.0,B,own history blended with the network's level,2,14,False,,
+MO05,Late Fringe,Movies,1,1280.0,883.0,1821.0,B,own history blended with the network's level,2,13,False,,
+MO05,Late Fringe,Movies,2,1360.0,938.0,1934.0,B,own history blended with the network's level,2,13,True,,
+MO05,Late Fringe,Movies,3,1303.0,899.0,1854.0,B,own history blended with the network's level,2,13,False,,
+MO05,Late Fringe,Movies,4,1489.0,1027.0,2118.0,B,own history blended with the network's level,2,13,True,,
+MO05,Overnight,Movies,1,278.0,192.0,396.0,B,own history blended with the network's level,2,13,False,,
+MO05,Overnight,Movies,2,295.0,204.0,420.0,B,own history blended with the network's level,2,13,True,,
+MO05,Overnight,Movies,3,283.0,195.0,403.0,B,own history blended with the network's level,2,13,True,,
+MO05,Overnight,Movies,4,323.0,223.0,460.0,B,own history blended with the network's level,2,13,False,,
+MO05,Prime,Movies,1,5748.0,3965.0,8176.0,B,own history blended with the network's level,1,6,True,,
+MO05,Prime,Movies,2,6103.0,4210.0,8681.0,B,own history blended with the network's level,1,6,False,,
+MO05,Prime,Movies,3,5851.0,4037.0,8323.0,B,own history blended with the network's level,1,6,False,,
+MO05,Prime,Movies,4,6683.0,4610.0,9506.0,B,own history blended with the network's level,1,6,False,,
+MO05,Prime Access,Movies,1,2734.0,1677.0,4407.0,C,network's other dayparts,0,0,False,,
+MO05,Prime Access,Movies,2,2903.0,1780.0,4679.0,C,network's other dayparts,0,0,False,,
+MO05,Prime Access,Movies,3,2784.0,1707.0,4486.0,C,network's other dayparts,0,0,False,,
+MO05,Prime Access,Movies,4,3179.0,1950.0,5124.0,C,network's other dayparts,0,0,False,,
+MO05,Weekend Day,Movies,1,1612.0,989.0,2598.0,C,network's other dayparts,0,0,False,,
+MO05,Weekend Day,Movies,2,1712.0,1050.0,2759.0,C,network's other dayparts,0,0,False,,
+MO05,Weekend Day,Movies,3,1641.0,1006.0,2645.0,C,network's other dayparts,0,0,False,,
+MO05,Weekend Day,Movies,4,1874.0,1149.0,3021.0,C,network's other dayparts,0,0,False,,
+MO06,Daytime,Movies,1,1112.0,816.0,1441.0,A,own history,36,270,True,6.44,8045.41
+MO06,Daytime,Movies,2,1180.0,866.0,1530.0,A,own history,36,270,True,6.83,8542.18
+MO06,Daytime,Movies,3,1132.0,831.0,1467.0,A,own history,36,270,True,6.55,8189.76
+MO06,Daytime,Movies,4,1292.0,949.0,1676.0,A,own history,36,270,True,7.48,9354.03
+MO06,Early Fringe,Movies,1,2135.0,1567.0,2768.0,A,own history,33,235,True,9.67,12092.6
+MO06,Early Fringe,Movies,2,2266.0,1663.0,2939.0,A,own history,33,235,True,10.27,12839.27
+MO06,Early Fringe,Movies,3,2173.0,1595.0,2817.0,A,own history,33,235,True,9.85,12309.57
+MO06,Early Fringe,Movies,4,2482.0,1821.0,3218.0,A,own history,33,235,True,11.25,14059.52
+MO06,Early Morning,Movies,1,803.0,589.0,1041.0,A,own history,20,140,True,6.51,8132.22
+MO06,Early Morning,Movies,2,853.0,626.0,1106.0,A,own history,20,140,True,6.91,8634.35
+MO06,Early Morning,Movies,3,818.0,600.0,1060.0,A,own history,20,140,True,6.62,8278.13
+MO06,Early Morning,Movies,4,934.0,685.0,1211.0,A,own history,20,140,True,7.56,9454.96
+MO06,Late Fringe,Movies,1,1689.0,1240.0,2190.0,A,own history,34,204,True,10.17,12718.3
+MO06,Late Fringe,Movies,2,1793.0,1316.0,2325.0,A,own history,34,204,True,10.8,13503.61
+MO06,Late Fringe,Movies,3,1719.0,1262.0,2229.0,A,own history,34,204,True,10.36,12946.5
+MO06,Late Fringe,Movies,4,1964.0,1441.0,2546.0,A,own history,34,204,True,11.83,14786.99
+MO06,Overnight,Movies,1,217.0,159.0,282.0,A,own history,24,159,True,4.07,5088.45
+MO06,Overnight,Movies,2,231.0,169.0,299.0,A,own history,24,159,True,4.32,5402.64
+MO06,Overnight,Movies,3,221.0,162.0,287.0,A,own history,24,159,True,4.14,5179.75
+MO06,Overnight,Movies,4,253.0,185.0,328.0,A,own history,24,159,True,4.73,5916.1
+MO06,Prime,Movies,1,6278.0,4607.0,8140.0,A,own history,49,316,True,15.13,18914.5
+MO06,Prime,Movies,2,6666.0,4892.0,8643.0,A,own history,49,316,True,16.07,20082.4
+MO06,Prime,Movies,3,6391.0,4690.0,8286.0,A,own history,49,316,True,15.4,19253.88
+MO06,Prime,Movies,4,7299.0,5357.0,9464.0,A,own history,49,316,True,17.59,21991.03
+MO06,Prime Access,Movies,1,3586.0,2632.0,4650.0,A,own history,21,123,True,11.31,14142.81
+MO06,Prime Access,Movies,2,3807.0,2794.0,4937.0,A,own history,21,123,True,12.01,15016.07
+MO06,Prime Access,Movies,3,3650.0,2679.0,4733.0,A,own history,21,123,True,11.52,14396.57
+MO06,Prime Access,Movies,4,4169.0,3060.0,5406.0,A,own history,21,123,True,13.15,16443.2
+MO06,Weekend Day,Movies,1,1602.0,1176.0,2077.0,A,own history,48,325,True,7.78,9728.4
+MO06,Weekend Day,Movies,2,1701.0,1248.0,2205.0,A,own history,48,325,True,8.26,10329.1
+MO06,Weekend Day,Movies,3,1631.0,1197.0,2114.0,A,own history,48,325,True,7.92,9902.96
+MO06,Weekend Day,Movies,4,1863.0,1367.0,2415.0,A,own history,48,325,True,9.05,11310.77
+NE01,Daytime,News,1,650.0,477.0,843.0,A,own history,37,249,True,5.67,7082.31
+NE01,Daytime,News,2,665.0,488.0,863.0,A,own history,37,249,True,5.8,7250.92
+NE01,Daytime,News,3,659.0,484.0,854.0,A,own history,37,249,True,5.74,7180.69
+NE01,Daytime,News,4,721.0,529.0,935.0,A,own history,37,249,True,6.28,7853.47
+NE01,Early Fringe,News,1,1264.0,928.0,1639.0,A,own history,32,221,True,6.7,8376.04
+NE01,Early Fringe,News,2,1294.0,950.0,1678.0,A,own history,32,221,True,6.86,8575.46
+NE01,Early Fringe,News,3,1281.0,940.0,1662.0,A,own history,32,221,True,6.79,8492.39
+NE01,Early Fringe,News,4,1402.0,1029.0,1817.0,A,own history,32,221,True,7.43,9288.07
+NE01,Early Morning,News,1,660.0,484.0,856.0,A,own history,35,255,True,5.98,7471.89
+NE01,Early Morning,News,2,676.0,496.0,876.0,A,own history,35,255,True,6.12,7649.77
+NE01,Early Morning,News,3,669.0,491.0,867.0,A,own history,35,255,True,6.06,7575.67
+NE01,Early Morning,News,4,732.0,537.0,949.0,A,own history,35,255,True,6.63,8285.46
+NE01,Late Fringe,News,1,808.0,593.0,1048.0,A,own history,40,272,True,5.71,7132.04
+NE01,Late Fringe,News,2,828.0,607.0,1073.0,A,own history,40,272,True,5.84,7301.83
+NE01,Late Fringe,News,3,820.0,601.0,1063.0,A,own history,40,272,True,5.78,7231.1
+NE01,Late Fringe,News,4,896.0,658.0,1162.0,A,own history,40,272,True,6.33,7908.61
+NE01,Overnight,News,1,204.0,149.0,264.0,A,own history,25,144,True,3.26,4070.9
+NE01,Overnight,News,2,208.0,153.0,270.0,A,own history,25,144,True,3.33,4167.82
+NE01,Overnight,News,3,206.0,151.0,268.0,A,own history,25,144,True,3.3,4127.45
+NE01,Overnight,News,4,226.0,166.0,293.0,A,own history,25,144,True,3.61,4514.16
+NE01,Prime,News,1,4945.0,3629.0,6412.0,A,own history,59,386,True,12.13,15167.15
+NE01,Prime,News,2,5063.0,3716.0,6565.0,A,own history,59,386,True,12.42,15528.25
+NE01,Prime,News,3,5014.0,3680.0,6501.0,A,own history,59,386,True,12.3,15377.83
+NE01,Prime,News,4,5484.0,4024.0,7110.0,A,own history,59,386,True,13.45,16818.63
+NE01,Prime Access,News,1,2192.0,1608.0,2842.0,A,own history,26,150,True,8.77,10966.68
+NE01,Prime Access,News,2,2244.0,1647.0,2909.0,A,own history,26,150,True,8.98,11227.77
+NE01,Prime Access,News,3,2222.0,1631.0,2881.0,A,own history,26,150,True,8.9,11119.01
+NE01,Prime Access,News,4,2430.0,1784.0,3151.0,A,own history,26,150,True,9.73,12160.79
+NE01,Weekend Day,News,1,1077.0,790.0,1396.0,A,own history,46,336,True,8.21,10263.81
+NE01,Weekend Day,News,2,1102.0,809.0,1429.0,A,own history,46,336,True,8.41,10508.17
+NE01,Weekend Day,News,3,1092.0,801.0,1415.0,A,own history,46,336,True,8.33,10406.38
+NE01,Weekend Day,News,4,1194.0,876.0,1548.0,A,own history,46,336,True,9.11,11381.39
+NE02,Daytime,News,1,2355.0,1728.0,3053.0,A,own history,30,202,True,8.11,10139.97
+NE02,Daytime,News,2,2411.0,1769.0,3126.0,A,own history,30,202,True,8.31,10381.37
+NE02,Daytime,News,3,2387.0,1752.0,3096.0,A,own history,30,202,True,8.22,10280.82
+NE02,Daytime,News,4,2611.0,1916.0,3386.0,A,own history,30,202,True,9.0,11244.06
+NE02,Early Fringe,News,1,3133.0,2300.0,4063.0,A,own history,31,193,True,7.13,8909.23
+NE02,Early Fringe,News,2,3208.0,2354.0,4159.0,A,own history,31,193,True,7.3,9121.34
+NE02,Early Fringe,News,3,3177.0,2331.0,4119.0,A,own history,31,193,True,7.23,9032.99
+NE02,Early Fringe,News,4,3474.0,2550.0,4505.0,A,own history,31,193,True,7.9,9879.32
+NE02,Early Morning,News,1,2293.0,1683.0,2973.0,A,own history,24,172,True,9.45,11811.4
+NE02,Early Morning,News,2,2348.0,1723.0,3044.0,A,own history,24,172,True,9.67,12092.6
+NE02,Early Morning,News,3,2325.0,1706.0,3014.0,A,own history,24,172,True,9.58,11975.46
+NE02,Early Morning,News,4,2543.0,1866.0,3297.0,A,own history,24,172,True,10.48,13097.48
+NE02,Late Fringe,News,1,3225.0,2367.0,4182.0,A,own history,25,185,True,9.8,12245.03
+NE02,Late Fringe,News,2,3302.0,2424.0,4282.0,A,own history,25,185,True,10.03,12536.56
+NE02,Late Fringe,News,3,3270.0,2400.0,4240.0,A,own history,25,185,True,9.93,12415.12
+NE02,Late Fringe,News,4,3577.0,2625.0,4638.0,A,own history,25,185,True,10.86,13578.34
+NE02,Overnight,News,1,530.0,389.0,687.0,A,own history,18,144,True,3.65,4558.54
+NE02,Overnight,News,2,543.0,398.0,704.0,A,own history,18,144,True,3.73,4667.07
+NE02,Overnight,News,3,538.0,394.0,697.0,A,own history,18,144,True,3.7,4621.86
+NE02,Overnight,News,4,588.0,431.0,762.0,A,own history,18,144,True,4.04,5054.9
+NE02,Prime,News,1,13172.0,9667.0,17080.0,A,own history,34,241,True,16.0,20002.29
+NE02,Prime,News,2,13486.0,9897.0,17486.0,A,own history,34,241,True,16.38,20478.49
+NE02,Prime,News,3,13355.0,9802.0,17317.0,A,own history,34,241,True,16.22,20280.13
+NE02,Prime,News,4,14607.0,10720.0,18939.0,A,own history,34,241,True,17.74,22180.24
+NE02,Prime Access,News,1,4727.0,3469.0,6129.0,A,own history,21,138,True,9.84,12294.05
+NE02,Prime Access,News,2,4840.0,3552.0,6275.0,A,own history,21,138,True,10.07,12586.74
+NE02,Prime Access,News,3,4793.0,3517.0,6214.0,A,own history,21,138,True,9.97,12464.82
+NE02,Prime Access,News,4,5242.0,3847.0,6796.0,A,own history,21,138,True,10.91,13632.69
+NE02,Weekend Day,News,1,3705.0,2719.0,4804.0,A,own history,32,214,True,9.09,11360.41
+NE02,Weekend Day,News,2,3793.0,2784.0,4919.0,A,own history,32,214,True,9.3,11630.87
+NE02,Weekend Day,News,3,3757.0,2757.0,4871.0,A,own history,32,214,True,9.21,11518.21
+NE02,Weekend Day,News,4,4109.0,3015.0,5327.0,A,own history,32,214,True,10.08,12597.39
+NE03,Daytime,News,1,2108.0,1547.0,2733.0,A,own history,51,341,True,9.2,11499.4
+NE03,Daytime,News,2,2158.0,1584.0,2798.0,A,own history,51,341,True,9.42,11773.18
+NE03,Daytime,News,3,2137.0,1569.0,2771.0,A,own history,51,341,True,9.33,11659.14
+NE03,Daytime,News,4,2338.0,1716.0,3031.0,A,own history,51,341,True,10.2,12751.52
+NE03,Early Fringe,News,1,2304.0,1691.0,2988.0,A,own history,32,224,True,9.98,12479.24
+NE03,Early Fringe,News,2,2359.0,1732.0,3059.0,A,own history,32,224,True,10.22,12776.34
+NE03,Early Fringe,News,3,2336.0,1715.0,3030.0,A,own history,32,224,True,10.12,12652.58
+NE03,Early Fringe,News,4,2555.0,1875.0,3313.0,A,own history,32,224,True,11.07,13838.04
+NE03,Early Morning,News,1,1907.0,1400.0,2473.0,A,own history,26,163,True,11.24,14047.37
+NE03,Early Morning,News,2,1953.0,1433.0,2532.0,A,own history,26,163,True,11.51,14381.8
+NE03,Early Morning,News,3,1934.0,1419.0,2507.0,A,own history,26,163,True,11.39,14242.49
+NE03,Early Morning,News,4,2115.0,1552.0,2742.0,A,own history,26,163,True,12.46,15576.91
+NE03,Late Fringe,News,1,2355.0,1728.0,3054.0,A,own history,26,180,True,8.6,10749.73
+NE03,Late Fringe,News,2,2411.0,1770.0,3126.0,A,own history,26,180,True,8.8,11005.66
+NE03,Late Fringe,News,3,2388.0,1752.0,3096.0,A,own history,26,180,True,8.72,10899.05
+NE03,Late Fringe,News,4,2612.0,1917.0,3386.0,A,own history,26,180,True,9.54,11920.22
+NE03,Overnight,News,1,481.0,353.0,624.0,A,own history,24,183,True,5.47,6835.43
+NE03,Overnight,News,2,493.0,362.0,639.0,A,own history,24,183,True,5.6,6998.17
+NE03,Overnight,News,3,488.0,358.0,633.0,A,own history,24,183,True,5.54,6930.38
+NE03,Overnight,News,4,534.0,392.0,692.0,A,own history,24,183,True,6.06,7579.71
+NE03,Prime,News,1,7811.0,5733.0,10128.0,A,own history,36,248,True,14.58,18225.53
+NE03,Prime,News,2,7997.0,5869.0,10369.0,A,own history,36,248,True,14.93,18659.44
+NE03,Prime,News,3,7920.0,5812.0,10269.0,A,own history,36,248,True,14.78,18478.69
+NE03,Prime,News,4,8662.0,6357.0,11231.0,A,own history,36,248,True,16.17,20210.02
+NE03,Prime Access,News,1,3365.0,2470.0,4363.0,A,own history,17,114,True,9.74,12178.31
+NE03,Prime Access,News,2,3445.0,2528.0,4467.0,A,own history,17,114,True,9.97,12468.24
+NE03,Prime Access,News,3,3412.0,2504.0,4424.0,A,own history,17,114,True,9.88,12347.47
+NE03,Prime Access,News,4,3732.0,2739.0,4838.0,A,own history,17,114,True,10.8,13504.34
+NE03,Weekend Day,News,1,1973.0,1448.0,2559.0,A,own history,31,239,True,7.88,9848.16
+NE03,Weekend Day,News,2,2020.0,1483.0,2620.0,A,own history,31,239,True,8.07,10082.62
+NE03,Weekend Day,News,3,2001.0,1468.0,2594.0,A,own history,31,239,True,7.99,9984.95
+NE03,Weekend Day,News,4,2188.0,1606.0,2837.0,A,own history,31,239,True,8.74,10920.47
+NE04,Daytime,News,1,2372.0,1741.0,3075.0,A,own history,32,215,True,5.64,7055.31
+NE04,Daytime,News,2,2428.0,1782.0,3148.0,A,own history,32,215,True,5.78,7223.28
+NE04,Daytime,News,3,2405.0,1765.0,3118.0,A,own history,32,215,True,5.72,7153.31
+NE04,Daytime,News,4,2630.0,1930.0,3410.0,A,own history,32,215,True,6.26,7823.52
+NE04,Early Fringe,News,1,4109.0,3016.0,5328.0,A,own history,22,134,True,6.8,8495.56
+NE04,Early Fringe,News,2,4207.0,3088.0,5455.0,A,own history,22,134,True,6.96,8697.81
+NE04,Early Fringe,News,3,4167.0,3058.0,5402.0,A,own history,22,134,True,6.89,8613.56
+NE04,Early Fringe,News,4,4557.0,3344.0,5909.0,A,own history,22,134,True,7.54,9420.6
+NE04,Early Morning,News,1,2688.0,1973.0,3486.0,A,own history,30,218,True,7.83,9781.97
+NE04,Early Morning,News,2,2752.0,2020.0,3569.0,A,own history,30,218,True,8.01,10014.85
+NE04,Early Morning,News,3,2726.0,2000.0,3534.0,A,own history,30,218,True,7.93,9917.84
+NE04,Early Morning,News,4,2981.0,2188.0,3865.0,A,own history,30,218,True,8.68,10847.08
+NE04,Late Fringe,News,1,3670.0,2694.0,4759.0,A,own history,21,144,True,6.94,8680.47
+NE04,Late Fringe,News,2,3758.0,2758.0,4873.0,A,own history,21,144,True,7.11,8887.13
+NE04,Late Fringe,News,3,3721.0,2731.0,4825.0,A,own history,21,144,True,7.04,8801.05
+NE04,Late Fringe,News,4,4070.0,2987.0,5277.0,A,own history,21,144,True,7.7,9625.65
+NE04,Overnight,News,1,684.0,502.0,887.0,A,own history,22,143,True,3.09,3857.22
+NE04,Overnight,News,2,701.0,514.0,908.0,A,own history,22,143,True,3.16,3949.05
+NE04,Overnight,News,3,694.0,509.0,900.0,A,own history,22,143,True,3.13,3910.8
+NE04,Overnight,News,4,759.0,557.0,984.0,A,own history,22,143,True,3.42,4277.21
+NE04,Prime,News,1,24504.0,17983.0,31772.0,A,own history,37,240,True,13.87,17336.77
+NE04,Prime,News,2,25087.0,18411.0,32528.0,A,own history,37,240,True,14.2,17749.52
+NE04,Prime,News,3,24844.0,18233.0,32213.0,A,own history,37,240,True,14.06,17577.59
+NE04,Prime,News,4,27172.0,19941.0,35231.0,A,own history,37,240,True,15.38,19224.49
+NE04,Prime Access,News,1,6392.0,4691.0,8288.0,A,own history,28,178,True,7.62,9523.25
+NE04,Prime Access,News,2,6544.0,4803.0,8486.0,A,own history,28,178,True,7.8,9749.98
+NE04,Prime Access,News,3,6481.0,4756.0,8403.0,A,own history,28,178,True,7.72,9655.53
+NE04,Prime Access,News,4,7088.0,5202.0,9191.0,A,own history,28,178,True,8.45,10560.19
+NE04,Weekend Day,News,1,3270.0,2400.0,4240.0,A,own history,31,216,True,6.19,7736.99
+NE04,Weekend Day,News,2,3348.0,2457.0,4341.0,A,own history,31,216,True,6.34,7921.19
+NE04,Weekend Day,News,3,3315.0,2433.0,4299.0,A,own history,31,216,True,6.28,7844.46
+NE04,Weekend Day,News,4,3626.0,2661.0,4701.0,A,own history,31,216,True,6.86,8579.44
+NE05,Daytime,News,1,4298.0,3154.0,5572.0,A,own history,41,282,True,7.85,9816.77
+NE05,Daytime,News,2,4400.0,3229.0,5705.0,A,own history,41,282,True,8.04,10050.49
+NE05,Daytime,News,3,4357.0,3198.0,5650.0,A,own history,41,282,True,7.96,9953.13
+NE05,Daytime,News,4,4766.0,3497.0,6179.0,A,own history,41,282,True,8.71,10885.67
+NE05,Early Fringe,News,1,6279.0,4609.0,8142.0,A,own history,34,219,True,10.5,13123.17
+NE05,Early Fringe,News,2,6429.0,4718.0,8336.0,A,own history,34,219,False,10.75,13435.59
+NE05,Early Fringe,News,3,6367.0,4673.0,8255.0,A,own history,34,219,True,10.64,13305.45
+NE05,Early Fringe,News,4,6963.0,5110.0,9029.0,A,own history,34,219,True,11.64,14552.08
+NE05,Early Morning,News,1,3033.0,2226.0,3933.0,A,own history,17,107,True,8.28,10343.9
+NE05,Early Morning,News,2,3105.0,2279.0,4027.0,A,own history,17,107,False,8.47,10590.16
+NE05,Early Morning,News,3,3075.0,2257.0,3988.0,A,own history,17,107,True,8.39,10487.58
+NE05,Early Morning,News,4,3363.0,2468.0,4361.0,A,own history,17,107,True,9.18,11470.19
+NE05,Late Fringe,News,1,4983.0,3657.0,6461.0,A,own history,24,139,True,9.56,11949.12
+NE05,Late Fringe,News,2,5102.0,3744.0,6615.0,A,own history,24,139,True,9.79,12233.6
+NE05,Late Fringe,News,3,5052.0,3708.0,6551.0,A,own history,24,139,True,9.69,12115.1
+NE05,Late Fringe,News,4,5526.0,4055.0,7165.0,A,own history,24,139,True,10.6,13250.2
+NE05,Overnight,News,1,1042.0,765.0,1351.0,A,own history,12,99,True,4.3,5380.82
+NE05,Overnight,News,2,1067.0,783.0,1383.0,A,own history,12,99,True,4.41,5508.92
+NE05,Overnight,News,3,1056.0,775.0,1370.0,A,own history,12,99,True,4.36,5455.56
+NE05,Overnight,News,4,1155.0,848.0,1498.0,A,own history,12,99,True,4.77,5966.71
+NE05,Prime,News,1,18881.0,13857.0,24481.0,A,own history,41,291,True,14.92,18648.78
+NE05,Prime,News,2,19330.0,14186.0,25064.0,A,own history,41,291,True,15.27,19092.76
+NE05,Prime,News,3,19143.0,14049.0,24821.0,A,own history,41,291,True,15.13,18907.82
+NE05,Prime,News,4,20937.0,15365.0,27147.0,A,own history,41,291,True,16.54,20679.36
+NE05,Prime Access,News,1,9912.0,7274.0,12852.0,A,own history,25,160,True,12.54,15672.81
+NE05,Prime Access,News,2,10148.0,7447.0,13158.0,A,own history,25,160,True,12.84,16045.94
+NE05,Prime Access,News,3,10049.0,7375.0,13030.0,A,own history,25,160,True,12.71,15890.51
+NE05,Prime Access,News,4,10991.0,8066.0,14251.0,A,own history,25,160,True,13.9,17379.34
+NE05,Weekend Day,News,1,5962.0,4376.0,7731.0,A,own history,31,192,True,11.57,14457.31
+NE05,Weekend Day,News,2,6104.0,4480.0,7915.0,A,own history,31,192,True,11.84,14801.51
+NE05,Weekend Day,News,3,6045.0,4437.0,7838.0,A,own history,31,192,True,11.73,14658.13
+NE05,Weekend Day,News,4,6612.0,4852.0,8573.0,A,own history,31,192,True,12.83,16031.5
+NE06,Daytime,News,1,1558.0,1143.0,2020.0,A,own history,58,417,True,4.6,5745.47
+NE06,Daytime,News,2,1595.0,1171.0,2068.0,A,own history,58,417,True,4.71,5882.26
+NE06,Daytime,News,3,1580.0,1159.0,2048.0,A,own history,58,417,True,4.66,5825.28
+NE06,Daytime,News,4,1728.0,1268.0,2240.0,A,own history,58,417,True,5.1,6371.07
+NE06,Early Fringe,News,1,2451.0,1799.0,3179.0,A,own history,37,244,True,5.56,6945.25
+NE06,Early Fringe,News,2,2510.0,1842.0,3254.0,A,own history,37,244,True,5.69,7110.59
+NE06,Early Fringe,News,3,2486.0,1824.0,3223.0,A,own history,37,244,True,5.63,7041.72
+NE06,Early Fringe,News,4,2718.0,1995.0,3525.0,A,own history,37,244,True,6.16,7701.48
+NE06,Early Morning,News,1,1758.0,1290.0,2280.0,A,own history,39,253,True,6.5,8122.68
+NE06,Early Morning,News,2,1800.0,1321.0,2334.0,A,own history,39,253,True,6.65,8316.06
+NE06,Early Morning,News,3,1783.0,1308.0,2311.0,A,own history,39,253,True,6.59,8235.5
+NE06,Early Morning,News,4,1950.0,1431.0,2528.0,A,own history,39,253,True,7.21,9007.11
+NE06,Late Fringe,News,1,1848.0,1356.0,2396.0,A,own history,37,229,True,6.3,7870.79
+NE06,Late Fringe,News,2,1892.0,1389.0,2453.0,A,own history,37,229,True,6.45,8058.18
+NE06,Late Fringe,News,3,1874.0,1375.0,2430.0,A,own history,37,229,True,6.38,7980.12
+NE06,Late Fringe,News,4,2049.0,1504.0,2657.0,A,own history,37,229,True,6.98,8727.8
+NE06,Overnight,News,1,343.0,252.0,445.0,A,own history,29,200,True,2.81,3514.57
+NE06,Overnight,News,2,351.0,258.0,456.0,A,own history,29,200,True,2.88,3598.24
+NE06,Overnight,News,3,348.0,255.0,451.0,A,own history,29,200,True,2.85,3563.39
+NE06,Overnight,News,4,381.0,279.0,494.0,A,own history,29,200,True,3.12,3897.26
+NE06,Prime,News,1,7704.0,5654.0,9990.0,A,own history,37,272,True,10.65,13312.83
+NE06,Prime,News,2,7888.0,5789.0,10227.0,A,own history,37,272,True,10.9,13629.77
+NE06,Prime,News,3,7811.0,5733.0,10128.0,A,own history,37,272,True,10.8,13497.75
+NE06,Prime,News,4,8543.0,6270.0,11077.0,A,own history,37,272,True,11.81,14762.39
+NE06,Prime Access,News,1,3754.0,2755.0,4867.0,A,own history,20,153,True,7.69,9618.57
+NE06,Prime Access,News,2,3843.0,2821.0,4983.0,A,own history,20,153,True,7.88,9847.56
+NE06,Prime Access,News,3,3806.0,2793.0,4935.0,A,own history,20,153,True,7.8,9752.17
+NE06,Prime Access,News,4,4163.0,3055.0,5397.0,A,own history,20,153,True,8.53,10665.88
+NE06,Weekend Day,News,1,2423.0,1778.0,3142.0,A,own history,30,182,True,6.75,8431.62
+NE06,Weekend Day,News,2,2481.0,1821.0,3216.0,A,own history,30,182,True,6.91,8632.36
+NE06,Weekend Day,News,3,2457.0,1803.0,3185.0,A,own history,30,182,True,6.84,8548.74
+NE06,Weekend Day,News,4,2687.0,1972.0,3484.0,A,own history,30,182,True,7.48,9349.7
+NE07,Daytime,News,1,5957.0,4372.0,7723.0,A,own history,49,323,True,11.67,14589.34
+NE07,Daytime,News,2,6098.0,4476.0,7907.0,A,own history,49,323,True,11.95,14936.68
+NE07,Daytime,News,3,6039.0,4432.0,7831.0,A,own history,49,323,True,11.83,14792.0
+NE07,Daytime,News,4,6605.0,4848.0,8564.0,A,own history,49,323,True,12.94,16177.9
+NE07,Early Fringe,News,1,5525.0,4055.0,7164.0,A,own history,32,196,True,8.73,10917.49
+NE07,Early Fringe,News,2,5657.0,4152.0,7335.0,A,own history,32,196,True,8.94,11177.41
+NE07,Early Fringe,News,3,5602.0,4111.0,7264.0,A,own history,32,196,True,8.86,11069.14
+NE07,Early Fringe,News,4,6127.0,4497.0,7944.0,A,own history,32,196,True,9.68,12106.24
+NE07,Early Morning,News,1,3851.0,2826.0,4993.0,A,own history,23,180,True,10.19,12737.37
+NE07,Early Morning,News,2,3943.0,2894.0,5112.0,A,own history,23,180,True,10.43,13040.61
+NE07,Early Morning,News,3,3904.0,2866.0,5063.0,A,own history,23,180,True,10.33,12914.3
+NE07,Early Morning,News,4,4270.0,3134.0,5537.0,A,own history,23,180,True,11.3,14124.28
+NE07,Late Fringe,News,1,5983.0,4391.0,7757.0,A,own history,32,203,True,8.7,10874.98
+NE07,Late Fringe,News,2,6125.0,4495.0,7942.0,A,own history,32,203,True,8.91,11133.89
+NE07,Late Fringe,News,3,6066.0,4452.0,7865.0,A,own history,32,203,True,8.82,11026.04
+NE07,Late Fringe,News,4,6634.0,4869.0,8602.0,A,own history,32,203,True,9.65,12059.1
+NE07,Overnight,News,1,996.0,731.0,1292.0,A,own history,30,196,True,4.74,5927.2
+NE07,Overnight,News,2,1020.0,748.0,1322.0,A,own history,30,196,True,4.85,6068.31
+NE07,Overnight,News,3,1010.0,741.0,1309.0,A,own history,30,196,True,4.81,6009.53
+NE07,Overnight,News,4,1105.0,811.0,1432.0,A,own history,30,196,True,5.26,6572.58
+NE07,Prime,News,1,17341.0,12727.0,22485.0,A,own history,56,386,True,13.09,16358.36
+NE07,Prime,News,2,17754.0,13030.0,23021.0,A,own history,56,386,True,13.4,16747.81
+NE07,Prime,News,3,17582.0,12904.0,22798.0,A,own history,56,386,True,13.27,16585.58
+NE07,Prime,News,4,19230.0,14113.0,24934.0,A,own history,56,386,True,14.51,18139.54
+NE07,Prime Access,News,1,8511.0,6247.0,11036.0,A,own history,30,185,True,11.25,14057.85
+NE07,Prime Access,News,2,8714.0,6395.0,11299.0,A,own history,30,185,True,11.51,14392.53
+NE07,Prime Access,News,3,8630.0,6333.0,11189.0,A,own history,30,185,True,11.4,14253.12
+NE07,Prime Access,News,4,9438.0,6927.0,12238.0,A,own history,30,185,True,12.47,15588.54
+NE07,Weekend Day,News,1,9753.0,7158.0,12646.0,A,own history,36,229,True,13.51,16892.96
+NE07,Weekend Day,News,2,9986.0,7328.0,12948.0,A,own history,36,229,True,13.84,17295.14
+NE07,Weekend Day,News,3,9889.0,7257.0,12822.0,A,own history,36,229,True,13.7,17127.61
+NE07,Weekend Day,News,4,10815.0,7937.0,14023.0,A,own history,36,229,True,14.99,18732.35
+SLP01,Daytime,Spanish Language,1,653.0,479.0,846.0,A,own history,32,247,True,6.15,7683.19
+SLP01,Daytime,Spanish Language,2,700.0,514.0,907.0,A,own history,32,247,True,6.59,8237.21
+SLP01,Daytime,Spanish Language,3,684.0,502.0,887.0,A,own history,32,247,True,6.44,8051.6
+SLP01,Daytime,Spanish Language,4,693.0,509.0,899.0,A,own history,32,247,True,6.53,8158.76
+SLP01,Early Fringe,Spanish Language,1,1085.0,796.0,1406.0,A,own history,31,188,True,7.28,9102.74
+SLP01,Early Fringe,Spanish Language,2,1163.0,853.0,1508.0,A,own history,31,188,True,7.81,9759.12
+SLP01,Early Fringe,Spanish Language,3,1137.0,834.0,1474.0,A,own history,31,188,True,7.63,9539.22
+SLP01,Early Fringe,Spanish Language,4,1152.0,845.0,1493.0,A,own history,31,188,True,7.73,9666.18
+SLP01,Early Morning,Spanish Language,1,616.0,452.0,798.0,A,own history,38,238,True,6.86,8571.56
+SLP01,Early Morning,Spanish Language,2,660.0,484.0,856.0,A,own history,38,238,True,7.35,9189.65
+SLP01,Early Morning,Spanish Language,3,645.0,473.0,837.0,A,own history,38,238,True,7.19,8982.58
+SLP01,Early Morning,Spanish Language,4,654.0,480.0,848.0,A,own history,38,238,True,7.28,9102.13
+SLP01,Late Fringe,Spanish Language,1,826.0,606.0,1070.0,A,own history,27,161,True,8.14,10175.41
+SLP01,Late Fringe,Spanish Language,2,885.0,650.0,1148.0,A,own history,27,161,True,8.73,10909.14
+SLP01,Late Fringe,Spanish Language,3,865.0,635.0,1122.0,A,own history,27,161,True,8.53,10663.33
+SLP01,Late Fringe,Spanish Language,4,877.0,643.0,1137.0,A,own history,27,161,True,8.64,10805.25
+SLP01,Overnight,Spanish Language,1,157.0,115.0,204.0,A,own history,22,143,True,3.78,4718.94
+SLP01,Overnight,Spanish Language,2,169.0,124.0,219.0,A,own history,22,143,True,4.05,5059.22
+SLP01,Overnight,Spanish Language,3,165.0,121.0,214.0,A,own history,22,143,True,3.96,4945.22
+SLP01,Overnight,Spanish Language,4,167.0,123.0,217.0,A,own history,22,143,True,4.01,5011.04
+SLP01,Prime,Spanish Language,1,3494.0,2564.0,4530.0,A,own history,51,348,True,13.69,17114.57
+SLP01,Prime,Spanish Language,2,3746.0,2749.0,4857.0,A,own history,51,348,True,14.68,18348.67
+SLP01,Prime,Spanish Language,3,3661.0,2687.0,4748.0,A,own history,51,348,True,14.35,17935.23
+SLP01,Prime,Spanish Language,4,3710.0,2723.0,4811.0,A,own history,51,348,True,14.54,18173.93
+SLP01,Prime Access,Spanish Language,1,1615.0,1186.0,2095.0,A,own history,14,115,True,8.67,10838.92
+SLP01,Prime Access,Spanish Language,2,1732.0,1271.0,2246.0,A,own history,14,115,True,9.3,11620.5
+SLP01,Prime Access,Spanish Language,3,1693.0,1242.0,2195.0,A,own history,14,115,True,9.09,11358.66
+SLP01,Prime Access,Spanish Language,4,1715.0,1259.0,2224.0,A,own history,14,115,True,9.21,11509.83
+SLP01,Weekend Day,Spanish Language,1,818.0,600.0,1060.0,A,own history,48,332,True,8.53,10661.5
+SLP01,Weekend Day,Spanish Language,2,877.0,643.0,1137.0,A,own history,48,332,True,9.14,11430.28
+SLP01,Weekend Day,Spanish Language,3,857.0,629.0,1111.0,A,own history,48,332,True,8.94,11172.73
+SLP01,Weekend Day,Spanish Language,4,868.0,637.0,1126.0,A,own history,48,332,True,9.06,11321.43
+SLP02,Daytime,Spanish Language,1,949.0,697.0,1231.0,A,own history,39,257,True,4.73,5910.56
+SLP02,Daytime,Spanish Language,2,1018.0,747.0,1320.0,A,own history,39,257,True,5.07,6336.76
+SLP02,Daytime,Spanish Language,3,995.0,730.0,1290.0,A,own history,39,257,True,4.96,6193.98
+SLP02,Daytime,Spanish Language,4,1008.0,740.0,1307.0,A,own history,39,257,True,5.02,6276.41
+SLP02,Early Fringe,Spanish Language,1,2026.0,1487.0,2627.0,A,own history,25,152,True,7.44,9295.63
+SLP02,Early Fringe,Spanish Language,2,2172.0,1594.0,2816.0,A,own history,25,152,True,7.97,9965.93
+SLP02,Early Fringe,Spanish Language,3,2123.0,1558.0,2753.0,A,own history,25,152,True,7.79,9741.37
+SLP02,Early Fringe,Spanish Language,4,2151.0,1579.0,2790.0,A,own history,25,152,True,7.9,9871.02
+SLP02,Early Morning,Spanish Language,1,953.0,700.0,1236.0,A,own history,27,158,True,6.22,7774.64
+SLP02,Early Morning,Spanish Language,2,1022.0,750.0,1325.0,A,own history,27,158,True,6.67,8335.25
+SLP02,Early Morning,Spanish Language,3,999.0,733.0,1295.0,A,own history,27,158,True,6.52,8147.44
+SLP02,Early Morning,Spanish Language,4,1012.0,743.0,1312.0,A,own history,27,158,True,6.6,8255.87
+SLP02,Late Fringe,Spanish Language,1,1363.0,1000.0,1767.0,A,own history,28,217,True,5.12,6403.43
+SLP02,Late Fringe,Spanish Language,2,1461.0,1072.0,1894.0,A,own history,28,217,True,5.49,6865.17
+SLP02,Late Fringe,Spanish Language,3,1428.0,1048.0,1852.0,A,own history,28,217,True,5.37,6710.48
+SLP02,Late Fringe,Spanish Language,4,1447.0,1062.0,1876.0,A,own history,28,217,True,5.44,6799.79
+SLP02,Overnight,Spanish Language,1,346.0,254.0,448.0,A,own history,21,137,True,3.72,4652.66
+SLP02,Overnight,Spanish Language,2,370.0,272.0,480.0,A,own history,21,137,True,3.99,4988.16
+SLP02,Overnight,Spanish Language,3,362.0,266.0,469.0,A,own history,21,137,True,3.9,4875.76
+SLP02,Overnight,Spanish Language,4,367.0,269.0,476.0,A,own history,21,137,True,3.95,4940.65
+SLP02,Prime,Spanish Language,1,6645.0,4877.0,8617.0,A,own history,49,331,True,10.97,13715.15
+SLP02,Prime,Spanish Language,2,7125.0,5229.0,9238.0,A,own history,49,331,True,11.76,14704.12
+SLP02,Prime,Spanish Language,3,6964.0,5111.0,9030.0,A,own history,49,331,True,11.5,14372.8
+SLP02,Prime,Spanish Language,4,7057.0,5179.0,9150.0,A,own history,49,331,True,11.65,14564.09
+SLP02,Prime Access,Spanish Language,1,2639.0,1937.0,3422.0,A,own history,23,157,True,7.95,9931.48
+SLP02,Prime Access,Spanish Language,2,2830.0,2077.0,3669.0,A,own history,23,157,True,8.52,10647.62
+SLP02,Prime Access,Spanish Language,3,2766.0,2030.0,3586.0,A,own history,23,157,True,8.33,10407.7
+SLP02,Prime Access,Spanish Language,4,2803.0,2057.0,3634.0,A,own history,23,157,True,8.44,10546.22
+SLP02,Weekend Day,Spanish Language,1,1486.0,1091.0,1927.0,A,own history,30,196,True,5.73,7163.11
+SLP02,Weekend Day,Spanish Language,2,1594.0,1169.0,2066.0,A,own history,30,196,True,6.14,7679.63
+SLP02,Weekend Day,Spanish Language,3,1558.0,1143.0,2020.0,A,own history,30,196,True,6.01,7506.59
+SLP02,Weekend Day,Spanish Language,4,1578.0,1158.0,2047.0,A,own history,30,196,True,6.09,7606.49
+SLP03,Daytime,Spanish Language,1,2040.0,1407.0,2902.0,B,own history blended with the network's level,1,8,True,,
+SLP03,Daytime,Spanish Language,2,2187.0,1509.0,3111.0,B,own history blended with the network's level,1,8,False,,
+SLP03,Daytime,Spanish Language,3,2138.0,1475.0,3041.0,B,own history blended with the network's level,1,8,False,,
+SLP03,Daytime,Spanish Language,4,2166.0,1494.0,3081.0,B,own history blended with the network's level,1,8,False,,
+SLP03,Early Fringe,Spanish Language,1,3595.0,2480.0,5114.0,B,own history blended with the network's level,1,9,False,,
+SLP03,Early Fringe,Spanish Language,2,3854.0,2659.0,5482.0,B,own history blended with the network's level,1,9,False,,
+SLP03,Early Fringe,Spanish Language,3,3768.0,2599.0,5359.0,B,own history blended with the network's level,1,9,False,,
+SLP03,Early Fringe,Spanish Language,4,3818.0,2634.0,5430.0,B,own history blended with the network's level,1,9,True,,
+SLP03,Early Morning,Spanish Language,1,1840.0,1128.0,2965.0,C,network's other dayparts,0,0,False,,
+SLP03,Early Morning,Spanish Language,2,1972.0,1210.0,3179.0,C,network's other dayparts,0,0,False,,
+SLP03,Early Morning,Spanish Language,3,1928.0,1182.0,3107.0,C,network's other dayparts,0,0,False,,
+SLP03,Early Morning,Spanish Language,4,1954.0,1198.0,3149.0,C,network's other dayparts,0,0,False,,
+SLP03,Late Fringe,Spanish Language,1,3576.0,2467.0,5087.0,B,own history blended with the network's level,2,9,False,,
+SLP03,Late Fringe,Spanish Language,2,3834.0,2645.0,5454.0,B,own history blended with the network's level,2,9,False,,
+SLP03,Late Fringe,Spanish Language,3,3748.0,2585.0,5331.0,B,own history blended with the network's level,2,9,True,,
+SLP03,Late Fringe,Spanish Language,4,3798.0,2620.0,5402.0,B,own history blended with the network's level,2,9,False,,
+SLP03,Overnight,Spanish Language,1,520.0,359.0,740.0,B,own history blended with the network's level,2,10,True,,
+SLP03,Overnight,Spanish Language,2,558.0,385.0,793.0,B,own history blended with the network's level,2,10,False,,
+SLP03,Overnight,Spanish Language,3,545.0,376.0,775.0,B,own history blended with the network's level,2,10,True,,
+SLP03,Overnight,Spanish Language,4,552.0,381.0,786.0,B,own history blended with the network's level,2,10,False,,
+SLP03,Prime,Spanish Language,1,13275.0,9158.0,18882.0,B,own history blended with the network's level,6,44,True,12.12,15154.12
+SLP03,Prime,Spanish Language,2,14233.0,9818.0,20244.0,B,own history blended with the network's level,6,44,True,13.0,16246.86
+SLP03,Prime,Spanish Language,3,13912.0,9597.0,19788.0,B,own history blended with the network's level,6,44,True,12.7,15880.77
+SLP03,Prime,Spanish Language,4,14097.0,9725.0,20051.0,B,own history blended with the network's level,6,44,True,12.87,16092.13
+SLP03,Prime Access,Spanish Language,1,5377.0,3297.0,8666.0,C,network's other dayparts,0,0,False,,
+SLP03,Prime Access,Spanish Language,2,5765.0,3535.0,9291.0,C,network's other dayparts,0,0,False,,
+SLP03,Prime Access,Spanish Language,3,5635.0,3456.0,9081.0,C,network's other dayparts,0,0,False,,
+SLP03,Prime Access,Spanish Language,4,5710.0,3502.0,9202.0,C,network's other dayparts,0,0,False,,
+SLP03,Weekend Day,Spanish Language,1,3024.0,2086.0,4301.0,B,own history blended with the network's level,1,5,False,,
+SLP03,Weekend Day,Spanish Language,2,3242.0,2236.0,4611.0,B,own history blended with the network's level,1,5,False,,
+SLP03,Weekend Day,Spanish Language,3,3169.0,2186.0,4507.0,B,own history blended with the network's level,1,5,False,,
+SLP03,Weekend Day,Spanish Language,4,3211.0,2215.0,4567.0,B,own history blended with the network's level,1,5,True,,
+SLP04,Daytime,Spanish Language,1,1597.0,648.0,3263.0,E,peer median for the daypart,0,0,False,,
+SLP04,Daytime,Spanish Language,2,1712.0,695.0,3499.0,E,peer median for the daypart,0,0,False,,
+SLP04,Daytime,Spanish Language,3,1673.0,679.0,3420.0,E,peer median for the daypart,0,0,False,,
+SLP04,Daytime,Spanish Language,4,1695.0,688.0,3465.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Fringe,Spanish Language,1,2529.0,1027.0,5168.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Fringe,Spanish Language,2,2711.0,1101.0,5541.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Fringe,Spanish Language,3,2650.0,1076.0,5416.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Fringe,Spanish Language,4,2685.0,1090.0,5488.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Morning,Spanish Language,1,1351.0,548.0,2761.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Morning,Spanish Language,2,1448.0,588.0,2960.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Morning,Spanish Language,3,1416.0,575.0,2893.0,E,peer median for the daypart,0,0,False,,
+SLP04,Early Morning,Spanish Language,4,1434.0,582.0,2932.0,E,peer median for the daypart,0,0,False,,
+SLP04,Late Fringe,Spanish Language,1,2384.0,968.0,4872.0,E,peer median for the daypart,0,0,False,,
+SLP04,Late Fringe,Spanish Language,2,2555.0,1037.0,5223.0,E,peer median for the daypart,0,0,False,,
+SLP04,Late Fringe,Spanish Language,3,2498.0,1014.0,5105.0,E,peer median for the daypart,0,0,False,,
+SLP04,Late Fringe,Spanish Language,4,2531.0,1028.0,5173.0,E,peer median for the daypart,0,0,False,,
+SLP04,Overnight,Spanish Language,1,410.0,166.0,837.0,E,peer median for the daypart,0,0,False,,
+SLP04,Overnight,Spanish Language,2,439.0,178.0,897.0,E,peer median for the daypart,0,0,False,,
+SLP04,Overnight,Spanish Language,3,429.0,174.0,877.0,E,peer median for the daypart,0,0,False,,
+SLP04,Overnight,Spanish Language,4,435.0,177.0,889.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime,Spanish Language,1,9309.0,3779.0,19027.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime,Spanish Language,2,9981.0,4052.0,20399.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime,Spanish Language,3,9756.0,3960.0,19939.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime,Spanish Language,4,9886.0,4013.0,20205.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime Access,Spanish Language,1,3948.0,1603.0,8069.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime Access,Spanish Language,2,4233.0,1718.0,8651.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime Access,Spanish Language,3,4137.0,1680.0,8456.0,E,peer median for the daypart,0,0,False,,
+SLP04,Prime Access,Spanish Language,4,4192.0,1702.0,8568.0,E,peer median for the daypart,0,0,False,,
+SLP04,Weekend Day,Spanish Language,1,2234.0,907.0,4566.0,E,peer median for the daypart,0,0,False,,
+SLP04,Weekend Day,Spanish Language,2,2395.0,972.0,4896.0,E,peer median for the daypart,0,0,False,,
+SLP04,Weekend Day,Spanish Language,3,2341.0,951.0,4785.0,E,peer median for the daypart,0,0,False,,
+SLP04,Weekend Day,Spanish Language,4,2373.0,963.0,4849.0,E,peer median for the daypart,0,0,False,,
+SLP05,Daytime,Spanish Language,1,1362.0,1000.0,1766.0,A,own history,33,217,True,5.37,6709.81
+SLP05,Daytime,Spanish Language,2,1461.0,1072.0,1894.0,A,own history,33,217,True,5.75,7193.64
+SLP05,Daytime,Spanish Language,3,1428.0,1048.0,1851.0,A,own history,33,217,True,5.63,7031.55
+SLP05,Daytime,Spanish Language,4,1447.0,1062.0,1876.0,A,own history,33,217,True,5.7,7125.13
+SLP05,Early Fringe,Spanish Language,1,2995.0,2198.0,3883.0,A,own history,31,195,True,7.41,9258.44
+SLP05,Early Fringe,Spanish Language,2,3211.0,2356.0,4163.0,A,own history,31,195,True,7.94,9926.05
+SLP05,Early Fringe,Spanish Language,3,3139.0,2303.0,4069.0,A,own history,31,195,True,7.76,9702.39
+SLP05,Early Fringe,Spanish Language,4,3180.0,2334.0,4124.0,A,own history,31,195,True,7.87,9831.52
+SLP05,Early Morning,Spanish Language,1,1152.0,846.0,1494.0,A,own history,25,168,True,5.14,6424.92
+SLP05,Early Morning,Spanish Language,2,1236.0,907.0,1602.0,A,own history,25,168,True,5.51,6888.21
+SLP05,Early Morning,Spanish Language,3,1208.0,886.0,1566.0,A,own history,25,168,True,5.39,6733.0
+SLP05,Early Morning,Spanish Language,4,1224.0,898.0,1587.0,A,own history,25,168,True,5.46,6822.61
+SLP05,Late Fringe,Spanish Language,1,2802.0,2056.0,3633.0,A,own history,32,216,True,7.86,9827.72
+SLP05,Late Fringe,Spanish Language,2,3004.0,2204.0,3894.0,A,own history,32,216,True,8.43,10536.39
+SLP05,Late Fringe,Spanish Language,3,2936.0,2155.0,3807.0,A,own history,32,216,True,8.24,10298.97
+SLP05,Late Fringe,Spanish Language,4,2975.0,2183.0,3857.0,A,own history,32,216,True,8.35,10436.04
+SLP05,Overnight,Spanish Language,1,398.0,292.0,515.0,A,own history,21,152,True,4.0,5003.29
+SLP05,Overnight,Spanish Language,2,426.0,313.0,553.0,A,own history,21,152,True,4.29,5364.07
+SLP05,Overnight,Spanish Language,3,417.0,306.0,540.0,A,own history,21,152,True,4.19,5243.2
+SLP05,Overnight,Spanish Language,4,422.0,310.0,547.0,A,own history,21,152,True,4.25,5312.99
+SLP05,Prime,Spanish Language,1,8424.0,6182.0,10923.0,A,own history,45,290,True,12.25,15318.73
+SLP05,Prime,Spanish Language,2,9032.0,6628.0,11710.0,A,own history,45,290,True,13.14,16423.34
+SLP05,Prime,Spanish Language,3,8828.0,6479.0,11447.0,A,own history,45,290,True,12.84,16053.28
+SLP05,Prime,Spanish Language,4,8946.0,6565.0,11599.0,A,own history,45,290,True,13.01,16266.93
+SLP05,Prime Access,Spanish Language,1,4267.0,3132.0,5533.0,A,own history,18,130,True,9.76,12206.09
+SLP05,Prime Access,Spanish Language,2,4575.0,3357.0,5932.0,A,own history,18,130,True,10.47,13086.25
+SLP05,Prime Access,Spanish Language,3,4472.0,3282.0,5798.0,A,own history,18,130,True,10.23,12791.38
+SLP05,Prime Access,Spanish Language,4,4531.0,3326.0,5875.0,A,own history,18,130,True,10.37,12961.62
+SLP05,Weekend Day,Spanish Language,1,2896.0,2125.0,3755.0,A,own history,38,268,True,8.32,10401.02
+SLP05,Weekend Day,Spanish Language,2,3105.0,2279.0,4026.0,A,own history,38,268,True,8.92,11151.02
+SLP05,Weekend Day,Spanish Language,3,3035.0,2227.0,3935.0,A,own history,38,268,True,8.72,10899.76
+SLP05,Weekend Day,Spanish Language,4,3075.0,2257.0,3987.0,A,own history,38,268,True,8.84,11044.82
+SLP06,Daytime,Spanish Language,1,1953.0,1433.0,2532.0,A,own history,39,245,True,5.07,6332.7
+SLP06,Daytime,Spanish Language,2,2094.0,1537.0,2715.0,A,own history,39,245,True,5.43,6789.35
+SLP06,Daytime,Spanish Language,3,2047.0,1502.0,2654.0,A,own history,39,245,True,5.31,6636.36
+SLP06,Daytime,Spanish Language,4,2074.0,1522.0,2689.0,A,own history,39,245,True,5.38,6724.69
+SLP06,Early Fringe,Spanish Language,1,2598.0,1907.0,3369.0,A,own history,38,217,True,6.3,7868.81
+SLP06,Early Fringe,Spanish Language,2,2786.0,2045.0,3612.0,A,own history,38,217,True,6.75,8436.22
+SLP06,Early Fringe,Spanish Language,3,2723.0,1998.0,3531.0,A,own history,38,217,True,6.6,8246.12
+SLP06,Early Fringe,Spanish Language,4,2759.0,2025.0,3578.0,A,own history,38,217,True,6.68,8355.87
+SLP06,Early Morning,Spanish Language,1,1156.0,848.0,1498.0,A,own history,27,188,True,5.17,6467.56
+SLP06,Early Morning,Spanish Language,2,1239.0,909.0,1607.0,A,own history,27,188,True,5.55,6933.93
+SLP06,Early Morning,Spanish Language,3,1211.0,889.0,1570.0,A,own history,27,188,True,5.42,6777.69
+SLP06,Early Morning,Spanish Language,4,1227.0,901.0,1591.0,A,own history,27,188,True,5.49,6867.89
+SLP06,Late Fringe,Spanish Language,1,2911.0,2136.0,3774.0,A,own history,33,214,True,6.8,8499.02
+SLP06,Late Fringe,Spanish Language,2,3121.0,2290.0,4047.0,A,own history,33,214,True,7.29,9111.87
+SLP06,Late Fringe,Spanish Language,3,3051.0,2239.0,3955.0,A,own history,33,214,True,7.13,8906.56
+SLP06,Late Fringe,Spanish Language,4,3091.0,2269.0,4008.0,A,own history,33,214,True,7.22,9025.1
+SLP06,Overnight,Spanish Language,1,362.0,266.0,469.0,A,own history,29,186,True,2.53,3167.92
+SLP06,Overnight,Spanish Language,2,388.0,285.0,503.0,A,own history,29,186,True,2.72,3396.35
+SLP06,Overnight,Spanish Language,3,379.0,278.0,492.0,A,own history,29,186,True,2.66,3319.82
+SLP06,Overnight,Spanish Language,4,384.0,282.0,498.0,A,own history,29,186,True,2.69,3364.0
+SLP06,Prime,Spanish Language,1,11291.0,8286.0,14640.0,A,own history,46,314,True,10.43,13032.87
+SLP06,Prime,Spanish Language,2,12105.0,8884.0,15695.0,A,own history,46,314,True,11.18,13972.65
+SLP06,Prime,Spanish Language,3,11832.0,8683.0,15342.0,A,own history,46,314,True,10.93,13657.81
+SLP06,Prime,Spanish Language,4,11989.0,8799.0,15546.0,A,own history,46,314,True,11.07,13839.58
+SLP06,Prime Access,Spanish Language,1,4041.0,2966.0,5240.0,A,own history,33,199,True,7.42,9270.69
+SLP06,Prime Access,Spanish Language,2,4333.0,3180.0,5618.0,A,own history,33,199,True,7.95,9939.18
+SLP06,Prime Access,Spanish Language,3,4235.0,3108.0,5491.0,A,own history,33,199,True,7.77,9715.23
+SLP06,Prime Access,Spanish Language,4,4291.0,3150.0,5564.0,A,own history,33,199,True,7.88,9844.52
+SLP06,Weekend Day,Spanish Language,1,1548.0,1136.0,2007.0,A,own history,38,246,True,4.41,5511.24
+SLP06,Weekend Day,Spanish Language,2,1660.0,1218.0,2152.0,A,own history,38,246,True,4.73,5908.65
+SLP06,Weekend Day,Spanish Language,3,1622.0,1191.0,2104.0,A,own history,38,246,True,4.62,5775.51
+SLP06,Weekend Day,Spanish Language,4,1644.0,1207.0,2132.0,A,own history,38,246,True,4.68,5852.38
+SLP07,Daytime,Spanish Language,1,2546.0,1868.0,3301.0,A,own history,38,241,True,7.13,8918.46
+SLP07,Daytime,Spanish Language,2,2729.0,2003.0,3539.0,A,own history,38,241,True,7.65,9561.56
+SLP07,Daytime,Spanish Language,3,2668.0,1958.0,3459.0,A,own history,38,241,True,7.48,9346.11
+SLP07,Daytime,Spanish Language,4,2703.0,1984.0,3505.0,A,own history,38,241,True,7.58,9470.5
+SLP07,Early Fringe,Spanish Language,1,2187.0,1605.0,2836.0,A,own history,27,186,True,6.17,7708.73
+SLP07,Early Fringe,Spanish Language,2,2345.0,1721.0,3041.0,A,own history,27,186,True,6.61,8264.6
+SLP07,Early Fringe,Spanish Language,3,2292.0,1682.0,2972.0,A,own history,27,186,True,6.46,8078.38
+SLP07,Early Fringe,Spanish Language,4,2323.0,1705.0,3012.0,A,own history,27,186,True,6.55,8185.89
+SLP07,Early Morning,Spanish Language,1,1413.0,1037.0,1832.0,A,own history,13,93,True,6.39,7982.67
+SLP07,Early Morning,Spanish Language,2,1515.0,1112.0,1964.0,A,own history,13,93,True,6.85,8558.29
+SLP07,Early Morning,Spanish Language,3,1481.0,1087.0,1920.0,A,own history,13,93,True,6.69,8365.45
+SLP07,Early Morning,Spanish Language,4,1500.0,1101.0,1945.0,A,own history,13,93,True,6.78,8476.78
+SLP07,Late Fringe,Spanish Language,1,3480.0,2554.0,4512.0,A,own history,20,119,True,9.84,12299.27
+SLP07,Late Fringe,Spanish Language,2,3730.0,2738.0,4837.0,A,own history,20,119,True,10.55,13186.15
+SLP07,Late Fringe,Spanish Language,3,3646.0,2676.0,4728.0,A,own history,20,119,True,10.31,12889.03
+SLP07,Late Fringe,Spanish Language,4,3695.0,2712.0,4791.0,A,own history,20,119,True,10.45,13060.57
+SLP07,Overnight,Spanish Language,1,423.0,311.0,549.0,A,own history,21,140,True,2.86,3576.69
+SLP07,Overnight,Spanish Language,2,454.0,333.0,589.0,A,own history,21,140,True,3.07,3834.6
+SLP07,Overnight,Spanish Language,3,444.0,326.0,575.0,A,own history,21,140,True,3.0,3748.2
+SLP07,Overnight,Spanish Language,4,450.0,330.0,583.0,A,own history,21,140,True,3.04,3798.08
+SLP07,Prime,Spanish Language,1,9592.0,7039.0,12437.0,A,own history,31,210,True,11.44,14302.13
+SLP07,Prime,Spanish Language,2,10283.0,7547.0,13334.0,A,own history,31,210,True,12.27,15333.43
+SLP07,Prime,Spanish Language,3,10052.0,7377.0,13033.0,A,own history,31,210,True,11.99,14987.93
+SLP07,Prime,Spanish Language,4,10185.0,7475.0,13207.0,A,own history,31,210,True,12.15,15187.4
+SLP07,Prime Access,Spanish Language,1,3454.0,2535.0,4478.0,A,own history,18,134,True,7.72,9644.56
+SLP07,Prime Access,Spanish Language,2,3703.0,2717.0,4801.0,A,own history,18,134,True,8.27,10340.02
+SLP07,Prime Access,Spanish Language,3,3619.0,2656.0,4693.0,A,own history,18,134,True,8.09,10107.03
+SLP07,Prime Access,Spanish Language,4,3667.0,2692.0,4755.0,A,own history,18,134,True,8.19,10241.54
+SLP07,Weekend Day,Spanish Language,1,2988.0,2193.0,3874.0,A,own history,40,250,True,7.54,9428.06
+SLP07,Weekend Day,Spanish Language,2,3203.0,2351.0,4153.0,A,own history,40,250,True,8.09,10107.9
+SLP07,Weekend Day,Spanish Language,3,3131.0,2298.0,4060.0,A,own history,40,250,True,7.9,9880.15
+SLP07,Weekend Day,Spanish Language,4,3173.0,2328.0,4114.0,A,own history,40,250,True,8.01,10011.64
+SLP08,Daytime,Spanish Language,1,1184.0,869.0,1536.0,A,own history,46,287,True,4.78,5981.11
+SLP08,Daytime,Spanish Language,2,1270.0,932.0,1646.0,A,own history,46,287,True,5.13,6412.4
+SLP08,Daytime,Spanish Language,3,1241.0,911.0,1609.0,A,own history,46,287,True,5.01,6267.91
+SLP08,Daytime,Spanish Language,4,1258.0,923.0,1631.0,A,own history,46,287,True,5.08,6351.33
+SLP08,Early Fringe,Spanish Language,1,1938.0,1422.0,2512.0,A,own history,34,225,True,5.62,7020.89
+SLP08,Early Fringe,Spanish Language,2,2077.0,1525.0,2694.0,A,own history,34,225,True,6.02,7527.15
+SLP08,Early Fringe,Spanish Language,3,2031.0,1490.0,2633.0,A,own history,34,225,True,5.89,7357.55
+SLP08,Early Fringe,Spanish Language,4,2058.0,1510.0,2668.0,A,own history,34,225,True,5.96,7455.47
+SLP08,Early Morning,Spanish Language,1,1556.0,1142.0,2017.0,A,own history,36,247,True,6.76,8445.08
+SLP08,Early Morning,Spanish Language,2,1668.0,1224.0,2163.0,A,own history,36,247,True,7.24,9054.04
+SLP08,Early Morning,Spanish Language,3,1630.0,1196.0,2114.0,A,own history,36,247,True,7.08,8850.03
+SLP08,Early Morning,Spanish Language,4,1652.0,1212.0,2142.0,A,own history,36,247,True,7.17,8967.81
+SLP08,Late Fringe,Spanish Language,1,1533.0,1125.0,1988.0,A,own history,43,305,True,4.94,6174.62
+SLP08,Late Fringe,Spanish Language,2,1644.0,1206.0,2132.0,A,own history,43,305,True,5.3,6619.87
+SLP08,Late Fringe,Spanish Language,3,1607.0,1179.0,2083.0,A,own history,43,305,True,5.18,6470.7
+SLP08,Late Fringe,Spanish Language,4,1628.0,1195.0,2111.0,A,own history,43,305,True,5.25,6556.82
+SLP08,Overnight,Spanish Language,1,432.0,317.0,560.0,A,own history,29,191,True,3.6,4494.9
+SLP08,Overnight,Spanish Language,2,463.0,340.0,601.0,A,own history,29,191,True,3.86,4819.02
+SLP08,Overnight,Spanish Language,3,453.0,332.0,587.0,A,own history,29,191,True,3.77,4710.44
+SLP08,Overnight,Spanish Language,4,459.0,337.0,595.0,A,own history,29,191,True,3.82,4773.13
+SLP08,Prime,Spanish Language,1,8497.0,6236.0,11017.0,A,own history,46,311,True,12.79,15989.41
+SLP08,Prime,Spanish Language,2,9110.0,6686.0,11812.0,A,own history,46,311,True,13.71,17142.38
+SLP08,Prime,Spanish Language,3,8904.0,6535.0,11546.0,A,own history,46,311,True,13.4,16756.12
+SLP08,Prime,Spanish Language,4,9023.0,6622.0,11699.0,A,own history,46,311,True,13.58,16979.13
+SLP08,Prime Access,Spanish Language,1,4240.0,3112.0,5498.0,A,own history,21,143,True,9.38,11723.85
+SLP08,Prime Access,Spanish Language,2,4546.0,3336.0,5894.0,A,own history,21,143,True,10.06,12569.24
+SLP08,Prime Access,Spanish Language,3,4443.0,3261.0,5761.0,A,own history,21,143,True,9.83,12286.02
+SLP08,Prime Access,Spanish Language,4,4502.0,3304.0,5838.0,A,own history,21,143,True,9.96,12449.54
+SLP08,Weekend Day,Spanish Language,1,2197.0,1612.0,2849.0,A,own history,32,227,True,6.43,8034.02
+SLP08,Weekend Day,Spanish Language,2,2355.0,1729.0,3054.0,A,own history,32,227,True,6.89,8613.34
+SLP08,Weekend Day,Spanish Language,3,2302.0,1690.0,2985.0,A,own history,32,227,True,6.74,8419.26
+SLP08,Weekend Day,Spanish Language,4,2333.0,1712.0,3025.0,A,own history,32,227,True,6.83,8531.31
+SP01,Daytime,Sports,1,6004.0,4407.0,7785.0,A,own history,52,373,True,15.14,18927.67
+SP01,Daytime,Sports,2,5847.0,4291.0,7582.0,A,own history,52,373,True,14.75,18433.02
+SP01,Daytime,Sports,3,5696.0,4181.0,7386.0,A,own history,52,373,True,14.37,17956.68
+SP01,Daytime,Sports,4,7076.0,5193.0,9175.0,A,own history,52,373,True,17.85,22306.27
+SP01,Early Fringe,Sports,1,7615.0,5589.0,9874.0,A,own history,37,235,True,16.16,20197.52
+SP01,Early Fringe,Sports,2,7416.0,5443.0,9616.0,A,own history,37,235,True,15.74,19669.69
+SP01,Early Fringe,Sports,3,7224.0,5302.0,9367.0,A,own history,37,235,True,15.33,19161.39
+SP01,Early Fringe,Sports,4,8974.0,6586.0,11636.0,A,own history,37,235,True,19.04,23802.8
+SP01,Early Morning,Sports,1,5607.0,4115.0,7270.0,A,own history,35,207,True,15.58,19475.27
+SP01,Early Morning,Sports,2,5461.0,4008.0,7080.0,A,own history,35,207,True,15.17,18966.32
+SP01,Early Morning,Sports,3,5320.0,3904.0,6897.0,A,own history,35,207,True,14.78,18476.19
+SP01,Early Morning,Sports,4,6608.0,4850.0,8568.0,A,own history,35,207,True,18.36,22951.63
+SP01,Late Fringe,Sports,1,9105.0,6682.0,11806.0,A,own history,22,136,True,20.6,25756.03
+SP01,Late Fringe,Sports,2,8867.0,6508.0,11498.0,A,own history,22,136,True,20.07,25082.94
+SP01,Late Fringe,Sports,3,8638.0,6340.0,11201.0,A,own history,22,136,True,19.55,24434.75
+SP01,Late Fringe,Sports,4,10731.0,7875.0,13914.0,A,own history,22,136,True,24.28,30353.51
+SP01,Overnight,Sports,1,1723.0,1264.0,2234.0,A,own history,18,115,True,9.86,12320.22
+SP01,Overnight,Sports,2,1678.0,1231.0,2176.0,A,own history,18,115,True,9.6,11998.25
+SP01,Overnight,Sports,3,1635.0,1200.0,2119.0,A,own history,18,115,True,9.35,11688.2
+SP01,Overnight,Sports,4,2030.0,1490.0,2633.0,A,own history,18,115,True,11.62,14519.4
+SP01,Prime,Sports,1,30289.0,22229.0,39274.0,A,own history,38,250,True,26.62,33275.74
+SP01,Prime,Sports,2,29498.0,21648.0,38247.0,A,own history,38,250,True,25.92,32406.13
+SP01,Prime,Sports,3,28735.0,21089.0,37259.0,A,own history,38,250,True,25.25,31568.69
+SP01,Prime,Sports,4,35696.0,26197.0,46284.0,A,own history,38,250,True,31.37,39215.49
+SP01,Prime Access,Sports,1,14510.0,10649.0,18813.0,A,own history,17,132,True,21.06,26324.35
+SP01,Prime Access,Sports,2,14130.0,10370.0,18322.0,A,own history,17,132,True,20.51,25636.4
+SP01,Prime Access,Sports,3,13765.0,10102.0,17848.0,A,own history,17,132,True,19.98,24973.9
+SP01,Prime Access,Sports,4,17100.0,12549.0,22172.0,A,own history,17,132,True,24.82,31023.26
+SP01,Weekend Day,Sports,1,8129.0,5966.0,10540.0,A,own history,35,228,True,19.19,23983.81
+SP01,Weekend Day,Sports,2,7917.0,5810.0,10265.0,A,own history,35,228,True,18.69,23357.04
+SP01,Weekend Day,Sports,3,7712.0,5660.0,9999.0,A,own history,35,228,True,18.2,22753.44
+SP01,Weekend Day,Sports,4,9580.0,7031.0,12422.0,A,own history,35,228,True,22.61,28264.95
+SP02,Daytime,Sports,1,2063.0,1514.0,2675.0,A,own history,37,235,True,11.05,13812.27
+SP02,Daytime,Sports,2,2009.0,1475.0,2605.0,A,own history,37,235,True,10.76,13451.31
+SP02,Daytime,Sports,3,1957.0,1437.0,2538.0,A,own history,37,235,True,10.48,13103.7
+SP02,Daytime,Sports,4,2432.0,1785.0,3153.0,A,own history,37,235,True,13.02,16277.77
+SP02,Early Fringe,Sports,1,3654.0,2681.0,4737.0,A,own history,33,229,True,12.5,15629.01
+SP02,Early Fringe,Sports,2,3558.0,2611.0,4614.0,A,own history,33,229,True,12.18,15220.57
+SP02,Early Fringe,Sports,3,3466.0,2544.0,4494.0,A,own history,33,229,True,11.86,14827.24
+SP02,Early Fringe,Sports,4,4306.0,3160.0,5583.0,A,own history,33,229,True,14.74,18418.81
+SP02,Early Morning,Sports,1,2520.0,1849.0,3267.0,A,own history,25,174,True,12.75,15940.91
+SP02,Early Morning,Sports,2,2454.0,1801.0,3182.0,A,own history,25,174,True,12.42,15524.32
+SP02,Early Morning,Sports,3,2390.0,1754.0,3100.0,A,own history,25,174,True,12.1,15123.14
+SP02,Early Morning,Sports,4,2970.0,2179.0,3850.0,A,own history,25,174,True,15.03,18786.38
+SP02,Late Fringe,Sports,1,3536.0,2595.0,4585.0,A,own history,28,206,True,15.98,19977.93
+SP02,Late Fringe,Sports,2,3444.0,2528.0,4466.0,A,own history,28,206,True,15.56,19455.83
+SP02,Late Fringe,Sports,3,3355.0,2462.0,4350.0,A,own history,28,206,True,15.16,18953.06
+SP02,Late Fringe,Sports,4,4168.0,3059.0,5404.0,A,own history,28,206,True,18.84,23544.0
+SP02,Overnight,Sports,1,678.0,497.0,879.0,A,own history,23,168,True,7.91,9882.21
+SP02,Overnight,Sports,2,660.0,484.0,856.0,A,own history,23,168,True,7.7,9623.95
+SP02,Overnight,Sports,3,643.0,472.0,834.0,A,own history,23,168,True,7.5,9375.25
+SP02,Overnight,Sports,4,799.0,586.0,1036.0,A,own history,23,168,True,9.32,11646.19
+SP02,Prime,Sports,1,13207.0,9693.0,17125.0,A,own history,49,326,True,24.92,31149.98
+SP02,Prime,Sports,2,12862.0,9439.0,16677.0,A,own history,49,326,True,24.27,30335.93
+SP02,Prime,Sports,3,12530.0,9196.0,16246.0,A,own history,49,326,True,23.64,29551.99
+SP02,Prime,Sports,4,15565.0,11423.0,20181.0,A,own history,49,326,True,29.37,36710.28
+SP02,Prime Access,Sports,1,9521.0,6987.0,12345.0,A,own history,27,166,True,22.39,27993.32
+SP02,Prime Access,Sports,2,9272.0,6805.0,12022.0,A,own history,27,166,True,21.81,27261.76
+SP02,Prime Access,Sports,3,9032.0,6629.0,11712.0,A,own history,27,166,True,21.25,26557.26
+SP02,Prime Access,Sports,4,11220.0,8235.0,14548.0,A,own history,27,166,True,26.39,32990.16
+SP02,Weekend Day,Sports,1,4203.0,3085.0,5450.0,A,own history,32,218,True,14.56,18206.13
+SP02,Weekend Day,Sports,2,4093.0,3004.0,5307.0,A,own history,32,218,True,14.18,17730.34
+SP02,Weekend Day,Sports,3,3988.0,2926.0,5170.0,A,own history,32,218,True,13.82,17272.15
+SP02,Weekend Day,Sports,4,4953.0,3635.0,6423.0,A,own history,32,218,True,17.16,21455.93
+SP03,Daytime,Sports,1,6133.0,4501.0,7953.0,A,own history,54,333,True,11.7,14623.41
+SP03,Daytime,Sports,2,5973.0,4384.0,7745.0,A,own history,54,333,True,11.39,14241.25
+SP03,Daytime,Sports,3,5819.0,4270.0,7545.0,A,own history,54,333,True,11.1,13873.22
+SP03,Daytime,Sports,4,7228.0,5305.0,9372.0,A,own history,54,333,True,13.79,17233.7
+SP03,Early Fringe,Sports,1,15522.0,11392.0,20127.0,A,own history,42,284,True,21.96,27447.05
+SP03,Early Fringe,Sports,2,15117.0,11094.0,19601.0,A,own history,42,284,True,21.38,26729.76
+SP03,Early Fringe,Sports,3,14726.0,10808.0,19094.0,A,own history,42,284,True,20.83,26039.01
+SP03,Early Fringe,Sports,4,18293.0,13425.0,23719.0,A,own history,42,284,True,25.88,32346.37
+SP03,Early Morning,Sports,1,6272.0,4603.0,8133.0,A,own history,36,244,True,16.24,20302.34
+SP03,Early Morning,Sports,2,6108.0,4483.0,7920.0,A,own history,36,244,True,15.82,19771.77
+SP03,Early Morning,Sports,3,5950.0,4367.0,7715.0,A,own history,36,244,True,15.41,19260.82
+SP03,Early Morning,Sports,4,7392.0,5425.0,9584.0,A,own history,36,244,True,19.14,23926.32
+SP03,Late Fringe,Sports,1,13199.0,9687.0,17114.0,A,own history,26,180,True,16.06,20070.12
+SP03,Late Fringe,Sports,2,12854.0,9433.0,16666.0,A,own history,26,180,True,15.64,19545.61
+SP03,Late Fringe,Sports,3,12522.0,9190.0,16236.0,A,own history,26,180,True,15.23,19040.52
+SP03,Late Fringe,Sports,4,15555.0,11416.0,20169.0,A,own history,26,180,True,18.92,23652.65
+SP03,Overnight,Sports,1,2100.0,1541.0,2722.0,A,own history,25,168,True,6.77,8456.99
+SP03,Overnight,Sports,2,2045.0,1501.0,2651.0,A,own history,25,168,True,6.59,8235.98
+SP03,Overnight,Sports,3,1992.0,1462.0,2583.0,A,own history,25,168,True,6.42,8023.14
+SP03,Overnight,Sports,4,2474.0,1816.0,3208.0,A,own history,25,168,True,7.97,9966.57
+SP03,Prime,Sports,1,48078.0,35284.0,62339.0,A,own history,43,283,True,33.97,42457.54
+SP03,Prime,Sports,2,46821.0,34362.0,60710.0,A,own history,43,283,True,33.08,41347.98
+SP03,Prime,Sports,3,45611.0,33474.0,59141.0,A,own history,43,283,True,32.22,40279.46
+SP03,Prime,Sports,4,56660.0,41583.0,73466.0,A,own history,43,283,True,40.03,50036.25
+SP03,Prime Access,Sports,1,23680.0,17379.0,30704.0,A,own history,32,220,True,21.16,26455.57
+SP03,Prime Access,Sports,2,23061.0,16924.0,29901.0,A,own history,32,220,True,20.61,25764.2
+SP03,Prime Access,Sports,3,22465.0,16487.0,29129.0,A,own history,32,220,True,20.08,25098.4
+SP03,Prime Access,Sports,4,27907.0,20481.0,36184.0,A,own history,32,220,True,24.94,31177.92
+SP03,Weekend Day,Sports,1,10341.0,7589.0,13408.0,A,own history,31,210,True,13.68,17094.85
+SP03,Weekend Day,Sports,2,10071.0,7391.0,13058.0,A,own history,31,210,True,13.32,16648.1
+SP03,Weekend Day,Sports,3,9810.0,7200.0,12720.0,A,own history,31,210,True,12.97,16217.88
+SP03,Weekend Day,Sports,4,12187.0,8944.0,15801.0,A,own history,31,210,True,16.12,20146.29
+SP04,Daytime,Sports,1,1872.0,1374.0,2427.0,A,own history,42,270,True,9.71,12141.7
+SP04,Daytime,Sports,2,1823.0,1338.0,2363.0,A,own history,42,270,True,9.46,11824.39
+SP04,Daytime,Sports,3,1776.0,1303.0,2302.0,A,own history,42,270,True,9.22,11518.83
+SP04,Daytime,Sports,4,2206.0,1619.0,2860.0,A,own history,42,270,True,11.45,14309.0
+SP04,Early Fringe,Sports,1,2581.0,1894.0,3346.0,A,own history,28,183,True,12.02,15029.75
+SP04,Early Fringe,Sports,2,2513.0,1844.0,3259.0,A,own history,28,183,True,11.71,14636.97
+SP04,Early Fringe,Sports,3,2448.0,1797.0,3174.0,A,own history,28,183,True,11.41,14258.72
+SP04,Early Fringe,Sports,4,3041.0,2232.0,3943.0,A,own history,28,183,True,14.17,17712.57
+SP04,Early Morning,Sports,1,1834.0,1346.0,2378.0,A,own history,30,194,True,12.11,15138.52
+SP04,Early Morning,Sports,2,1786.0,1311.0,2316.0,A,own history,30,194,True,11.79,14742.9
+SP04,Early Morning,Sports,3,1740.0,1277.0,2256.0,A,own history,30,194,True,11.49,14361.91
+SP04,Early Morning,Sports,4,2161.0,1586.0,2802.0,A,own history,30,194,True,14.27,17840.76
+SP04,Late Fringe,Sports,1,3437.0,2522.0,4456.0,A,own history,28,195,True,16.12,20144.59
+SP04,Late Fringe,Sports,2,3347.0,2456.0,4340.0,A,own history,28,195,True,15.69,19618.14
+SP04,Late Fringe,Sports,3,3261.0,2393.0,4228.0,A,own history,28,195,True,15.29,19111.17
+SP04,Late Fringe,Sports,4,4050.0,2973.0,5252.0,A,own history,28,195,True,18.99,23740.41
+SP04,Overnight,Sports,1,339.0,249.0,440.0,A,own history,29,182,True,5.74,7176.96
+SP04,Overnight,Sports,2,330.0,243.0,428.0,A,own history,29,182,True,5.59,6989.41
+SP04,Overnight,Sports,3,322.0,236.0,417.0,A,own history,29,182,True,5.45,6808.79
+SP04,Overnight,Sports,4,400.0,293.0,519.0,A,own history,29,182,True,6.77,8458.06
+SP04,Prime,Sports,1,9426.0,6918.0,12222.0,A,own history,54,350,True,18.93,23667.46
+SP04,Prime,Sports,2,9180.0,6737.0,11903.0,A,own history,54,350,True,18.44,23048.95
+SP04,Prime,Sports,3,8942.0,6563.0,11595.0,A,own history,54,350,True,17.96,22453.32
+SP04,Prime,Sports,4,11109.0,8153.0,14404.0,A,own history,54,350,True,22.31,27892.12
+SP04,Prime Access,Sports,1,3329.0,2443.0,4316.0,A,own history,21,128,True,16.78,20969.01
+SP04,Prime Access,Sports,2,3242.0,2379.0,4204.0,A,own history,21,128,True,16.34,20421.02
+SP04,Prime Access,Sports,3,3158.0,2318.0,4095.0,A,own history,21,128,True,15.91,19893.3
+SP04,Prime Access,Sports,4,3923.0,2879.0,5087.0,A,own history,21,128,True,19.77,24712.0
+SP04,Weekend Day,Sports,1,2395.0,1758.0,3106.0,A,own history,39,274,True,14.36,17953.21
+SP04,Weekend Day,Sports,2,2333.0,1712.0,3025.0,A,own history,39,274,True,13.99,17484.03
+SP04,Weekend Day,Sports,3,2273.0,1668.0,2947.0,A,own history,39,274,True,13.63,17032.21
+SP04,Weekend Day,Sports,4,2823.0,2072.0,3660.0,A,own history,39,274,True,16.93,21157.87
+SP05,Daytime,Sports,1,2776.0,2037.0,3599.0,A,own history,41,275,True,12.27,15338.31
+SP05,Daytime,Sports,2,2703.0,1984.0,3505.0,A,own history,41,275,True,11.95,14937.47
+SP05,Daytime,Sports,3,2634.0,1933.0,3415.0,A,own history,41,275,True,11.64,14551.45
+SP05,Daytime,Sports,4,3271.0,2401.0,4242.0,A,own history,41,275,True,14.46,18076.21
+SP05,Early Fringe,Sports,1,4661.0,3421.0,6044.0,A,own history,25,174,True,13.02,16273.46
+SP05,Early Fringe,Sports,2,4539.0,3331.0,5886.0,A,own history,25,174,True,12.68,15848.18
+SP05,Early Fringe,Sports,3,4422.0,3245.0,5734.0,A,own history,25,174,True,12.35,15438.63
+SP05,Early Fringe,Sports,4,5493.0,4031.0,7123.0,A,own history,25,174,True,15.34,19178.28
+SP05,Early Morning,Sports,1,2176.0,1597.0,2821.0,A,own history,16,97,True,10.35,12940.59
+SP05,Early Morning,Sports,2,2119.0,1555.0,2748.0,A,own history,16,97,True,10.08,12602.41
+SP05,Early Morning,Sports,3,2064.0,1515.0,2677.0,A,own history,16,97,True,9.82,12276.73
+SP05,Early Morning,Sports,4,2564.0,1882.0,3325.0,A,own history,16,97,True,12.2,15250.49
+SP05,Late Fringe,Sports,1,3444.0,2527.0,4465.0,A,own history,32,206,True,12.3,15375.69
+SP05,Late Fringe,Sports,2,3354.0,2461.0,4348.0,A,own history,32,206,True,11.98,14973.87
+SP05,Late Fringe,Sports,3,3267.0,2398.0,4236.0,A,own history,32,206,True,11.67,14586.91
+SP05,Late Fringe,Sports,4,4058.0,2978.0,5262.0,A,own history,32,206,True,14.5,18120.26
+SP05,Overnight,Sports,1,718.0,527.0,930.0,A,own history,26,176,True,5.9,7375.32
+SP05,Overnight,Sports,2,699.0,513.0,906.0,A,own history,26,176,True,5.75,7182.58
+SP05,Overnight,Sports,3,681.0,500.0,883.0,A,own history,26,176,True,5.6,6996.97
+SP05,Overnight,Sports,4,846.0,621.0,1097.0,A,own history,26,176,True,6.95,8691.83
+SP05,Prime,Sports,1,14343.0,10526.0,18597.0,A,own history,48,335,True,22.22,27776.55
+SP05,Prime,Sports,2,13968.0,10251.0,18111.0,A,own history,48,335,True,21.64,27050.65
+SP05,Prime,Sports,3,13607.0,9986.0,17643.0,A,own history,48,335,True,21.08,26351.61
+SP05,Prime,Sports,4,16903.0,12405.0,21917.0,A,own history,48,335,True,26.19,32734.69
+SP05,Prime Access,Sports,1,6507.0,4775.0,8437.0,A,own history,34,215,True,12.44,15544.03
+SP05,Prime Access,Sports,2,6337.0,4651.0,8216.0,A,own history,34,215,True,12.11,15137.82
+SP05,Prime Access,Sports,3,6173.0,4530.0,8004.0,A,own history,34,215,True,11.8,14746.62
+SP05,Prime Access,Sports,4,7668.0,5628.0,9943.0,A,own history,34,215,True,14.65,18318.66
+SP05,Weekend Day,Sports,1,6151.0,4515.0,7976.0,A,own history,39,270,True,17.85,22315.23
+SP05,Weekend Day,Sports,2,5991.0,4397.0,7768.0,A,own history,39,270,True,17.39,21732.05
+SP05,Weekend Day,Sports,3,5836.0,4283.0,7567.0,A,own history,39,270,True,16.94,21170.45
+SP05,Weekend Day,Sports,4,7250.0,5320.0,9400.0,A,own history,39,270,True,21.04,26298.51
+SP06,Daytime,Sports,1,1569.0,1151.0,2034.0,A,own history,31,215,True,12.29,15367.1
+SP06,Daytime,Sports,2,1528.0,1121.0,1981.0,A,own history,31,215,True,11.97,14965.5
+SP06,Daytime,Sports,3,1488.0,1092.0,1930.0,A,own history,31,215,True,11.66,14578.77
+SP06,Daytime,Sports,4,1849.0,1357.0,2397.0,A,own history,31,215,True,14.49,18110.14
+SP06,Early Fringe,Sports,1,3119.0,2289.0,4044.0,A,own history,28,196,True,12.75,15940.18
+SP06,Early Fringe,Sports,2,3037.0,2229.0,3938.0,A,own history,28,196,True,12.42,15523.61
+SP06,Early Fringe,Sports,3,2959.0,2171.0,3836.0,A,own history,28,196,True,12.1,15122.45
+SP06,Early Fringe,Sports,4,3675.0,2697.0,4765.0,A,own history,28,196,True,15.03,18785.52
+SP06,Early Morning,Sports,1,1458.0,1070.0,1890.0,A,own history,24,158,True,12.51,15636.6
+SP06,Early Morning,Sports,2,1420.0,1042.0,1841.0,A,own history,24,158,True,12.18,15227.96
+SP06,Early Morning,Sports,3,1383.0,1015.0,1793.0,A,own history,24,158,True,11.87,14834.44
+SP06,Early Morning,Sports,4,1718.0,1261.0,2227.0,A,own history,24,158,True,14.74,18427.75
+SP06,Late Fringe,Sports,1,3092.0,2269.0,4009.0,A,own history,27,183,True,16.55,20683.44
+SP06,Late Fringe,Sports,2,3011.0,2210.0,3905.0,A,own history,27,183,True,16.11,20142.91
+SP06,Late Fringe,Sports,3,2933.0,2153.0,3804.0,A,own history,27,183,True,15.7,19622.38
+SP06,Late Fringe,Sports,4,3644.0,2674.0,4725.0,A,own history,27,183,True,19.5,24375.45
+SP06,Overnight,Sports,1,630.0,463.0,817.0,A,own history,26,194,True,9.7,12122.47
+SP06,Overnight,Sports,2,614.0,450.0,796.0,A,own history,26,194,True,9.44,11805.67
+SP06,Overnight,Sports,3,598.0,439.0,775.0,A,own history,26,194,True,9.2,11500.58
+SP06,Overnight,Sports,4,743.0,545.0,963.0,A,own history,26,194,True,11.43,14286.34
+SP06,Prime,Sports,1,8415.0,6175.0,10911.0,A,own history,40,278,True,24.12,30146.29
+SP06,Prime,Sports,2,8195.0,6014.0,10625.0,A,own history,40,278,True,23.49,29358.46
+SP06,Prime,Sports,3,7983.0,5859.0,10351.0,A,own history,40,278,True,22.88,28599.78
+SP06,Prime,Sports,4,9917.0,7278.0,12858.0,A,own history,40,278,True,28.42,35527.43
+SP06,Prime Access,Sports,1,3426.0,2515.0,4443.0,A,own history,31,214,True,16.18,20219.85
+SP06,Prime Access,Sports,2,3337.0,2449.0,4327.0,A,own history,31,214,True,15.75,19691.44
+SP06,Prime Access,Sports,3,3251.0,2386.0,4215.0,A,own history,31,214,True,15.35,19182.57
+SP06,Prime Access,Sports,4,4038.0,2963.0,5236.0,A,own history,31,214,True,19.06,23829.11
+SP06,Weekend Day,Sports,1,2602.0,1909.0,3373.0,A,own history,35,265,True,15.3,19127.78
+SP06,Weekend Day,Sports,2,2534.0,1859.0,3285.0,A,own history,35,265,True,14.9,18627.91
+SP06,Weekend Day,Sports,3,2468.0,1811.0,3200.0,A,own history,35,265,True,14.52,18146.52
+SP06,Weekend Day,Sports,4,3066.0,2250.0,3975.0,A,own history,35,265,True,18.03,22542.11
+SP07,Daytime,Sports,1,3983.0,2923.0,5165.0,A,own history,33,226,True,14.5,18129.39
+SP07,Daytime,Sports,2,3879.0,2847.0,5030.0,A,own history,33,226,True,14.12,17655.61
+SP07,Daytime,Sports,3,3779.0,2773.0,4900.0,A,own history,33,226,True,13.76,17199.35
+SP07,Daytime,Sports,4,4694.0,3445.0,6087.0,A,own history,33,226,True,17.09,21365.5
+SP07,Early Fringe,Sports,1,5822.0,4273.0,7549.0,A,own history,33,236,True,14.2,17753.31
+SP07,Early Fringe,Sports,2,5670.0,4161.0,7352.0,A,own history,33,236,False,13.83,17289.35
+SP07,Early Fringe,Sports,3,5524.0,4054.0,7162.0,A,own history,33,236,True,13.47,16842.56
+SP07,Early Fringe,Sports,4,6862.0,5036.0,8897.0,A,own history,33,236,True,16.74,20922.29
+SP07,Early Morning,Sports,1,3133.0,2299.0,4062.0,A,own history,22,140,True,11.63,14542.25
+SP07,Early Morning,Sports,2,3051.0,2239.0,3956.0,A,own history,22,140,True,11.33,14162.21
+SP07,Early Morning,Sports,3,2972.0,2181.0,3854.0,A,own history,22,140,True,11.04,13796.23
+SP07,Early Morning,Sports,4,3692.0,2710.0,4787.0,A,own history,22,140,True,13.71,17138.05
+SP07,Late Fringe,Sports,1,3866.0,2838.0,5013.0,A,own history,37,259,True,12.36,15447.85
+SP07,Late Fringe,Sports,2,3765.0,2763.0,4882.0,A,own history,37,259,True,12.04,15044.14
+SP07,Late Fringe,Sports,3,3668.0,2692.0,4756.0,A,own history,37,259,True,11.72,14655.37
+SP07,Late Fringe,Sports,4,4557.0,3344.0,5908.0,A,own history,37,259,True,14.56,18205.3
+SP07,Overnight,Sports,1,794.0,583.0,1029.0,A,own history,17,114,True,4.72,5901.26
+SP07,Overnight,Sports,2,773.0,567.0,1002.0,A,own history,17,114,True,4.6,5747.04
+SP07,Overnight,Sports,3,753.0,553.0,976.0,A,own history,17,114,True,4.48,5598.52
+SP07,Overnight,Sports,4,935.0,687.0,1213.0,A,own history,17,114,True,5.56,6954.64
+SP07,Prime,Sports,1,17289.0,12688.0,22417.0,A,own history,43,308,True,22.77,28461.57
+SP07,Prime,Sports,2,16837.0,12357.0,21831.0,A,own history,43,308,True,22.17,27717.77
+SP07,Prime,Sports,3,16402.0,12037.0,21267.0,A,own history,43,308,True,21.6,27001.48
+SP07,Prime,Sports,4,20375.0,14953.0,26418.0,A,own history,43,308,True,26.83,33541.98
+SP07,Prime Access,Sports,1,6605.0,4848.0,8565.0,A,own history,26,147,True,12.27,15339.75
+SP07,Prime Access,Sports,2,6433.0,4721.0,8341.0,A,own history,26,147,True,11.95,14938.87
+SP07,Prime Access,Sports,3,6267.0,4599.0,8125.0,A,own history,26,147,True,11.64,14552.82
+SP07,Prime Access,Sports,4,7785.0,5713.0,10094.0,A,own history,26,147,True,14.46,18077.91
+SP07,Weekend Day,Sports,1,4324.0,3173.0,5607.0,A,own history,29,206,True,13.94,17429.23
+SP07,Weekend Day,Sports,2,4211.0,3091.0,5460.0,A,own history,29,206,True,13.58,16973.74
+SP07,Weekend Day,Sports,3,4102.0,3011.0,5319.0,A,own history,29,206,True,13.23,16535.11
+SP07,Weekend Day,Sports,4,5096.0,3740.0,6608.0,A,own history,29,206,True,16.43,20540.36

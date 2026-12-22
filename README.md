@@ -38,7 +38,9 @@ flowchart LR
 
 Buys in the same network, daypart and month differ by enough that a perfect card would still miss the typical one by about 14.4%. The plain average overstates next-month dollars by 25.7%, because a handful of live events and keying errors sit in the mean.
 
-The last row is the honest limit. With no costs and no audience data, the fallback is no better than a peer average, and the card says so with a tier E and a range that runs from about 60% below the rate to about double it.
+[docs/sample/validation_report.md](docs/sample/validation_report.md) has the full report from this run, with error by daypart and by network, and [docs/sample/rate_card.csv](docs/sample/rate_card.csv) has the card.
+
+The last row is the limit of the method. With no costs and no audience data, the fallback is no better than a peer average, and the card says so with a tier E and a range that runs from about 60% below the rate to about double it.
 
 ## Design decisions
 
@@ -69,8 +71,8 @@ This seeds the synthetic year, builds and tests a card through December 2026, pu
 ```bash
 docker compose exec ratecard ratecard profile
 docker compose exec ratecard ratecard show BR01
-docker compose exec ratecard ratecard build --through 2026-11 --out /tmp/nov
-docker compose exec ratecard ratecard build --through 2026-12 --out /tmp/dec
+docker compose exec ratecard ratecard build --through 2026-11 --out reports/nov
+docker compose exec ratecard ratecard build --through 2026-12 --out reports/dec
 docker compose exec ratecard ratecard assign --month 2027-01
 ```
 
@@ -94,7 +96,7 @@ src/ratecard/model.py   cleaning, length factors, seasonal index, levels and tie
 src/ratecard/validate.py  holdout tests, ranges, publishing gate
 src/ratecard/pipeline.py  build, review list, assign
 src/ratecard/seed.py    the synthetic year and its planted problems
-docs/                   method, runbook, CTV note
+docs/                   method, runbook, CTV note, sample report and card
 ```
 
 ## What is left out
