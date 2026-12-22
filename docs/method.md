@@ -76,5 +76,5 @@ and read CPM within one measurement period.
 ## Where it runs low
 
 A network known from only a handful of buys comes out low in total, by about 6% with audience data and 11% without on
-the synthetic year. With four prices to go on, a remnant buy among them can't be recognised as one, and it drags the
+the synthetic year. With four prices to go on, a remnant buy among them can't be recognized as one, and it drags the
 whole network down. Look at the actual buys behind any tier B or C rate that carries real money.

@@ -31,7 +31,7 @@ def write(result: dict, cfg: dict, out_dir: Path) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     v, card = result["tests"], result["card"]
     nets = result["networks"].set_index("NETWORK_ID")
-    s = validate.summarise(v, ["test"]).set_index("test")
+    s = validate.summarize(v, ["test"]).set_index("test")
     nm = s.loc["next_month"]
     cov = validate.coverage(v, cfg)
     tiers = card.rates.drop_duplicates(model.CELL).TIER.value_counts()
@@ -56,7 +56,7 @@ def write(result: dict, cfg: dict, out_dir: Path) -> Path:
                 pct(s.loc[t].card_total, True), pct(s.loc[t].median_error), pct(s.loc[t].average_error)]
                for t in TEST_NAMES if t in s.index]),
         "The random-row test is in the table to show why it isn't used. Units from one buy share a price, so "
-        "hiding random rows leaves the answer in the training data and flatters whichever card memorises best.", "",
+        "hiding random rows leaves the answer in the training data and flatters whichever card memorizes best.", "",
         "## How much to trust each tier", "",
         table(["Tier", "Where the rate comes from", "Network-dayparts", "Buys inside the 80% range"],
               [[t, model.TIERS[t], int(tiers.get(t, 0)),
@@ -75,7 +75,7 @@ def write(result: dict, cfg: dict, out_dir: Path) -> Path:
     def rows(by, label):
         return [[label(r[by])] + [f"{int(r.buys):,}", pct(r.card_error), pct(r.card_spend_error),
                                   pct(r.card_total, True), pct(r.median_error)]
-                for _, r in validate.summarise(x, [by]).iterrows()]
+                for _, r in validate.summarize(x, [by]).iterrows()]
 
     lines += [table(["Daypart"] + head, rows("DAYPART", str)), "## Next-month error by network", "",
               "Networks with no usable cost can't be scored here. Their expected error is the matching new-network row "

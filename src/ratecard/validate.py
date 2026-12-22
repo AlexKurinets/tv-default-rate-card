@@ -108,7 +108,7 @@ def run(airings: pd.DataFrame, networks: pd.DataFrame, cfg: dict, seed: int = 7,
     return pd.concat([p for p in parts if p is not None], ignore_index=True)
 
 
-def summarise(v: pd.DataFrame, by: list[str]) -> pd.DataFrame:
+def summarize(v: pd.DataFrame, by: list[str]) -> pd.DataFrame:
     """Median absolute error, spend-weighted error, typical signed miss and the miss on total dollars, for the
     card and for the two simple cards."""
     d = v.assign(spend=v.COST30 * v.AIRINGS)
@@ -163,7 +163,7 @@ def coverage(v: pd.DataFrame, cfg: dict) -> pd.DataFrame:
 def gate(v: pd.DataFrame, cfg: dict) -> list[str]:
     """Reasons not to publish. An empty list means the version can go live."""
     g = cfg["gate"]
-    s = summarise(v[v.test == "next_month"], ["test"]).iloc[0]
+    s = summarize(v[v.test == "next_month"], ["test"]).iloc[0]
     c = coverage(v, cfg)
     cov = c.inside.sum() / c.buys.sum()
     reasons = []

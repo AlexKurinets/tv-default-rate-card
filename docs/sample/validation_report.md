@@ -24,7 +24,7 @@ Error is the median distance between the card and the price paid. Dollar-weighte
 | New network, nothing known | 13,610 | 42.1% | 41.6% | -3.4% | 41.9% | 43.8% |
 | Random rows (not used for decisions) | 10,194 | 14.7% | 22.1% | -5.9% | 14.2% | 16.3% |
 
-The random-row test is in the table to show why it isn't used. Units from one buy share a price, so hiding random rows leaves the answer in the training data and flatters whichever card memorises best.
+The random-row test is in the table to show why it isn't used. Units from one buy share a price, so hiding random rows leaves the answer in the training data and flatters whichever card memorizes best.
 
 ## How much to trust each tier
 

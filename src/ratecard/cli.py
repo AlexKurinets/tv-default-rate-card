@@ -15,7 +15,7 @@ def main(argv: list[str] | None = None) -> None:
     s = sub.add_parser("seed", help="load the synthetic year (local emulator only)")
     s.add_argument("--scale", choices=list(seed.SCALES), default="full")
     s.add_argument("--if-empty", action="store_true")
-    sub.add_parser("profile", help="coverage by network, before any modelling")
+    sub.add_parser("profile", help="coverage by network, before any modeling")
     b = sub.add_parser("build", help="fit, test and publish a version")
     b.add_argument("--through", required=True, help="last broadcast month to use, YYYY-MM")
     b.add_argument("--out", type=Path, default=config.ROOT / "reports")

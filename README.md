@@ -11,7 +11,7 @@ This is a reference implementation. It runs on synthetic data, and every network
 ```mermaid
 flowchart LR
   O[(AD_OCCURRENCES<br/>cost, length, impressions)] --> V[AIRINGS_CLEAN view<br/>broadcast calendar, dayparts]
-  V --> B[Buys at :30 cost<br/>bonus units out, outliers labelled]
+  V --> B[Buys at :30 cost<br/>bonus units out, outliers labeled]
   B --> S[Quarter index<br/>matched network-dayparts]
   B --> L[Levels with fallbacks<br/>tiers A to E]
   S --> C[Candidate card]
@@ -52,7 +52,7 @@ The last row is the limit of the method. With no costs and no audience data, the
 
 **Totals matter more than single units.** A model fitted on logs gives a middle price, and plans add prices up. The card corrects for that. Without the correction, next-month totals were 1.5% low.
 
-**Bad rows are labelled, never deleted.** Every capped or excluded buy is in `outliers.csv` with its reason, so a planner can disagree with one.
+**Bad rows are labeled, never deleted.** Every capped or excluded buy is in `outliers.csv` with its reason, so a planner can disagree with one.
 
 **A version has to earn its place.** The build publishes only if next-month totals, error against the simple cards and range coverage all pass the limits in `config/rate_card.yaml`. A held version is stored with its reasons and the live card doesn't move.
 

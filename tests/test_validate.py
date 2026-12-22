@@ -29,7 +29,7 @@ def _buys(history):
 
 
 def test_the_card_beats_both_simple_cards_where_it_matters(results):
-    s = validate.summarise(results, ["test"]).set_index("test")
+    s = validate.summarize(results, ["test"]).set_index("test")
     for t in ["next_month", "missing_block", "cold_start: audience only", "cold_start: four buys",
               "cold_start: four buys, no audience"]:
         assert s.card_error[t] < min(s.median_error[t], s.average_error[t]), t
@@ -37,19 +37,19 @@ def test_the_card_beats_both_simple_cards_where_it_matters(results):
 
 def test_nothing_known_is_no_better_than_a_peer_average(results):
     """Kept as a test so nobody quotes tier E as if it were an estimate of the network itself."""
-    s = validate.summarise(results, ["test"]).set_index("test").loc["cold_start: nothing"]
+    s = validate.summarize(results, ["test"]).set_index("test").loc["cold_start: nothing"]
     assert s.card_error > 0.30 and abs(s.card_error - s.median_error) < 0.05
 
 
 def test_totals_are_close(results):
-    s = validate.summarise(results, ["test"]).set_index("test")
+    s = validate.summarize(results, ["test"]).set_index("test")
     assert abs(s.card_total["next_month"]) < 0.05 and abs(s.card_total["missing_block"]) < 0.05
     assert s.average_total["next_month"] > 0.10
 
 
 def test_error_is_near_the_floor(results, card):
     floor = pipeline.noise_floor(card)
-    s = validate.summarise(results, ["test"]).set_index("test")
+    s = validate.summarize(results, ["test"]).set_index("test")
     assert 0.12 < floor < 0.17
     assert floor - 0.01 < s.card_error["next_month"] < floor + 0.04
 

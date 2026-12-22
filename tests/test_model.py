@@ -44,7 +44,7 @@ def test_one_buy_counts_once_however_many_units_it_ran(cfg):
     assert np.exp(b.y.mean()) < 130          # an airing average would sit near 194
 
 
-def test_outliers_are_labelled_and_kept(card, world, history):
+def test_outliers_are_labeled_and_kept(card, world, history):
     b = card.buys
     assert set(b.STATUS) == {"ok", "capped", "excluded"}
     planted = world.planted.merge(history[["AIRING_ID"] + model.BUY + ["COST_USD"]], on="AIRING_ID")
