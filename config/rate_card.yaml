@@ -1,0 +1,35 @@
+# Every threshold the rate card uses lives here. Change a value, rerun `ratecard build`, and the new version
+# records the file it was built with.
+
+base_length_sec: 30
+min_length_pairs: 20        # network-daypart-months that must carry both lengths before a factor is trusted
+default_length_factors: {15: 0.55, 60: 1.90}
+
+outliers:
+  cap_mads: 3.5             # costs past this many median absolute deviations are pulled back
+  mad_floor: 0.10           # in log units, so a cell where every cost is identical still allows about 40%
+  exclude_ratio: 6.0        # costs more than 6x (or under 1/6) of the cell's median are set aside
+  min_buys: 5               # below this a cell is compared with its peer group instead of with itself
+
+season:
+  shrink_cells: 12          # a group's quarter index is pulled toward the all-network index with this weight
+
+tiers:
+  own_min_buys: 8           # tier A: the network-daypart stands on its own history
+  peer_network_buys: 6      # how many buys a network needs before its own level outweighs its peers'
+  cpm_min_coverage: 0.6     # share of a cell's airings that need impressions before a CPM is published
+  cpm_min_buys: 5
+
+interval: 0.80              # published low and high bracket this share of holdout buys
+
+gate:
+  max_total_miss: 0.05      # total card dollars against total paid dollars in the next-month test
+  coverage: [0.70, 0.90]    # share of holdout buys inside the 80% range
+  must_beat_baseline: true
+
+review:
+  move_threshold: 0.25      # cells that move more than this between versions go to the review list
+
+# CPP needs the audience universe for the demographic the impressions are counted in, in thousands.
+# This figure is a round placeholder for the synthetic data. Replace it with the licensed estimate.
+universe_000: 125000

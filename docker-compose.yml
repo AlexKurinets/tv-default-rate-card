@@ -1,0 +1,27 @@
+name: ratecard
+
+# One service. The warehouse is Snowflake: a real account when SNOWFLAKE_ACCOUNT is set, otherwise the emulator
+# writing to the `warehouse` volume. On first start it loads the synthetic year, builds and tests a card through
+# December, publishes it, prices January, and then stays up for `docker compose exec ratecard ratecard ...`.
+services:
+  ratecard:
+    build: .
+    image: tv-default-rate-card:local
+    environment:
+      RATECARD_SCALE: ${RATECARD_SCALE:-full}
+    command: >
+      sh -c "ratecard seed --if-empty --scale $$RATECARD_SCALE &&
+             ratecard build --through 2026-12 --out /app/reports &&
+             ratecard assign --month 2027-01 &&
+             touch /tmp/ready && exec sleep infinity"
+    volumes:
+      - warehouse:/data/warehouse
+      - ./reports:/app/reports
+    healthcheck:
+      test: ["CMD", "test", "-f", "/tmp/ready"]
+      interval: 3s
+      start_period: 300s
+      retries: 5
+
+volumes:
+  warehouse:
